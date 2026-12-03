@@ -1,10 +1,10 @@
 # Awesome Open-Source AI
 
-![tools](https://img.shields.io/badge/tools_tracked-2%2C430-a3e635) ![sweep](https://img.shields.io/badge/nightly_sweep-21%3A53_CST-5b8cff) ![data](https://img.shields.io/badge/last_sweep-2026--12--01-8b5cf6)
+![tools](https://img.shields.io/badge/tools_tracked-2%2C429-a3e635) ![sweep](https://img.shields.io/badge/nightly_sweep-21%3A53_CST-5b8cff) ![data](https://img.shields.io/badge/last_sweep-2026--12--03-8b5cf6)
 
 > The **measured** awesome list: every entry below is ranked by real GitHub stars with live 7-day velocity from a fixed nightly sweep — not editorial taste, and never pay-to-rank. Maintained by [OSS AI Hub](https://ossaihub.com), the signal layer for open-source AI.
 
-**2,430 tools tracked** across 31 categories — this list shows the top 20 per category. Browse everything (plus a 1,009-term plain-English glossary, 473 code starters, VRAM & API-cost calculators) at **[ossaihub.com](https://ossaihub.com)**.
+**2,429 tools tracked** across 31 categories — this list shows the top 20 per category. Browse everything (plus a 1,009-term plain-English glossary, 473 code starters, VRAM & API-cost calculators) at **[ossaihub.com](https://ossaihub.com)**.
 
 ## Contents
 
@@ -15,7 +15,7 @@
 - [LLMs & Foundation Models](#llms--foundation-models) · 130 tools
 - [MLOps & Deployment](#mlops--deployment) · 120 tools
 - [MCP & Tool Infrastructure](#mcp--tool-infrastructure) · 120 tools
-- [Computer Vision](#computer-vision) · 119 tools
+- [Computer Vision](#computer-vision) · 118 tools
 - [Video Generation](#video-generation) · 112 tools
 - [Browser & Computer-Use Agents](#browser--computeruse-agents) · 105 tools
 - [Embodied AI & Robotics](#embodied-ai--robotics) · 100 tools
@@ -46,26 +46,26 @@ Top 20 of [170 tracked Agent Frameworks tools](https://ossaihub.com/categories/a
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [Hermes Agent](https://github.com/nousresearch/hermes-agent) | 267,517 | ▲ +1,717 | Nous Research's advanced agent framework for reasoning-heavy, tool-using agents — built around the Hermes mod… [↗](https://ossaihub.com/tool/hermes-agent) |
-| [n8n](https://github.com/n8n-io/n8n) | 212,771 | ▲ +811 | Powerful workflow automation with native LLM nodes; build AI agents, RAG, integrations visually; 1000+ connec… [↗](https://ossaihub.com/tool/n8n) |
-| [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,248 | ▲ +87 | Iconic autonomous agent with think→plan→act→observe→critique loop; internet access, file I/O, long-term memor… [↗](https://ossaihub.com/tool/autogpt) |
-| [Dify](https://github.com/langgenius/dify) | 162,240 | ▲ +411 | Self-hosted visual platform for building agents, RAG, and workflows with proven enterprise adoption. [↗](https://ossaihub.com/tool/dify) |
-| [Langflow](https://github.com/langflow-ai/langflow) | 157,057 | ▲ +154 | Powerful low-code visual builder for LLM agents/workflows; drag-drop on LangChain with export to code. [↗](https://ossaihub.com/tool/langflow) |
-| [LangChain](https://github.com/langchain-ai/langchain) | 150,254 | ▲ +320 | Cornerstone framework for production LLM applications; abstracts chains, agents, RAG, tools, memory into modu… [↗](https://ossaihub.com/tool/langchain-langchain-ai) |
-| [TradingAgents](https://github.com/tauricresearch/tradingagents) | 124,320 | ▲ +655 | Multi-agent LLM framework that simulates trading firms with specialized AI agents analyzing markets and makin… [↗](https://ossaihub.com/tool/tauricresearch-tradingagents) |
-| [paperclip](https://github.com/paperclipai/paperclip) | 118,702 | ▲ +2,107 | The open-source app everyone uses to manage agents at work [↗](https://ossaihub.com/tool/paperclip) |
-| [open-design](https://github.com/nexu-io/open-design) | 110,588 | ▲ +1,313 | 🎨 Local-first, open-source alternative to Anthropic's Claude Design. ⚡ 19 Skills · ✨ 71 brand-grade Design S… [↗](https://ossaihub.com/tool/nexu-io-open-design) |
-| [Deer-Flow](https://github.com/bytedance/deer-flow) | 86,040 | ▲ +298 | ByteDance's high-velocity multi-agent orchestration with real-time collaboration [↗](https://ossaihub.com/tool/deer-flow) |
-| [ruflo](https://github.com/ruvnet/ruflo) | 82,745 | ▲ +394 | 🌊 The leading agent orchestration platform for Claude. Deploy intelligent multi-agent swarms, coordinate aut… [↗](https://ossaihub.com/tool/ruvnet-ruflo) |
-| [MetaGPT](https://github.com/FoundationAgents/MetaGPT) | 71,546 | ▲ +83 | Multi-agent framework that simulates a software company with PM, architect, engineer, and QA roles [↗](https://ossaihub.com/tool/metagpt-foundationagents) |
-| [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | 71,253 | ▲ +156 | Multi-model AI agent framework orchestrating Claude, GPT, Kimi, GLM for autonomous code generation and task c… [↗](https://ossaihub.com/tool/code-yeongyu-oh-my-openagent) |
-| [CrewAI](https://github.com/crewAIInc/crewAI) | 61,416 | ▲ +192 | Python framework for building autonomous multi-agent AI systems with crews and event-driven flows. [↗](https://ossaihub.com/tool/crewai) |
-| [llm-app](https://github.com/pathwaycom/serviette) | 58,653 | ▼ -23 | Ready-to-run cloud templates for RAG, AI pipelines, and enterprise search with live data. 🐳Docker-friendly.⚡… [↗](https://ossaihub.com/tool/pathwaycom-llm-app) |
-| [nanobot](https://github.com/hkuds/nanobot) | 50,483 | ▲ +187 | Ultra-lightweight open-source AI agent framework with multi-channel support, MCP integration, and practical d… [↗](https://ossaihub.com/tool/hkuds-nanobot) |
-| [CowAgent](https://github.com/zhayujie/cowagent) | 48,169 | ▲ +110 | CowAgent (chatgpt-on-wechat) 是基于大模型的超级AI助理，能主动思考和任务规划、访问操作系统和外部资源、创造和执行Skills、通过长期记忆和知识库不断成长，比OpenClaw更轻量和便捷。… [↗](https://ossaihub.com/tool/zhayujie-cowagent) |
-| [LangGraph](https://github.com/langchain-ai/langgraph) | 45,673 | ▲ +317 | LangChain extension for stateful multi-agent graphs with cycles, branching, persistence, human-in-loop, visua… [↗](https://ossaihub.com/tool/langgraph-langchain-ai) |
-| [Agno](https://github.com/agno-agi/agno) | 43,356 | ▲ +72 | High-performance multi-agent framework with a built-in control plane for deploying and managing agents at sca… [↗](https://ossaihub.com/tool/agno) |
-| [agents (wshobson)](https://github.com/wshobson/agents) | 43,113 | ▲ +252 | Multi-harness agentic plugin marketplace for Claude Code, Codex CLI, Cursor, OpenCode, and Gemini CLI [↗](https://ossaihub.com/tool/wshobson-agents) |
+| [Hermes Agent](https://github.com/nousresearch/hermes-agent) | 267,838 | ▲ +1,573 | Nous Research's advanced agent framework for reasoning-heavy, tool-using agents — built around the Hermes mod… [↗](https://ossaihub.com/tool/hermes-agent) |
+| [n8n](https://github.com/n8n-io/n8n) | 212,906 | ▲ +699 | Powerful workflow automation with native LLM nodes; build AI agents, RAG, integrations visually; 1000+ connec… [↗](https://ossaihub.com/tool/n8n) |
+| [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,253 | ▲ +53 | Iconic autonomous agent with think→plan→act→observe→critique loop; internet access, file I/O, long-term memor… [↗](https://ossaihub.com/tool/autogpt) |
+| [Dify](https://github.com/langgenius/dify) | 162,321 | ▲ +379 | Self-hosted visual platform for building agents, RAG, and workflows with proven enterprise adoption. [↗](https://ossaihub.com/tool/dify) |
+| [Langflow](https://github.com/langflow-ai/langflow) | 157,074 | ▲ +105 | Powerful low-code visual builder for LLM agents/workflows; drag-drop on LangChain with export to code. [↗](https://ossaihub.com/tool/langflow) |
+| [LangChain](https://github.com/langchain-ai/langchain) | 150,321 | ▲ +301 | Cornerstone framework for production LLM applications; abstracts chains, agents, RAG, tools, memory into modu… [↗](https://ossaihub.com/tool/langchain-langchain-ai) |
+| [TradingAgents](https://github.com/tauricresearch/tradingagents) | 124,459 | ▲ +637 | Multi-agent LLM framework that simulates trading firms with specialized AI agents analyzing markets and makin… [↗](https://ossaihub.com/tool/tauricresearch-tradingagents) |
+| [paperclip](https://github.com/paperclipai/paperclip) | 119,006 | ▲ +1,760 | The open-source app everyone uses to manage agents at work [↗](https://ossaihub.com/tool/paperclip) |
+| [open-design](https://github.com/nexu-io/open-design) | 110,782 | ▲ +1,168 | 🎨 Local-first, open-source alternative to Anthropic's Claude Design. ⚡ 19 Skills · ✨ 71 brand-grade Design S… [↗](https://ossaihub.com/tool/nexu-io-open-design) |
+| [Deer-Flow](https://github.com/bytedance/deer-flow) | 86,077 | ▲ +233 | ByteDance's high-velocity multi-agent orchestration with real-time collaboration [↗](https://ossaihub.com/tool/deer-flow) |
+| [ruflo](https://github.com/ruvnet/ruflo) | 82,788 | ▲ +334 | 🌊 The leading agent orchestration platform for Claude. Deploy intelligent multi-agent swarms, coordinate aut… [↗](https://ossaihub.com/tool/ruvnet-ruflo) |
+| [MetaGPT](https://github.com/FoundationAgents/MetaGPT) | 71,557 | ▲ +67 | Multi-agent framework that simulates a software company with PM, architect, engineer, and QA roles [↗](https://ossaihub.com/tool/metagpt-foundationagents) |
+| [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | 71,295 | ▲ +164 | Multi-model AI agent framework orchestrating Claude, GPT, Kimi, GLM for autonomous code generation and task c… [↗](https://ossaihub.com/tool/code-yeongyu-oh-my-openagent) |
+| [CrewAI](https://github.com/crewAIInc/crewAI) | 61,451 | ▲ +158 | Python framework for building autonomous multi-agent AI systems with crews and event-driven flows. [↗](https://ossaihub.com/tool/crewai) |
+| [llm-app](https://github.com/pathwaycom/serviette) | 58,647 | ▼ -29 | Ready-to-run cloud templates for RAG, AI pipelines, and enterprise search with live data. 🐳Docker-friendly.⚡… [↗](https://ossaihub.com/tool/pathwaycom-llm-app) |
+| [nanobot](https://github.com/hkuds/nanobot) | 50,513 | ▲ +154 | Ultra-lightweight open-source AI agent framework with multi-channel support, MCP integration, and practical d… [↗](https://ossaihub.com/tool/hkuds-nanobot) |
+| [CowAgent](https://github.com/zhayujie/cowagent) | 48,182 | ▲ +92 | CowAgent (chatgpt-on-wechat) 是基于大模型的超级AI助理，能主动思考和任务规划、访问操作系统和外部资源、创造和执行Skills、通过长期记忆和知识库不断成长，比OpenClaw更轻量和便捷。… [↗](https://ossaihub.com/tool/zhayujie-cowagent) |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | 45,737 | ▲ +284 | LangChain extension for stateful multi-agent graphs with cycles, branching, persistence, human-in-loop, visua… [↗](https://ossaihub.com/tool/langgraph-langchain-ai) |
+| [Agno](https://github.com/agno-agi/agno) | 43,363 | ▲ +50 | High-performance multi-agent framework with a built-in control plane for deploying and managing agents at sca… [↗](https://ossaihub.com/tool/agno) |
+| [agents (wshobson)](https://github.com/wshobson/agents) | 43,167 | ▲ +252 | Multi-harness agentic plugin marketplace for Claude Code, Codex CLI, Cursor, OpenCode, and Gemini CLI [↗](https://ossaihub.com/tool/wshobson-agents) |
 
 ## NLP & Speech
 
@@ -73,26 +73,26 @@ Top 20 of [160 tracked NLP & Speech tools](https://ossaihub.com/categories/nlp-s
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [OpenAI Whisper](https://github.com/openai/whisper) | 113,927 | ▲ +536 | OpenAI's general-purpose speech recognition model trained on 680,000 hours of multilingual audio — 99 languag… [↗](https://ossaihub.com/tool/openai-whisper) |
-| [Real-Time-Voice-Cloning](https://github.com/corentinj/real-time-voice-cloning) | 60,257 | ▲ +7 | Real-time voice cloning using transfer learning from speaker verification to multi-speaker text-to-speech syn… [↗](https://ossaihub.com/tool/corentinj-real-time-voice-cloning) |
-| [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | 55,757 | ▲ +280 | Blazing-fast C/C++ inference for Whisper speech-to-text; enables real-time STT in local LLM agents and multim… [↗](https://ossaihub.com/tool/whisper-cpp-ggerganov) |
-| [langextract](https://github.com/google/langextract) | 39,429 | ▲ +75 | A Python library for extracting structured information from unstructured text using LLMs with precise source… [↗](https://ossaihub.com/tool/google-langextract) |
-| [Bark](https://github.com/suno-ai/bark) | 39,419 | ▼ -6 | Expressive audio synthesis with multilingual support, emotion control, and non-verbal sounds [↗](https://ossaihub.com/tool/bark) |
-| [MockingBird](https://github.com/babysor/MockingBird) | 36,858 | ▲ +1 | Chinese text-to-speech voice cloning tool using speaker verification and neural synthesis. [↗](https://ossaihub.com/tool/babysor-mockingbird) |
-| [HanLP](https://github.com/hankcs/HanLP) | 36,549 | ▲ +8 | 中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理 [↗](https://ossaihub.com/tool/hanlp) |
-| [jieba](https://github.com/fxsjy/jieba) | 35,264 | ▲ +15 | Most popular Chinese text segmentation library with custom dictionaries, HMM, and TF-IDF keyword extraction. [↗](https://ossaihub.com/tool/jieba) |
-| [spaCy](https://github.com/explosion/spacy) | 34,107 | ▲ +14 | Industrial-strength NLP in Python — fast, production-ready pipelines for text processing, NER, POS tagging, a… [↗](https://ossaihub.com/tool/spacy) |
-| [meetily](https://github.com/Zackriya-Solutions/meetily) | 33,193 | ▲ +181 | Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcription, speaker diarization,… [↗](https://ossaihub.com/tool/meetily) |
-| [Spleeter](https://github.com/deezer/spleeter) | 28,546 | ▲ +7 | Separates music into stems (vocals, drums, bass, other) with 4/5-stem models at state-of-the-art quality. [↗](https://ossaihub.com/tool/spleeter) |
-| [Faster Whisper](https://github.com/systran/faster-whisper) | 27,162 | ▲ +181 | Reimplementation of Whisper using CTranslate2 — up to 4x faster than OpenAI's original with lower memory usage [↗](https://ossaihub.com/tool/faster-whisper) |
-| [readest](https://github.com/readest/readest) | 26,868 | ▲ +232 | Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform acc… [↗](https://ossaihub.com/tool/readest-readest) |
-| [WhisperX](https://github.com/m-bain/whisperx) | 26,351 | ▲ +710 | Fast automatic speech recognition with word-level timestamps, speaker diarization, and voice activity detecti… [↗](https://ossaihub.com/tool/whisperx) |
-| [CV](https://github.com/accumulatemore/cv) | 24,384 | ▲ +37 | ✔（已完结）超级全面的 深度学习 笔记【土堆 Pytorch】【李沐 动手学深度学习】【吴恩达 深度学习】【大飞 大模型Agent】 [↗](https://ossaihub.com/tool/accumulatemore-cv) |
-| [Awesome-Chinese-LLM](https://github.com/AiHubCN/Awesome-Chinese-LLM) | 22,788 | ▲ +9 | Curated collection of 100+ Chinese LLM models, applications, datasets, and tutorials. [↗](https://ossaihub.com/tool/aihubcn-awesome-chinese-llm) |
-| [FinGPT](https://github.com/ai4finance-foundation/fingpt) | 21,749 | ▲ +47 | FinGPT: Open-Source Financial Large Language Models! Revolutionize 🔥 We release the trained model on Hugging… [↗](https://ossaihub.com/tool/ai4finance-foundation-fingpt) |
-| [Rasa](https://github.com/rasahq/rasa) | 21,406 | ▲ +2 | Open-source machine learning framework for building production-grade conversational AI and chatbots [↗](https://ossaihub.com/tool/rasa) |
-| [FunASR](https://github.com/modelscope/funasr) | 21,190 | ▲ +74 | Industrial-grade ASR with real-time diarization, VAD, punctuation restoration for Mandarin/English [↗](https://ossaihub.com/tool/funASR) |
-| [pyvideotrans](https://github.com/jianchang512/pyvideotrans) | 19,913 | ▲ +88 | Translate the video from one language to another and embed dubbing & subtitles. [↗](https://ossaihub.com/tool/jianchang512-pyvideotrans) |
+| [OpenAI Whisper](https://github.com/openai/whisper) | 114,042 | ▲ +470 | OpenAI's general-purpose speech recognition model trained on 680,000 hours of multilingual audio — 99 languag… [↗](https://ossaihub.com/tool/openai-whisper) |
+| [Real-Time-Voice-Cloning](https://github.com/corentinj/real-time-voice-cloning) | 60,258 | ▲ +2 | Real-time voice cloning using transfer learning from speaker verification to multi-speaker text-to-speech syn… [↗](https://ossaihub.com/tool/corentinj-real-time-voice-cloning) |
+| [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | 55,808 | ▲ +265 | Blazing-fast C/C++ inference for Whisper speech-to-text; enables real-time STT in local LLM agents and multim… [↗](https://ossaihub.com/tool/whisper-cpp-ggerganov) |
+| [langextract](https://github.com/google/langextract) | 39,450 | ▲ +80 | A Python library for extracting structured information from unstructured text using LLMs with precise source… [↗](https://ossaihub.com/tool/google-langextract) |
+| [Bark](https://github.com/suno-ai/bark) | 39,416 | ▼ -15 | Expressive audio synthesis with multilingual support, emotion control, and non-verbal sounds [↗](https://ossaihub.com/tool/bark) |
+| [MockingBird](https://github.com/babysor/MockingBird) | 36,854 | ▼ -3 | Chinese text-to-speech voice cloning tool using speaker verification and neural synthesis. [↗](https://ossaihub.com/tool/babysor-mockingbird) |
+| [HanLP](https://github.com/hankcs/HanLP) | 36,549 | ▲ +3 | 中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理 [↗](https://ossaihub.com/tool/hanlp) |
+| [jieba](https://github.com/fxsjy/jieba) | 35,267 | ▲ +11 | Most popular Chinese text segmentation library with custom dictionaries, HMM, and TF-IDF keyword extraction. [↗](https://ossaihub.com/tool/jieba) |
+| [spaCy](https://github.com/explosion/spacy) | 34,112 | ▲ +17 | Industrial-strength NLP in Python — fast, production-ready pipelines for text processing, NER, POS tagging, a… [↗](https://ossaihub.com/tool/spacy) |
+| [meetily](https://github.com/Zackriya-Solutions/meetily) | 33,233 | ▲ +153 | Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcription, speaker diarization,… [↗](https://ossaihub.com/tool/meetily) |
+| [Spleeter](https://github.com/deezer/spleeter) | 28,546 | ▲ +8 | Separates music into stems (vocals, drums, bass, other) with 4/5-stem models at state-of-the-art quality. [↗](https://ossaihub.com/tool/spleeter) |
+| [Faster Whisper](https://github.com/systran/faster-whisper) | 27,193 | ▲ +161 | Reimplementation of Whisper using CTranslate2 — up to 4x faster than OpenAI's original with lower memory usage [↗](https://ossaihub.com/tool/faster-whisper) |
+| [readest](https://github.com/readest/readest) | 26,918 | ▲ +225 | Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform acc… [↗](https://ossaihub.com/tool/readest-readest) |
+| [WhisperX](https://github.com/m-bain/whisperx) | 26,433 | ▲ +738 | Fast automatic speech recognition with word-level timestamps, speaker diarization, and voice activity detecti… [↗](https://ossaihub.com/tool/whisperx) |
+| [CV](https://github.com/accumulatemore/cv) | 24,389 | ▲ +30 | ✔（已完结）超级全面的 深度学习 笔记【土堆 Pytorch】【李沐 动手学深度学习】【吴恩达 深度学习】【大飞 大模型Agent】 [↗](https://ossaihub.com/tool/accumulatemore-cv) |
+| [Awesome-Chinese-LLM](https://github.com/AiHubCN/Awesome-Chinese-LLM) | 22,792 | ▲ +11 | Curated collection of 100+ Chinese LLM models, applications, datasets, and tutorials. [↗](https://ossaihub.com/tool/aihubcn-awesome-chinese-llm) |
+| [FinGPT](https://github.com/ai4finance-foundation/fingpt) | 21,755 | ▲ +35 | FinGPT: Open-Source Financial Large Language Models! Revolutionize 🔥 We release the trained model on Hugging… [↗](https://ossaihub.com/tool/ai4finance-foundation-fingpt) |
+| [Rasa](https://github.com/rasahq/rasa) | 21,406 | ▲ +4 | Open-source machine learning framework for building production-grade conversational AI and chatbots [↗](https://ossaihub.com/tool/rasa) |
+| [FunASR](https://github.com/modelscope/funasr) | 21,202 | ▲ +65 | Industrial-grade ASR with real-time diarization, VAD, punctuation restoration for Mandarin/English [↗](https://ossaihub.com/tool/funASR) |
+| [pyvideotrans](https://github.com/jianchang512/pyvideotrans) | 19,936 | ▲ +88 | Translate the video from one language to another and embed dubbing & subtitles. [↗](https://ossaihub.com/tool/jianchang512-pyvideotrans) |
 
 ## Time-Series Forecasting
 
@@ -100,26 +100,26 @@ Top 20 of [154 tracked Time-Series Forecasting tools](https://ossaihub.com/categ
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [qlib](https://github.com/microsoft/qlib) | 50,754 | ▲ +214 | Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exp… [↗](https://ossaihub.com/tool/microsoft-qlib) |
-| [timesfm](https://github.com/google-research/timesfm) | 35,918 | ▲ +243 | TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Resea… [↗](https://ossaihub.com/tool/google-research-timesfm) |
-| [prophet](https://github.com/meta/prophet) | 20,521 | ▲ +22 | Tool for producing high quality forecasts for time series data that has multiple seasonality with linear or n… [↗](https://ossaihub.com/tool/facebook-prophet) |
-| [FinRL](https://github.com/ai4finance-foundation/finrl) | 17,227 | ▲ +53 | FinRL®: Financial Reinforcement Learning. 🔥 [↗](https://ossaihub.com/tool/ai4finance-foundation-finrl) |
-| [Time-Series-Library](https://github.com/thuml/time-series-library) | 13,141 | ▲ +28 | A Library for Advanced Deep Time Series Models for General Time Series Analysis. [↗](https://ossaihub.com/tool/thuml-time-series-library) |
-| [statsmodels](https://github.com/statsmodels/statsmodels) | 11,778 | ▲ +14 | Statsmodels: statistical modeling and econometrics in Python [↗](https://ossaihub.com/tool/statsmodels-statsmodels) |
-| [autogluon](https://github.com/autogluon/autogluon) | 10,854 | ▲ +10 | Fast and Accurate ML in 3 Lines of Code [↗](https://ossaihub.com/tool/autogluon-autogluon) |
-| [pyod](https://github.com/yzhao062/pyod) | 10,113 | ▲ +14 | A Python library for anomaly detection across tabular, time series, graph, text, and image data. 60+ detector… [↗](https://ossaihub.com/tool/yzhao062-pyod) |
-| [sktime](https://github.com/sktime/sktime) | 10,110 | ▲ +10 | A unified framework for machine learning with time series [↗](https://ossaihub.com/tool/sktime-sktime) |
-| [vectorbt](https://github.com/polakowo/vectorbt) | 9,999 | ▲ +71 | The backtesting engine that gives you an unfair advantage. Test thousands of trading ideas in the time others… [↗](https://ossaihub.com/tool/polakowo-vectorbt) |
-| [darts](https://github.com/unit8co/darts) | 9,605 | ▲ +9 | A python library for user-friendly forecasting and anomaly detection on time series. [↗](https://ossaihub.com/tool/unit8co-darts) |
-| [tsfresh](https://github.com/blue-yonder/tsfresh) | 9,496 | ▲ +2 | Automatic extraction of relevant features from time series: [↗](https://ossaihub.com/tool/blue-yonder-tsfresh) |
-| [anomaly-detection-resources](https://github.com/yzhao062/anomaly-detection-resources) | 9,463 | ▲ +3 | Anomaly detection related books, papers, videos, and toolboxes. Last update late 2025 for LLM and VLM works! [↗](https://ossaihub.com/tool/yzhao062-anomaly-detection-resources) |
-| [Kats](https://github.com/facebookresearch/kats) | 6,518 | ▲ +0 | Kats, a kit to analyze time series data, a lightweight, easy-to-use, generalizable, and extendable framework… [↗](https://ossaihub.com/tool/facebookresearch-kats) |
-| [chronos-forecasting](https://github.com/amazon-science/chronos-forecasting) | 6,384 | ▲ +26 | Chronos: Pretrained Models for Time Series Forecasting [↗](https://ossaihub.com/tool/amazon-science-chronos-forecasting) |
-| [PlotJuggler](https://github.com/PlotJuggler/PlotJuggler) | 6,363 | ▲ +27 | Fast, intuitive desktop tool for visualizing and analyzing time-series data from files and live streams. [↗](https://ossaihub.com/tool/plotjuggler-plotjuggler) |
-| [tsai](https://github.com/timeseriesai/tsai) | 6,157 | ▲ +4 | Time series Timeseries Deep Learning Machine Learning Python Pytorch fastai \| State-of-the-art Deep Learning… [↗](https://ossaihub.com/tool/timeseriesai-tsai) |
-| [graphite-web](https://github.com/graphite-project/graphite-web) | 6,141 | ▲ +3 | A highly scalable real-time graphing system [↗](https://ossaihub.com/tool/graphite-project-graphite-web) |
-| [gluonts](https://github.com/awslabs/gluonts) | 5,267 | ▲ +4 | Probabilistic time series modeling in Python [↗](https://ossaihub.com/tool/awslabs-gluonts) |
-| [pytorch-forecasting](https://github.com/sktime/pytorch-forecasting) | 5,013 | ▲ +2 | Time series forecasting with PyTorch [↗](https://ossaihub.com/tool/sktime-pytorch-forecasting) |
+| [qlib](https://github.com/microsoft/qlib) | 50,788 | ▲ +185 | Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exp… [↗](https://ossaihub.com/tool/microsoft-qlib) |
+| [timesfm](https://github.com/google-research/timesfm) | 35,945 | ▲ +242 | TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Resea… [↗](https://ossaihub.com/tool/google-research-timesfm) |
+| [prophet](https://github.com/meta/prophet) | 20,530 | ▲ +25 | Tool for producing high quality forecasts for time series data that has multiple seasonality with linear or n… [↗](https://ossaihub.com/tool/facebook-prophet) |
+| [FinRL](https://github.com/ai4finance-foundation/finrl) | 17,235 | ▲ +48 | FinRL®: Financial Reinforcement Learning. 🔥 [↗](https://ossaihub.com/tool/ai4finance-foundation-finrl) |
+| [Time-Series-Library](https://github.com/thuml/time-series-library) | 13,145 | ▲ +23 | A Library for Advanced Deep Time Series Models for General Time Series Analysis. [↗](https://ossaihub.com/tool/thuml-time-series-library) |
+| [statsmodels](https://github.com/statsmodels/statsmodels) | 11,780 | ▲ +12 | Statsmodels: statistical modeling and econometrics in Python [↗](https://ossaihub.com/tool/statsmodels-statsmodels) |
+| [autogluon](https://github.com/autogluon/autogluon) | 10,857 | ▲ +9 | Fast and Accurate ML in 3 Lines of Code [↗](https://ossaihub.com/tool/autogluon-autogluon) |
+| [sktime](https://github.com/sktime/sktime) | 10,114 | ▲ +8 | A unified framework for machine learning with time series [↗](https://ossaihub.com/tool/sktime-sktime) |
+| [pyod](https://github.com/yzhao062/pyod) | 10,112 | ▲ +9 | A Python library for anomaly detection across tabular, time series, graph, text, and image data. 60+ detector… [↗](https://ossaihub.com/tool/yzhao062-pyod) |
+| [vectorbt](https://github.com/polakowo/vectorbt) | 10,014 | ▲ +57 | The backtesting engine that gives you an unfair advantage. Test thousands of trading ideas in the time others… [↗](https://ossaihub.com/tool/polakowo-vectorbt) |
+| [darts](https://github.com/unit8co/darts) | 9,611 | ▲ +13 | A python library for user-friendly forecasting and anomaly detection on time series. [↗](https://ossaihub.com/tool/unit8co-darts) |
+| [tsfresh](https://github.com/blue-yonder/tsfresh) | 9,497 | ▲ +3 | Automatic extraction of relevant features from time series: [↗](https://ossaihub.com/tool/blue-yonder-tsfresh) |
+| [anomaly-detection-resources](https://github.com/yzhao062/anomaly-detection-resources) | 9,466 | ▲ +4 | Anomaly detection related books, papers, videos, and toolboxes. Last update late 2025 for LLM and VLM works! [↗](https://ossaihub.com/tool/yzhao062-anomaly-detection-resources) |
+| [Kats](https://github.com/facebookresearch/kats) | 6,519 | ▲ +1 | Kats, a kit to analyze time series data, a lightweight, easy-to-use, generalizable, and extendable framework… [↗](https://ossaihub.com/tool/facebookresearch-kats) |
+| [chronos-forecasting](https://github.com/amazon-science/chronos-forecasting) | 6,392 | ▲ +25 | Chronos: Pretrained Models for Time Series Forecasting [↗](https://ossaihub.com/tool/amazon-science-chronos-forecasting) |
+| [PlotJuggler](https://github.com/PlotJuggler/PlotJuggler) | 6,369 | ▲ +22 | Fast, intuitive desktop tool for visualizing and analyzing time-series data from files and live streams. [↗](https://ossaihub.com/tool/plotjuggler-plotjuggler) |
+| [tsai](https://github.com/timeseriesai/tsai) | 6,159 | ▲ +6 | Time series Timeseries Deep Learning Machine Learning Python Pytorch fastai \| State-of-the-art Deep Learning… [↗](https://ossaihub.com/tool/timeseriesai-tsai) |
+| [graphite-web](https://github.com/graphite-project/graphite-web) | 6,142 | ▲ +3 | A highly scalable real-time graphing system [↗](https://ossaihub.com/tool/graphite-project-graphite-web) |
+| [gluonts](https://github.com/awslabs/gluonts) | 5,268 | ▲ +3 | Probabilistic time series modeling in Python [↗](https://ossaihub.com/tool/awslabs-gluonts) |
+| [pytorch-forecasting](https://github.com/sktime/pytorch-forecasting) | 5,015 | ▲ +4 | Time series forecasting with PyTorch [↗](https://ossaihub.com/tool/sktime-pytorch-forecasting) |
 
 ## AI Coding & IDE Tools
 
@@ -127,26 +127,26 @@ Top 20 of [136 tracked AI Coding & IDE Tools tools](https://ossaihub.com/categor
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [Superpowers](https://github.com/obra/superpowers) | 330,508 | ▲ +4,877 | An agentic skills framework & software development methodology that works. [↗](https://ossaihub.com/tool/superpowers) |
-| [everything-claude-code](https://github.com/affaan-m/ECC) | 314,480 | ▲ +4,532 | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first de… [↗](https://ossaihub.com/tool/affaan-m-everything-claude-code) |
-| [OpenCode](https://github.com/anomalyco/opencode) | 230,463 | ▲ +1,549 | Open-source coding agent framework with massive adoption for autonomous code generation, refactoring, task ex… [↗](https://ossaihub.com/tool/opencode) |
-| [Agent Skills (Anthropic)](https://github.com/anthropics/skills) | 203,218 | ▲ +3,481 | Public repository for Agent Skills [↗](https://ossaihub.com/tool/skills) |
-| [Claude Code](https://github.com/anthropics/claude-code) | 157,781 | ▲ +875 | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you c… [↗](https://ossaihub.com/tool/claude-code) |
-| [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 156,921 | ▲ +3,318 | An AI SKILL that provide design intelligence for building professional UI/UX multiple platforms [↗](https://ossaihub.com/tool/nextlevelbuilder-ui-ux-pro-max-skill) |
-| [spec-kit](https://github.com/github/spec-kit) | 153,336 | ▲ +2,097 | Spec-driven development toolkit that generates working code from executable specifications using AI coding ag… [↗](https://ossaihub.com/tool/github-spec-kit) |
-| [orca](https://github.com/stablyai/orca) | 149,324 | ▲ +13,820 | Orca is the ADE for working with a fleet of parallel agents. Run any coding agent with your own subscription.… [↗](https://ossaihub.com/tool/orca) |
-| [Codex (OpenAI)](https://github.com/openai/codex) | 137,003 | ▲ +694 | Lightweight coding agent that runs in your terminal [↗](https://ossaihub.com/tool/codex) |
-| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | 109,500 | ▲ +451 | Official open-source terminal coding agent with full Gemini model access and git-aware workflows [↗](https://ossaihub.com/tool/gemini-cli) |
-| [Zed](https://github.com/zed-industries/zed) | 96,150 | ▲ +525 | High-performance native code editor (Rust/GPU-accelerated) with built-in AI completions — open-source Cursor… [↗](https://ossaihub.com/tool/zed) |
-| [OpenHands](https://github.com/OpenHands/OpenHands) | 94,696 | ▲ +474 | Open-source autonomous software engineering agent that can write code, run tests, and fix bugs like a human d… [↗](https://ossaihub.com/tool/openhands) |
-| [rtk](https://github.com/rtk-ai/rtk) | 88,435 | ▲ +755 | CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero depen… [↗](https://ossaihub.com/tool/rtk-ai-rtk) |
-| [OpenSpec](https://github.com/Fission-AI/OpenSpec) | 76,193 | ▲ +578 | Spec-driven development (SDD) for AI coding assistants. [↗](https://ossaihub.com/tool/openspec) |
-| [Cline](https://github.com/cline/cline) | 72,031 | ▲ +174 | Autonomous coding agent right in your IDE for file edits, terminal commands, browser use, and multi-step task… [↗](https://ossaihub.com/tool/cline) |
-| [Goose](https://github.com/aaif-goose/goose) | 57,209 | ▲ +280 | Terminal orchestration harness for autonomous coding agents with parallel execution and approval flows [↗](https://ossaihub.com/tool/goose) |
-| [herdr](https://github.com/herdrdev/herdr) | 53,823 | ▲ +1,225 | the runtime your coding agents live on [↗](https://ossaihub.com/tool/herdr) |
-| [dbeaver](https://github.com/dbeaver/dbeaver) | 52,591 | ▲ +71 | Free multi-platform database tool with SQL editor, schema management, and AI completion for 100+ databases. [↗](https://ossaihub.com/tool/dbeaver-dbeaver) |
-| [Aider](https://github.com/Aider-AI/aider) | 50,338 | ▲ +100 | Git-native AI pair programming in the terminal with full codebase mapping, auto-commits, and multi-file edits [↗](https://ossaihub.com/tool/aider) |
-| [chatbox](https://github.com/chatboxai/chatbox) | 42,587 | ▲ +68 | Cross-platform desktop client for ChatGPT, Claude, and other LLMs with local data storage. [↗](https://ossaihub.com/tool/chatboxai-chatbox) |
+| [Superpowers](https://github.com/obra/superpowers) | 331,539 | ▲ +4,454 | An agentic skills framework & software development methodology that works. [↗](https://ossaihub.com/tool/superpowers) |
+| [everything-claude-code](https://github.com/affaan-m/ECC) | 315,377 | ▲ +4,347 | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first de… [↗](https://ossaihub.com/tool/affaan-m-everything-claude-code) |
+| [OpenCode](https://github.com/anomalyco/opencode) | 230,707 | ▲ +1,385 | Open-source coding agent framework with massive adoption for autonomous code generation, refactoring, task ex… [↗](https://ossaihub.com/tool/opencode) |
+| [Agent Skills (Anthropic)](https://github.com/anthropics/skills) | 203,703 | ▲ +2,897 | Public repository for Agent Skills [↗](https://ossaihub.com/tool/skills) |
+| [Claude Code](https://github.com/anthropics/claude-code) | 157,935 | ▲ +768 | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you c… [↗](https://ossaihub.com/tool/claude-code) |
+| [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 157,680 | ▲ +3,211 | An AI SKILL that provide design intelligence for building professional UI/UX multiple platforms [↗](https://ossaihub.com/tool/nextlevelbuilder-ui-ux-pro-max-skill) |
+| [spec-kit](https://github.com/github/spec-kit) | 153,533 | ▲ +2,074 | Spec-driven development toolkit that generates working code from executable specifications using AI coding ag… [↗](https://ossaihub.com/tool/github-spec-kit) |
+| [orca](https://github.com/stablyai/orca) | 152,055 | ▲ +12,460 | Orca is the ADE for working with a fleet of parallel agents. Run any coding agent with your own subscription.… [↗](https://ossaihub.com/tool/orca) |
+| [Codex (OpenAI)](https://github.com/openai/codex) | 137,139 | ▲ +603 | Lightweight coding agent that runs in your terminal [↗](https://ossaihub.com/tool/codex) |
+| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | 109,533 | ▲ +364 | Official open-source terminal coding agent with full Gemini model access and git-aware workflows [↗](https://ossaihub.com/tool/gemini-cli) |
+| [Zed](https://github.com/zed-industries/zed) | 96,249 | ▲ +474 | High-performance native code editor (Rust/GPU-accelerated) with built-in AI completions — open-source Cursor… [↗](https://ossaihub.com/tool/zed) |
+| [OpenHands](https://github.com/OpenHands/OpenHands) | 94,777 | ▲ +387 | Open-source autonomous software engineering agent that can write code, run tests, and fix bugs like a human d… [↗](https://ossaihub.com/tool/openhands) |
+| [rtk](https://github.com/rtk-ai/rtk) | 88,603 | ▲ +709 | CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero depen… [↗](https://ossaihub.com/tool/rtk-ai-rtk) |
+| [OpenSpec](https://github.com/Fission-AI/OpenSpec) | 76,291 | ▲ +512 | Spec-driven development (SDD) for AI coding assistants. [↗](https://ossaihub.com/tool/openspec) |
+| [Cline](https://github.com/cline/cline) | 72,039 | ▲ +127 | Autonomous coding agent right in your IDE for file edits, terminal commands, browser use, and multi-step task… [↗](https://ossaihub.com/tool/cline) |
+| [Goose](https://github.com/aaif-goose/goose) | 57,260 | ▲ +233 | Terminal orchestration harness for autonomous coding agents with parallel execution and approval flows [↗](https://ossaihub.com/tool/goose) |
+| [herdr](https://github.com/herdrdev/herdr) | 53,972 | ▲ +985 | the runtime your coding agents live on [↗](https://ossaihub.com/tool/herdr) |
+| [dbeaver](https://github.com/dbeaver/dbeaver) | 52,608 | ▲ +67 | Free multi-platform database tool with SQL editor, schema management, and AI completion for 100+ databases. [↗](https://ossaihub.com/tool/dbeaver-dbeaver) |
+| [Aider](https://github.com/Aider-AI/aider) | 50,341 | ▲ +76 | Git-native AI pair programming in the terminal with full codebase mapping, auto-commits, and multi-file edits [↗](https://ossaihub.com/tool/aider) |
+| [chatbox](https://github.com/chatboxai/chatbox) | 42,608 | ▲ +63 | Cross-platform desktop client for ChatGPT, Claude, and other LLMs with local data storage. [↗](https://ossaihub.com/tool/chatboxai-chatbox) |
 
 ## LLMs & Foundation Models
 
@@ -154,26 +154,26 @@ Top 20 of [130 tracked LLMs & Foundation Models tools](https://ossaihub.com/cate
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [Ollama](https://github.com/ollama/ollama) | 188,755 | ▲ +797 | Simplest way to run powerful LLMs locally with one-line installer, OpenAI-compatible API, and zero-config sup… [↗](https://ossaihub.com/tool/ollama) |
-| [HuggingFace Transformers](https://github.com/huggingface/transformers) | 169,485 | ▲ +238 | The definitive library for state-of-the-art NLP, vision, and audio models — 500k+ pretrained models on the Hub [↗](https://ossaihub.com/tool/transformers) |
-| [Open WebUI](https://github.com/open-webui/open-webui) | 159,991 | ▲ +576 | Self-hosted ChatGPT-style interface for local/remote LLMs with RAG, voice I/O, custom personas, and OpenAI-co… [↗](https://ossaihub.com/tool/open-webui-open-webui) |
-| [llama.cpp](https://github.com/ggml-org/llama.cpp) | 136,933 | ▲ +825 | Most popular C/C++ inference engine for LLMs; quantize any Hugging Face model to GGUF and run on CPU, GPU, or… [↗](https://ossaihub.com/tool/llama-cpp) |
-| [DeepSeek-V3](https://github.com/deepseek-ai/deepseek-v3) | 104,952 | ▲ +60 | First open-sourced GPT-4o level MoE model with 671B total parameters and 37B active [↗](https://ossaihub.com/tool/deepseek-v3) |
-| [vLLM](https://github.com/vllm-project/vllm) | 97,974 | ▲ +497 | Fastest and most memory-efficient inference engine for LLMs with PagedAttention algorithm, 24× higher through… [↗](https://ossaihub.com/tool/vllm) |
-| [DeepSeek-R1](https://github.com/deepseek-ai/deepseek-r1) | 92,056 | ▲ +2 | First-generation reasoning model from DeepSeek with performance matching OpenAI o1 [↗](https://ossaihub.com/tool/deepseek-r1) |
-| [llm-course](https://github.com/mlabonne/llm-course) | 85,384 | ▲ +186 | Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks. [↗](https://ossaihub.com/tool/mlabonne-llm-course) |
-| [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 81,360 | ▲ +1,354 | Learn it. Build it. Ship it for others. [↗](https://ossaihub.com/tool/rohitg00-ai-engineering-from-scratch) |
-| [gpt4all](https://github.com/nomic-ai/gpt4all) | 77,337 | ▲ +8 | Ecosystem for running optimized open LLMs locally with desktop app, bindings, fine-tuned models; consumer har… [↗](https://ossaihub.com/tool/gpt4all) |
-| [LlamaFactory](https://github.com/hiyouga/llamafactory) | 76,348 | ▲ +90 | Unified platform for training 100+ LLMs/VLMs with zero-code Gradio UI, YAML configs, SFT/DPO/RLHF, and cloud… [↗](https://ossaihub.com/tool/llamafactory) |
-| [gpt_academic](https://github.com/binary-husky/gpt_academic) | 71,747 | ▲ +34 | 为GPT/GLM等LLM大语言模型提供实用化交互接口，特别优化论文阅读/润色/写作体验，模块化设计，支持自定义快捷按钮&函数插件，支持Python和C++等项目剖析&自译解功能，PDF/LaTex论文翻译&总结功能，支… [↗](https://ossaihub.com/tool/binary-husky-gpt-academic) |
-| [annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) | 67,816 | ▲ +26 | 🧑‍🏫 60+ Implementations/tutorials of deep learning papers with side-by-side notes 📝; including transformer… [↗](https://ossaihub.com/tool/labmlai-annotated-deep-learning-paper-implementations) |
-| [nanoGPT](https://github.com/karpathy/nanogpt) | 65,258 | ▲ +208 | Andrej Karpathy's cleanest educational repo for training/fine-tuning GPTs from scratch in pure PyTorch. [↗](https://ossaihub.com/tool/nanogpt) |
-| [DeepTutor](https://github.com/hkuds/deeptutor) | 64,873 | ▲ +2,672 | "DeepTutor: Agent-Native Personalized Learning Assistant" [↗](https://ossaihub.com/tool/hkuds-deeptutor) |
-| [TrendRadar](https://github.com/sansan0/trendradar) | 64,009 | ▲ +158 | ⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, and smart alerts.🎯 告别信息过载，你的… [↗](https://ossaihub.com/tool/sansan0-trendradar) |
-| [Llama 2](https://github.com/meta-llama/llama) | 59,646 | ▼ -4 | Meta's foundational open-source LLM series (7B-70B) that kicked off the open-source LLM revolution [↗](https://ossaihub.com/tool/llama-2) |
-| [Grok-1](https://github.com/xai-org/grok-1) | 52,258 | ▲ +17 | xAI's reasoning-focused large language model designed for complex problem-solving and logical inference [↗](https://ossaihub.com/tool/grok) |
-| [JeecgBoot](https://github.com/jeecgboot/jeecgboot) | 48,694 | ▲ +85 | 一款 AI 驱动的低代码平台，提供"零代码"与"代码生成"双模式——零代码模式一句话搭建系统，代码生成模式自动输出前后端代码与建表 SQL，生成即可运行。平台内置 AI 聊天助手、AI大模型、知识库、AI流程编排、MC… [↗](https://ossaihub.com/tool/jeecgboot-jeecgboot) |
-| [Exo](https://github.com/exo-explore/exo) | 48,675 | ▲ +90 | Turns everyday devices into distributed AI cluster for local P2P LLM inference across phones, laptops, Raspbe… [↗](https://ossaihub.com/tool/exo) |
+| [Ollama](https://github.com/ollama/ollama) | 188,912 | ▲ +717 | Simplest way to run powerful LLMs locally with one-line installer, OpenAI-compatible API, and zero-config sup… [↗](https://ossaihub.com/tool/ollama) |
+| [HuggingFace Transformers](https://github.com/huggingface/transformers) | 169,554 | ▲ +201 | The definitive library for state-of-the-art NLP, vision, and audio models — 500k+ pretrained models on the Hub [↗](https://ossaihub.com/tool/transformers) |
+| [Open WebUI](https://github.com/open-webui/open-webui) | 160,094 | ▲ +484 | Self-hosted ChatGPT-style interface for local/remote LLMs with RAG, voice I/O, custom personas, and OpenAI-co… [↗](https://ossaihub.com/tool/open-webui-open-webui) |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | 137,061 | ▲ +721 | Most popular C/C++ inference engine for LLMs; quantize any Hugging Face model to GGUF and run on CPU, GPU, or… [↗](https://ossaihub.com/tool/llama-cpp) |
+| [DeepSeek-V3](https://github.com/deepseek-ai/deepseek-v3) | 104,954 | ▲ +39 | First open-sourced GPT-4o level MoE model with 671B total parameters and 37B active [↗](https://ossaihub.com/tool/deepseek-v3) |
+| [vLLM](https://github.com/vllm-project/vllm) | 98,068 | ▲ +449 | Fastest and most memory-efficient inference engine for LLMs with PagedAttention algorithm, 24× higher through… [↗](https://ossaihub.com/tool/vllm) |
+| [DeepSeek-R1](https://github.com/deepseek-ai/deepseek-r1) | 92,058 | ▼ -4 | First-generation reasoning model from DeepSeek with performance matching OpenAI o1 [↗](https://ossaihub.com/tool/deepseek-r1) |
+| [llm-course](https://github.com/mlabonne/llm-course) | 85,418 | ▲ +163 | Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks. [↗](https://ossaihub.com/tool/mlabonne-llm-course) |
+| [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 81,463 | ▲ +1,132 | Learn it. Build it. Ship it for others. [↗](https://ossaihub.com/tool/rohitg00-ai-engineering-from-scratch) |
+| [gpt4all](https://github.com/nomic-ai/gpt4all) | 77,333 | ▼ -13 | Ecosystem for running optimized open LLMs locally with desktop app, bindings, fine-tuned models; consumer har… [↗](https://ossaihub.com/tool/gpt4all) |
+| [LlamaFactory](https://github.com/hiyouga/llamafactory) | 76,363 | ▲ +70 | Unified platform for training 100+ LLMs/VLMs with zero-code Gradio UI, YAML configs, SFT/DPO/RLHF, and cloud… [↗](https://ossaihub.com/tool/llamafactory) |
+| [gpt_academic](https://github.com/binary-husky/gpt_academic) | 71,748 | ▲ +24 | 为GPT/GLM等LLM大语言模型提供实用化交互接口，特别优化论文阅读/润色/写作体验，模块化设计，支持自定义快捷按钮&函数插件，支持Python和C++等项目剖析&自译解功能，PDF/LaTex论文翻译&总结功能，支… [↗](https://ossaihub.com/tool/binary-husky-gpt-academic) |
+| [annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) | 67,813 | ▲ +13 | 🧑‍🏫 60+ Implementations/tutorials of deep learning papers with side-by-side notes 📝; including transformer… [↗](https://ossaihub.com/tool/labmlai-annotated-deep-learning-paper-implementations) |
+| [nanoGPT](https://github.com/karpathy/nanogpt) | 65,289 | ▲ +185 | Andrej Karpathy's cleanest educational repo for training/fine-tuning GPTs from scratch in pure PyTorch. [↗](https://ossaihub.com/tool/nanogpt) |
+| [DeepTutor](https://github.com/hkuds/deeptutor) | 65,217 | ▲ +2,125 | "DeepTutor: Agent-Native Personalized Learning Assistant" [↗](https://ossaihub.com/tool/hkuds-deeptutor) |
+| [TrendRadar](https://github.com/sansan0/trendradar) | 64,053 | ▲ +159 | ⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, and smart alerts.🎯 告别信息过载，你的… [↗](https://ossaihub.com/tool/sansan0-trendradar) |
+| [Llama 2](https://github.com/meta-llama/llama) | 59,643 | ▼ -10 | Meta's foundational open-source LLM series (7B-70B) that kicked off the open-source LLM revolution [↗](https://ossaihub.com/tool/llama-2) |
+| [Grok-1](https://github.com/xai-org/grok-1) | 52,256 | ▲ +4 | xAI's reasoning-focused large language model designed for complex problem-solving and logical inference [↗](https://ossaihub.com/tool/grok) |
+| [JeecgBoot](https://github.com/jeecgboot/jeecgboot) | 48,710 | ▲ +74 | 一款 AI 驱动的低代码平台，提供"零代码"与"代码生成"双模式——零代码模式一句话搭建系统，代码生成模式自动输出前后端代码与建表 SQL，生成即可运行。平台内置 AI 聊天助手、AI大模型、知识库、AI流程编排、MC… [↗](https://ossaihub.com/tool/jeecgboot-jeecgboot) |
+| [Exo](https://github.com/exo-explore/exo) | 48,683 | ▲ +60 | Turns everyday devices into distributed AI cluster for local P2P LLM inference across phones, laptops, Raspbe… [↗](https://ossaihub.com/tool/exo) |
 
 ## MLOps & Deployment
 
@@ -181,26 +181,26 @@ Top 20 of [120 tracked MLOps & Deployment tools](https://ossaihub.com/categories
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [FastAPI](https://github.com/fastapi/fastapi) | 105,159 | ▲ +240 | Modern, high-performance Python web framework for building production ML APIs — automatic OpenAPI docs, async… [↗](https://ossaihub.com/tool/fastapi-tiangolo) |
-| [netdata](https://github.com/netdata/netdata) | 81,733 | ▲ +126 | Real-time, zero-configuration infrastructure monitoring with per-second metrics, ML-powered anomaly detection… [↗](https://ossaihub.com/tool/netdata-netdata) |
-| [Grafana](https://github.com/grafana/grafana) | 78,387 | ▲ +304 | Open observability platform turning Prometheus metrics into beautiful dashboards for ML model performance, pi… [↗](https://ossaihub.com/tool/grafana) |
-| [Prometheus](https://github.com/prometheus/prometheus) | 68,083 | ▲ +295 | Industry-standard monitoring and alerting toolkit for MLOps infrastructure — collects metrics from models, pi… [↗](https://ossaihub.com/tool/prometheus) |
-| [Made-With-ML](https://github.com/gokumohandas/made-with-ml) | 50,301 | ▲ +150 | Comprehensive MLOps course teaching ML design, development, deployment, and iteration with production-grade b… [↗](https://ossaihub.com/tool/gokumohandas-made-with-ml) |
-| [Apache Airflow](https://github.com/apache/airflow) | 47,785 | ▲ +137 | Platform to programmatically author, schedule, and monitor complex ML and data pipelines as directed acyclic… [↗](https://ossaihub.com/tool/apache-airflow) |
-| [Streamlit](https://github.com/streamlit/streamlit) | 46,588 | ▲ +101 | Turns Python scripts into interactive web apps in minutes — favorite for ML dashboards, data exploration tool… [↗](https://ossaihub.com/tool/streamlit) |
-| [Ray](https://github.com/ray-project/ray) | 44,427 | ▲ +56 | Distributed computing framework for scaling Python and ML workloads across clusters—unifying parallel computi… [↗](https://ossaihub.com/tool/ray) |
-| [Gradio](https://github.com/gradio-app/gradio) | 44,214 | ▲ +80 | Fastest way to turn any ML model into a beautiful, shareable web interface — supports images, audio, video, t… [↗](https://ossaihub.com/tool/gradio) |
-| [influxdb](https://github.com/influxdata/influxdb) | 31,841 | ▲ +10 | Open-source time series database built in Rust for real-time event ingestion and fast analytical queries. [↗](https://ossaihub.com/tool/influxdata-influxdb) |
-| [Helm (helm)](https://github.com/helm/helm) | 30,546 | ▲ +70 | Package manager for Kubernetes that simplifies deployment of complex MLOps applications with versioned charts… [↗](https://ossaihub.com/tool/helm) |
-| [Harbor](https://github.com/goharbor/harbor) | 29,840 | ▲ +47 | Open-source container image registry with vulnerability scanning, replication, and access control for secure… [↗](https://ossaihub.com/tool/harbor) |
-| [Loki](https://github.com/grafana/loki) | 29,314 | ▲ +79 | Grafana's horizontally scalable, cost-effective log aggregation system — go-to for MLOps log management with… [↗](https://ossaihub.com/tool/loki) |
-| [TDengine](https://github.com/taosdata/TDengine) | 25,217 | ▲ +13 | High-performance, scalable time-series database designed for Industrial IoT (IIoT) scenarios [↗](https://ossaihub.com/tool/taosdata-tdengine) |
-| [Argo CD](https://github.com/argoproj/argo-cd) | 24,735 | ▲ +55 | Declarative GitOps continuous delivery for Kubernetes — keeps MLOps infrastructure in sync with Git with zero… [↗](https://ossaihub.com/tool/argo-cd) |
-| [Prefect](https://github.com/prefecthq/prefect) | 24,268 | ▲ +44 | Modern workflow orchestration engine combining Python simplicity with enterprise-grade reliability — dynamic,… [↗](https://ossaihub.com/tool/prefect) |
-| [omlx](https://github.com/jundot/omlx) | 24,147 | ▲ +245 | LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu b… [↗](https://ossaihub.com/tool/jundot-omlx) |
-| [timescaledb](https://github.com/timescale/timescaledb) | 23,916 | ▲ +22 | A time-series database for high-performance real-time analytics packaged as a Postgres extension [↗](https://ossaihub.com/tool/timescale-timescaledb) |
-| [Jaeger](https://github.com/jaegertracing/jaeger) | 23,476 | ▲ +34 | Open-source distributed tracing system for monitoring and troubleshooting complex ML pipelines and microservi… [↗](https://ossaihub.com/tool/jaeger) |
-| [ml-engineering](https://github.com/stas00/ml-engineering) | 19,766 | ▲ +22 | Machine Learning Engineering Open Book [↗](https://ossaihub.com/tool/stas00-ml-engineering) |
+| [FastAPI](https://github.com/fastapi/fastapi) | 105,201 | ▲ +152 | Modern, high-performance Python web framework for building production ML APIs — automatic OpenAPI docs, async… [↗](https://ossaihub.com/tool/fastapi-tiangolo) |
+| [netdata](https://github.com/netdata/netdata) | 81,753 | ▲ +100 | Real-time, zero-configuration infrastructure monitoring with per-second metrics, ML-powered anomaly detection… [↗](https://ossaihub.com/tool/netdata-netdata) |
+| [Grafana](https://github.com/grafana/grafana) | 78,428 | ▲ +229 | Open observability platform turning Prometheus metrics into beautiful dashboards for ML model performance, pi… [↗](https://ossaihub.com/tool/grafana) |
+| [Prometheus](https://github.com/prometheus/prometheus) | 68,126 | ▲ +219 | Industry-standard monitoring and alerting toolkit for MLOps infrastructure — collects metrics from models, pi… [↗](https://ossaihub.com/tool/prometheus) |
+| [Made-With-ML](https://github.com/gokumohandas/made-with-ml) | 50,326 | ▲ +127 | Comprehensive MLOps course teaching ML design, development, deployment, and iteration with production-grade b… [↗](https://ossaihub.com/tool/gokumohandas-made-with-ml) |
+| [Apache Airflow](https://github.com/apache/airflow) | 47,819 | ▲ +134 | Platform to programmatically author, schedule, and monitor complex ML and data pipelines as directed acyclic… [↗](https://ossaihub.com/tool/apache-airflow) |
+| [Streamlit](https://github.com/streamlit/streamlit) | 46,605 | ▲ +94 | Turns Python scripts into interactive web apps in minutes — favorite for ML dashboards, data exploration tool… [↗](https://ossaihub.com/tool/streamlit) |
+| [Ray](https://github.com/ray-project/ray) | 44,435 | ▲ +43 | Distributed computing framework for scaling Python and ML workloads across clusters—unifying parallel computi… [↗](https://ossaihub.com/tool/ray) |
+| [Gradio](https://github.com/gradio-app/gradio) | 44,219 | ▲ +61 | Fastest way to turn any ML model into a beautiful, shareable web interface — supports images, audio, video, t… [↗](https://ossaihub.com/tool/gradio) |
+| [influxdb](https://github.com/influxdata/influxdb) | 31,842 | ▲ +7 | Open-source time series database built in Rust for real-time event ingestion and fast analytical queries. [↗](https://ossaihub.com/tool/influxdata-influxdb) |
+| [Helm (helm)](https://github.com/helm/helm) | 30,556 | ▲ +58 | Package manager for Kubernetes that simplifies deployment of complex MLOps applications with versioned charts… [↗](https://ossaihub.com/tool/helm) |
+| [Harbor](https://github.com/goharbor/harbor) | 29,846 | ▲ +38 | Open-source container image registry with vulnerability scanning, replication, and access control for secure… [↗](https://ossaihub.com/tool/harbor) |
+| [Loki](https://github.com/grafana/loki) | 29,325 | ▲ +67 | Grafana's horizontally scalable, cost-effective log aggregation system — go-to for MLOps log management with… [↗](https://ossaihub.com/tool/loki) |
+| [TDengine](https://github.com/taosdata/TDengine) | 25,219 | ▲ +11 | High-performance, scalable time-series database designed for Industrial IoT (IIoT) scenarios [↗](https://ossaihub.com/tool/taosdata-tdengine) |
+| [Argo CD](https://github.com/argoproj/argo-cd) | 24,738 | ▲ +38 | Declarative GitOps continuous delivery for Kubernetes — keeps MLOps infrastructure in sync with Git with zero… [↗](https://ossaihub.com/tool/argo-cd) |
+| [Prefect](https://github.com/prefecthq/prefect) | 24,274 | ▲ +27 | Modern workflow orchestration engine combining Python simplicity with enterprise-grade reliability — dynamic,… [↗](https://ossaihub.com/tool/prefect) |
+| [omlx](https://github.com/jundot/omlx) | 24,170 | ▲ +193 | LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu b… [↗](https://ossaihub.com/tool/jundot-omlx) |
+| [timescaledb](https://github.com/timescale/timescaledb) | 23,921 | ▲ +19 | A time-series database for high-performance real-time analytics packaged as a Postgres extension [↗](https://ossaihub.com/tool/timescale-timescaledb) |
+| [Jaeger](https://github.com/jaegertracing/jaeger) | 23,481 | ▲ +32 | Open-source distributed tracing system for monitoring and troubleshooting complex ML pipelines and microservi… [↗](https://ossaihub.com/tool/jaeger) |
+| [ml-engineering](https://github.com/stas00/ml-engineering) | 19,771 | ▲ +22 | Machine Learning Engineering Open Book [↗](https://ossaihub.com/tool/stas00-ml-engineering) |
 
 ## MCP & Tool Infrastructure
 
@@ -208,53 +208,53 @@ Top 20 of [120 tracked MCP & Tool Infrastructure tools](https://ossaihub.com/cat
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [cc-switch](https://github.com/farion1231/cc-switch) | 158,507 | ▲ +1,652 | A cross-platform desktop All-in-One assistant tool for Claude Code, Codex, OpenCode, openclaw & Gemini CLI. [↗](https://ossaihub.com/tool/farion1231-cc-switch) |
-| [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) | 98,708 | ▲ +253 | The definitive curated list of MCP servers — databases, dev tools, web scraping, file systems, and hundreds m… [↗](https://ossaihub.com/tool/awesome-mcp-servers) |
-| [MCP Servers (Official)](https://github.com/modelcontextprotocol/servers) | 92,422 | ▲ +214 | Anthropic's official collection of reference Model Context Protocol servers — filesystem, GitHub, Google Driv… [↗](https://ossaihub.com/tool/mcp-servers-official) |
-| [Sequential Thinking](https://github.com/modelcontextprotocol/servers) | 92,422 | ▲ +214 | Structured reasoning MCP server that breaks complex problems into steps, revises thoughts, branches alternati… [↗](https://ossaihub.com/tool/sequential-thinking-mcp) |
-| [Fetch MCP](https://github.com/modelcontextprotocol/servers) | 92,422 | ▲ +214 | Lightweight MCP server for fetching and cleaning web pages into structured markdown - perfect for fast, brows… [↗](https://ossaihub.com/tool/fetch-mcp) |
-| [lobehub](https://github.com/lobehub/lobehub) | 86,336 | ▲ +242 | The ultimate space for work and life — to find, build, and collaborate with agent teammates that grow with yo… [↗](https://ossaihub.com/tool/lobehub-lobehub) |
-| [Strapi MCP](https://github.com/strapi/strapi) | 73,620 | ▲ +82 | Headless CMS MCP server — flexible content management with custom APIs and webhooks for agent content workflo… [↗](https://ossaihub.com/tool/strapi-mcp) |
-| [Context7 MCP](https://github.com/upstash/context7) | 65,755 | ▲ +370 | MCP server delivering up-to-date technical documentation, code examples, and API references directly to your… [↗](https://ossaihub.com/tool/context7-mcp) |
-| [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 60,082 | ▲ +931 | MCP server giving AI coding agents control over a live Chrome browser for automation, debugging, and performa… [↗](https://ossaihub.com/tool/chromedevtools-chrome-devtools-mcp) |
-| [Appwrite MCP](https://github.com/appwrite/appwrite) | 58,720 | ▲ +160 | Self-hosted backend platform MCP server — auth, databases, storage, functions, and realtime for agent backend… [↗](https://ossaihub.com/tool/appwrite-mcp) |
-| [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 49,451 | ▲ +337 | High-performance code intelligence MCP server. Indexes codebases into a persistent knowledge graph — average… [↗](https://ossaihub.com/tool/deusdata-codebase-memory-mcp) |
-| [ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) | 42,208 | ▲ +103 | In-depth tutorials on LLMs, RAGs and real-world AI agent applications. [↗](https://ossaihub.com/tool/patchy631-ai-engineering-hub) |
-| [PostHog MCP](https://github.com/posthog/posthog) | 41,285 | ▲ +210 | Open-source product analytics MCP server — session replay, feature flags, A/B testing, and behavioral insight… [↗](https://ossaihub.com/tool/posthog-mcp) |
-| [Novu MCP](https://github.com/novuhq/novu) | 40,451 | ▲ +29 | Complete notification infrastructure MCP server — multi-channel (email, SMS, push, chat) notifications with p… [↗](https://ossaihub.com/tool/novu-mcp) |
-| [MindsDB](https://github.com/mindsdb/mindshub) | 39,904 | ▲ +16 | AI database layer with native MCP integration - lets agents query ML models, time-series data, and databases… [↗](https://ossaihub.com/tool/mindsdb) |
-| [PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | 38,817 | ▲ +185 | \[EMNLP 2025 Demo\] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Goo… [↗](https://ossaihub.com/tool/pdfmathtranslate-pdfmathtranslate) |
-| [Directus MCP](https://github.com/directus/directus) | 38,791 | ▲ +161 | Instant REST + GraphQL API MCP server over any SQL database — dynamic data access and admin for agents. [↗](https://ossaihub.com/tool/directus-mcp) |
-| [next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 37,285 | ▲ +129 | Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Cod… [↗](https://ossaihub.com/tool/next-ai-draw-io) |
-| [Blender MCP](https://github.com/ahujasid/mcp-for-blender) | 36,643 | ▲ +1,016 | MCP integration for Blender — allows agents to control 3D modeling, animation, rendering, and scene managemen… [↗](https://ossaihub.com/tool/blender-mcp) |
-| [GitHub MCP Server](https://github.com/github/github-mcp-server) | 34,900 | ▲ +185 | Official MCP server for GitHub — gives agents secure read/write access to repos, issues, PRs, and workflows w… [↗](https://ossaihub.com/tool/github-mcp-server) |
+| [cc-switch](https://github.com/farion1231/cc-switch) | 158,798 | ▲ +1,420 | A cross-platform desktop All-in-One assistant tool for Claude Code, Codex, OpenCode, openclaw & Gemini CLI. [↗](https://ossaihub.com/tool/farion1231-cc-switch) |
+| [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) | 98,754 | ▲ +230 | The definitive curated list of MCP servers — databases, dev tools, web scraping, file systems, and hundreds m… [↗](https://ossaihub.com/tool/awesome-mcp-servers) |
+| [MCP Servers (Official)](https://github.com/modelcontextprotocol/servers) | 92,467 | ▲ +200 | Anthropic's official collection of reference Model Context Protocol servers — filesystem, GitHub, Google Driv… [↗](https://ossaihub.com/tool/mcp-servers-official) |
+| [Sequential Thinking](https://github.com/modelcontextprotocol/servers) | 92,467 | ▲ +200 | Structured reasoning MCP server that breaks complex problems into steps, revises thoughts, branches alternati… [↗](https://ossaihub.com/tool/sequential-thinking-mcp) |
+| [Fetch MCP](https://github.com/modelcontextprotocol/servers) | 92,467 | ▲ +200 | Lightweight MCP server for fetching and cleaning web pages into structured markdown - perfect for fast, brows… [↗](https://ossaihub.com/tool/fetch-mcp) |
+| [lobehub](https://github.com/lobehub/lobehub) | 86,376 | ▲ +200 | The ultimate space for work and life — to find, build, and collaborate with agent teammates that grow with yo… [↗](https://ossaihub.com/tool/lobehub-lobehub) |
+| [Strapi MCP](https://github.com/strapi/strapi) | 73,646 | ▲ +92 | Headless CMS MCP server — flexible content management with custom APIs and webhooks for agent content workflo… [↗](https://ossaihub.com/tool/strapi-mcp) |
+| [Context7 MCP](https://github.com/upstash/context7) | 65,804 | ▲ +303 | MCP server delivering up-to-date technical documentation, code examples, and API references directly to your… [↗](https://ossaihub.com/tool/context7-mcp) |
+| [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 60,224 | ▲ +782 | MCP server giving AI coding agents control over a live Chrome browser for automation, debugging, and performa… [↗](https://ossaihub.com/tool/chromedevtools-chrome-devtools-mcp) |
+| [Appwrite MCP](https://github.com/appwrite/appwrite) | 58,786 | ▲ +137 | Self-hosted backend platform MCP server — auth, databases, storage, functions, and realtime for agent backend… [↗](https://ossaihub.com/tool/appwrite-mcp) |
+| [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 49,529 | ▲ +337 | High-performance code intelligence MCP server. Indexes codebases into a persistent knowledge graph — average… [↗](https://ossaihub.com/tool/deusdata-codebase-memory-mcp) |
+| [ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) | 42,230 | ▲ +82 | In-depth tutorials on LLMs, RAGs and real-world AI agent applications. [↗](https://ossaihub.com/tool/patchy631-ai-engineering-hub) |
+| [PostHog MCP](https://github.com/posthog/posthog) | 41,324 | ▲ +176 | Open-source product analytics MCP server — session replay, feature flags, A/B testing, and behavioral insight… [↗](https://ossaihub.com/tool/posthog-mcp) |
+| [Novu MCP](https://github.com/novuhq/novu) | 40,463 | ▲ +31 | Complete notification infrastructure MCP server — multi-channel (email, SMS, push, chat) notifications with p… [↗](https://ossaihub.com/tool/novu-mcp) |
+| [MindsDB](https://github.com/mindsdb/mindshub) | 39,909 | ▲ +15 | AI database layer with native MCP integration - lets agents query ML models, time-series data, and databases… [↗](https://ossaihub.com/tool/mindsdb) |
+| [PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | 38,829 | ▲ +146 | \[EMNLP 2025 Demo\] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Goo… [↗](https://ossaihub.com/tool/pdfmathtranslate-pdfmathtranslate) |
+| [Directus MCP](https://github.com/directus/directus) | 38,821 | ▲ +141 | Instant REST + GraphQL API MCP server over any SQL database — dynamic data access and admin for agents. [↗](https://ossaihub.com/tool/directus-mcp) |
+| [next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 37,320 | ▲ +126 | Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Cod… [↗](https://ossaihub.com/tool/next-ai-draw-io) |
+| [Blender MCP](https://github.com/ahujasid/mcp-for-blender) | 36,846 | ▲ +979 | MCP integration for Blender — allows agents to control 3D modeling, animation, rendering, and scene managemen… [↗](https://ossaihub.com/tool/blender-mcp) |
+| [GitHub MCP Server](https://github.com/github/github-mcp-server) | 34,929 | ▲ +153 | Official MCP server for GitHub — gives agents secure read/write access to repos, issues, PRs, and workflows w… [↗](https://ossaihub.com/tool/github-mcp-server) |
 
 ## Computer Vision
 
-Top 20 of [119 tracked Computer Vision tools](https://ossaihub.com/categories/computer-vision), by stars.
+Top 20 of [118 tracked Computer Vision tools](https://ossaihub.com/categories/computer-vision), by stars.
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [Stable Diffusion Web UI (AUTOMATIC1111)](https://github.com/automatic1111/stable-diffusion-webui) | 165,417 | ▲ +45 | Feature-rich browser interface for Stable Diffusion with img2img, inpainting, ControlNet, and 100+ extensions [↗](https://ossaihub.com/tool/stable-diffusion-webui) |
-| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | 149,509 | ▲ +1,107 | Node-based visual workflow UI for Stable Diffusion — modular graph interface for advanced image/video generat… [↗](https://ossaihub.com/tool/comfyui) |
-| [OpenCV](https://github.com/opencv/opencv) | 91,799 | ▲ +96 | The world's most widely used open-source computer vision library with 2500+ optimized algorithms for real-tim… [↗](https://ossaihub.com/tool/opencv) |
-| [MobileNetV4](https://github.com/tensorflow/models) | 77,632 | ▼ -3 | Latest mobile-optimized CNN architecture with improved accuracy-efficiency trade-off for on-device classifica… [↗](https://ossaihub.com/tool/mobilenetv4) |
-| [Ultralytics YOLO](https://github.com/ultralytics/ultralytics) | 63,901 | ▲ +190 | State-of-the-art YOLO family — YOLOv8 through YOLO11 — for real-time object detection, segmentation, pose est… [↗](https://ossaihub.com/tool/ultralytics-yolo) |
-| [yolov5](https://github.com/ultralytics/yolov5) | 58,345 | ▲ +41 | State-of-the-art real-time object detection, segmentation, and classification model based on PyTorch. [↗](https://ossaihub.com/tool/ultralytics-yolov5) |
-| [Segment Anything Model (SAM)](https://github.com/facebookresearch/segment-anything) | 55,207 | ▲ +31 | Meta AI's promptable image segmentation model that can segment any object in any image with a single click or… [↗](https://ossaihub.com/tool/segment-anything) |
-| [frigate](https://github.com/blakeblackshear/frigate) | 38,109 | ▲ +206 | NVR with realtime local object detection for IP cameras [↗](https://ossaihub.com/tool/blakeblackshear-frigate) |
-| [mediapipe](https://github.com/google-ai-edge/mediapipe) | 37,976 | ▲ +152 | Cross-platform, customizable ML solutions for live and streaming media. [↗](https://ossaihub.com/tool/google-ai-edge-mediapipe) |
-| [timm (PyTorch Image Models)](https://github.com/huggingface/pytorch-image-models) | 37,319 | ▲ +10 | PyTorch Image Models — 1000+ pre-trained image classifiers, feature extractors, and backbones in one unified… [↗](https://ossaihub.com/tool/timm) |
-| [Detectron2-ViTDet](https://github.com/facebookresearch/detectron2) | 35,015 | ▲ +9 | Meta AI's plain non-hierarchical ViT as an object detection backbone, bridging NLP-style transformers with de… [↗](https://ossaihub.com/tool/vitdet) |
-| [Diffusers](https://github.com/huggingface/diffusers) | 34,995 | ▲ +26 | 🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch. [↗](https://ossaihub.com/tool/diffusers) |
-| [OpenPose](https://github.com/cmu-perceptual-computing-lab/openpose) | 34,626 | ▲ +13 | Active community forks of OpenPose continue to improve real-time multi-person keypoint detection (body, hand,… [↗](https://ossaihub.com/tool/openpose) |
-| [ControlNet](https://github.com/lllyasviel/controlnet) | 34,159 | ▼ -6 | Neural network architecture that adds conditional spatial control to Stable Diffusion — skeleton, edge, depth… [↗](https://ossaihub.com/tool/controlnet) |
-| [MMDetection](https://github.com/open-mmlab/mmdetection) | 33,063 | ▲ +10 | OpenMMLab's comprehensive object detection toolbox with 40+ detection algorithms and 200+ pre-trained models [↗](https://ossaihub.com/tool/mmdetection) |
-| [InvokeAI](https://github.com/invoke-ai/InvokeAI) | 29,204 | ▲ +51 | Invoke is a leading creative engine for Stable Diffusion models, empowering professionals, artists, and enthu… [↗](https://ossaihub.com/tool/invokeai) |
-| [vit-pytorch](https://github.com/lucidrains/vit-pytorch) | 25,600 | ▲ +6 | Implementation of Vision Transformer, a simple way to achieve SOTA in vision classification with only a singl… [↗](https://ossaihub.com/tool/lucidrains-vit-pytorch) |
-| [MaaAssistantArknights](https://github.com/maaassistantarknights/maaassistantarknights) | 24,883 | ▲ +129 | 《明日方舟》小助手，全日常一键长草！\| A one-click tool for the daily tasks of Arknights, supporting all clients. [↗](https://ossaihub.com/tool/maaassistantarknights-maaassistantarknights) |
-| [3D Gaussian Splatting](https://github.com/graphdeco-inria/gaussian-splatting) | 24,600 | ▲ +61 | Real-time novel view synthesis using 3D Gaussian primitives — faster and higher quality than NeRF for scene r… [↗](https://ossaihub.com/tool/3d-gaussian-splatting) |
-| [learnopencv](https://github.com/spmallick/learnopencv) | 23,269 | ▲ +9 | Learn OpenCV : C++ and Python Examples [↗](https://ossaihub.com/tool/spmallick-learnopencv) |
+| [Stable Diffusion Web UI (AUTOMATIC1111)](https://github.com/automatic1111/stable-diffusion-webui) | 165,415 | ▲ +29 | Feature-rich browser interface for Stable Diffusion with img2img, inpainting, ControlNet, and 100+ extensions [↗](https://ossaihub.com/tool/stable-diffusion-webui) |
+| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | 149,683 | ▲ +977 | Node-based visual workflow UI for Stable Diffusion — modular graph interface for advanced image/video generat… [↗](https://ossaihub.com/tool/comfyui) |
+| [OpenCV](https://github.com/opencv/opencv) | 91,819 | ▲ +78 | The world's most widely used open-source computer vision library with 2500+ optimized algorithms for real-tim… [↗](https://ossaihub.com/tool/opencv) |
+| [MobileNetV4](https://github.com/tensorflow/models) | 77,629 | ▼ -6 | Latest mobile-optimized CNN architecture with improved accuracy-efficiency trade-off for on-device classifica… [↗](https://ossaihub.com/tool/mobilenetv4) |
+| [Ultralytics YOLO](https://github.com/ultralytics/ultralytics) | 63,947 | ▲ +176 | State-of-the-art YOLO family — YOLOv8 through YOLO11 — for real-time object detection, segmentation, pose est… [↗](https://ossaihub.com/tool/ultralytics-yolo) |
+| [yolov5](https://github.com/ultralytics/yolov5) | 58,347 | ▲ +34 | State-of-the-art real-time object detection, segmentation, and classification model based on PyTorch. [↗](https://ossaihub.com/tool/ultralytics-yolov5) |
+| [Segment Anything Model (SAM)](https://github.com/facebookresearch/segment-anything) | 55,211 | ▲ +26 | Meta AI's promptable image segmentation model that can segment any object in any image with a single click or… [↗](https://ossaihub.com/tool/segment-anything) |
+| [frigate](https://github.com/blakeblackshear/frigate) | 38,167 | ▲ +227 | NVR with realtime local object detection for IP cameras [↗](https://ossaihub.com/tool/blakeblackshear-frigate) |
+| [mediapipe](https://github.com/google-ai-edge/mediapipe) | 37,994 | ▲ +121 | Cross-platform, customizable ML solutions for live and streaming media. [↗](https://ossaihub.com/tool/google-ai-edge-mediapipe) |
+| [timm (PyTorch Image Models)](https://github.com/huggingface/pytorch-image-models) | 37,322 | ▲ +9 | PyTorch Image Models — 1000+ pre-trained image classifiers, feature extractors, and backbones in one unified… [↗](https://ossaihub.com/tool/timm) |
+| [Detectron2-ViTDet](https://github.com/facebookresearch/detectron2) | 35,016 | ▲ +4 | Meta AI's plain non-hierarchical ViT as an object detection backbone, bridging NLP-style transformers with de… [↗](https://ossaihub.com/tool/vitdet) |
+| [Diffusers](https://github.com/huggingface/diffusers) | 35,001 | ▲ +20 | 🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch. [↗](https://ossaihub.com/tool/diffusers) |
+| [OpenPose](https://github.com/cmu-perceptual-computing-lab/openpose) | 34,631 | ▲ +12 | Active community forks of OpenPose continue to improve real-time multi-person keypoint detection (body, hand,… [↗](https://ossaihub.com/tool/openpose) |
+| [ControlNet](https://github.com/lllyasviel/controlnet) | 34,161 | ▲ +1 | Neural network architecture that adds conditional spatial control to Stable Diffusion — skeleton, edge, depth… [↗](https://ossaihub.com/tool/controlnet) |
+| [MMDetection](https://github.com/open-mmlab/mmdetection) | 33,061 | ▲ +7 | OpenMMLab's comprehensive object detection toolbox with 40+ detection algorithms and 200+ pre-trained models [↗](https://ossaihub.com/tool/mmdetection) |
+| [InvokeAI](https://github.com/invoke-ai/InvokeAI) | 29,216 | ▲ +53 | Invoke is a leading creative engine for Stable Diffusion models, empowering professionals, artists, and enthu… [↗](https://ossaihub.com/tool/invokeai) |
+| [vit-pytorch](https://github.com/lucidrains/vit-pytorch) | 25,601 | ▲ +6 | Implementation of Vision Transformer, a simple way to achieve SOTA in vision classification with only a singl… [↗](https://ossaihub.com/tool/lucidrains-vit-pytorch) |
+| [MaaAssistantArknights](https://github.com/maaassistantarknights/maaassistantarknights) | 24,904 | ▲ +114 | 《明日方舟》小助手，全日常一键长草！\| A one-click tool for the daily tasks of Arknights, supporting all clients. [↗](https://ossaihub.com/tool/maaassistantarknights-maaassistantarknights) |
+| [3D Gaussian Splatting](https://github.com/graphdeco-inria/gaussian-splatting) | 24,614 | ▲ +50 | Real-time novel view synthesis using 3D Gaussian primitives — faster and higher quality than NeRF for scene r… [↗](https://ossaihub.com/tool/3d-gaussian-splatting) |
+| [learnopencv](https://github.com/spmallick/learnopencv) | 23,270 | ▲ +9 | Learn OpenCV : C++ and Python Examples [↗](https://ossaihub.com/tool/spmallick-learnopencv) |
 
 ## Video Generation
 
@@ -262,26 +262,26 @@ Top 20 of [112 tracked Video Generation tools](https://ossaihub.com/categories/v
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 147,093 | ▲ +1,706 | 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI work… [↗](https://ossaihub.com/tool/moneyprinterturbo) |
-| [hyperframes](https://github.com/heygen-com/hyperframes) | 94,068 | ▲ +4,743 | Write HTML. Render video. Built for agents. [↗](https://ossaihub.com/tool/hyperframes) |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 84,902 | ▲ +1,931 | World's first open-source, agentic video production system. 12 pipelines, 52 tools, 500+ agent skills. Turn y… [↗](https://ossaihub.com/tool/calesthio-openmontage) |
-| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | 30,653 | ▲ +171 | 🚀 AI 全自动短视频引擎 \| AI Fully Automated Short Video Engine [↗](https://ossaihub.com/tool/aidc-ai-pixelle-video) |
-| [Open-Sora](https://github.com/hpcaitech/open-sora) | 29,973 | ▲ +24 | Open-Sora: Democratizing Efficient Video Production for All [↗](https://ossaihub.com/tool/hpcaitech-open-sora) |
-| [generative-models](https://github.com/stability-ai/generative-models) | 27,351 | ▲ +5 | Generative Models by Stability AI [↗](https://ossaihub.com/tool/stability-ai-generative-models) |
-| [Toonflow-app](https://github.com/hbai-ltd/toonflow-app) | 23,415 | ▲ +717 | Toonflow 是开源一站式 AI 短剧创作工具，将小说、剧本快速转化为动画短剧。集成 AI 编剧、智能分镜、角色与视频生成，跨平台桌面端轻量部署，助力创作者低成本批量产出视觉内容。Toonflow is an op… [↗](https://ossaihub.com/tool/hbai-ltd-toonflow-app) |
-| [LivePortrait](https://github.com/klingairesearch/liveportrait) | 19,647 | ▲ +80 | Bring portraits to life! [↗](https://ossaihub.com/tool/klingairesearch-liveportrait) |
-| [Wan2.2](https://github.com/wan-video/wan2.2) | 19,085 | ▲ +203 | Wan: Open and Advanced Large-Scale Video Generative Models [↗](https://ossaihub.com/tool/wan-video-wan2-2) |
-| [Wan2.1](https://github.com/wan-video/wan2.1) | 17,539 | ▲ +51 | Wan: Open and Advanced Large-Scale Video Generative Models [↗](https://ossaihub.com/tool/wan-video-wan2-1) |
-| [FramePack](https://github.com/lllyasviel/framepack) | 17,409 | ▲ +20 | Lets make video diffusion practical! [↗](https://ossaihub.com/tool/lllyasviel-framepack) |
-| [Duix-Avatar](https://github.com/duixcom/duix-avatar) | 16,520 | ▲ +82 | 🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning. [↗](https://ossaihub.com/tool/duixcom-duix-avatar) |
-| [waoowaoo](https://github.com/waooAI/waoowaoo) | 15,024 | ▲ +47 | 首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film & video production. Fr… [↗](https://ossaihub.com/tool/waooai-waoowaoo) |
-| [DiffSynth-Studio](https://github.com/modelscope/diffsynth-studio) | 13,455 | ▲ +16 | Enjoy the magic of Diffusion models! [↗](https://ossaihub.com/tool/modelscope-diffsynth-studio) |
-| [CogVideo](https://github.com/zai-org/cogvideo) | 13,240 | ▲ +13 | text and image to video generation: CogVideoX (2024) and CogVideo (ICLR 2023) [↗](https://ossaihub.com/tool/thudm-cogvideo) |
-| [ViMax](https://github.com/hkuds/vimax) | 13,080 | ▲ +64 | "ViMax: Agentic Video Generation (Director, Screenwriter, Producer, and Video Generator All-in-One)" [↗](https://ossaihub.com/tool/hkuds-vimax) |
-| [HunyuanVideo](https://github.com/tencent-hunyuan/hunyuanvideo) | 12,858 | ▲ +30 | HunyuanVideo: A Systematic Framework For Large Video Generation Model [↗](https://ossaihub.com/tool/tencent-hunyuanvideo) |
-| [Wan2GP](https://github.com/deepbeepmeep/WanGP) | 12,456 | ▲ +235 | A fast AI Video Generator for the GPU Poor. Supports Wan 2.1/2.2, Qwen Image, Hunyuan Video, LTX Video and Fl… [↗](https://ossaihub.com/tool/deepbeepmeep-wan2gp) |
-| [AnimateDiff](https://github.com/guoyww/animatediff) | 12,307 | ▲ +5 | Official implementation of AnimateDiff. [↗](https://ossaihub.com/tool/guoyww-animatediff) |
-| [Open-Sora-Plan](https://github.com/pku-yuangroup/open-sora-plan) | 12,202 | ▲ +4 | This project aim to reproduce Sora (Open AI T2V model), we wish the open source community contribute to this… [↗](https://ossaihub.com/tool/pku-yuangroup-open-sora-plan) |
+| [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 147,306 | ▲ +1,504 | 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI work… [↗](https://ossaihub.com/tool/moneyprinterturbo) |
+| [hyperframes](https://github.com/heygen-com/hyperframes) | 94,846 | ▲ +4,315 | Write HTML. Render video. Built for agents. [↗](https://ossaihub.com/tool/hyperframes) |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 85,134 | ▲ +1,609 | World's first open-source, agentic video production system. 12 pipelines, 52 tools, 500+ agent skills. Turn y… [↗](https://ossaihub.com/tool/calesthio-openmontage) |
+| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | 30,676 | ▲ +129 | 🚀 AI 全自动短视频引擎 \| AI Fully Automated Short Video Engine [↗](https://ossaihub.com/tool/aidc-ai-pixelle-video) |
+| [Open-Sora](https://github.com/hpcaitech/open-sora) | 29,979 | ▲ +26 | Open-Sora: Democratizing Efficient Video Production for All [↗](https://ossaihub.com/tool/hpcaitech-open-sora) |
+| [generative-models](https://github.com/stability-ai/generative-models) | 27,351 | ▲ +4 | Generative Models by Stability AI [↗](https://ossaihub.com/tool/stability-ai-generative-models) |
+| [Toonflow-app](https://github.com/hbai-ltd/toonflow-app) | 23,540 | ▲ +635 | Toonflow 是开源一站式 AI 短剧创作工具，将小说、剧本快速转化为动画短剧。集成 AI 编剧、智能分镜、角色与视频生成，跨平台桌面端轻量部署，助力创作者低成本批量产出视觉内容。Toonflow is an op… [↗](https://ossaihub.com/tool/hbai-ltd-toonflow-app) |
+| [LivePortrait](https://github.com/klingairesearch/liveportrait) | 19,661 | ▲ +77 | Bring portraits to life! [↗](https://ossaihub.com/tool/klingairesearch-liveportrait) |
+| [Wan2.2](https://github.com/wan-video/wan2.2) | 19,129 | ▲ +187 | Wan: Open and Advanced Large-Scale Video Generative Models [↗](https://ossaihub.com/tool/wan-video-wan2-2) |
+| [Wan2.1](https://github.com/wan-video/wan2.1) | 17,551 | ▲ +55 | Wan: Open and Advanced Large-Scale Video Generative Models [↗](https://ossaihub.com/tool/wan-video-wan2-1) |
+| [FramePack](https://github.com/lllyasviel/framepack) | 17,413 | ▲ +13 | Lets make video diffusion practical! [↗](https://ossaihub.com/tool/lllyasviel-framepack) |
+| [Duix-Avatar](https://github.com/duixcom/duix-avatar) | 16,540 | ▲ +86 | 🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning. [↗](https://ossaihub.com/tool/duixcom-duix-avatar) |
+| [waoowaoo](https://github.com/waooAI/waoowaoo) | 15,030 | ▲ +41 | 首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film & video production. Fr… [↗](https://ossaihub.com/tool/waooai-waoowaoo) |
+| [DiffSynth-Studio](https://github.com/modelscope/diffsynth-studio) | 13,461 | ▲ +19 | Enjoy the magic of Diffusion models! [↗](https://ossaihub.com/tool/modelscope-diffsynth-studio) |
+| [CogVideo](https://github.com/zai-org/cogvideo) | 13,246 | ▲ +14 | text and image to video generation: CogVideoX (2024) and CogVideo (ICLR 2023) [↗](https://ossaihub.com/tool/thudm-cogvideo) |
+| [ViMax](https://github.com/hkuds/vimax) | 13,094 | ▲ +55 | "ViMax: Agentic Video Generation (Director, Screenwriter, Producer, and Video Generator All-in-One)" [↗](https://ossaihub.com/tool/hkuds-vimax) |
+| [HunyuanVideo](https://github.com/tencent-hunyuan/hunyuanvideo) | 12,867 | ▲ +35 | HunyuanVideo: A Systematic Framework For Large Video Generation Model [↗](https://ossaihub.com/tool/tencent-hunyuanvideo) |
+| [Wan2GP](https://github.com/deepbeepmeep/WanGP) | 12,499 | ▲ +212 | A fast AI Video Generator for the GPU Poor. Supports Wan 2.1/2.2, Qwen Image, Hunyuan Video, LTX Video and Fl… [↗](https://ossaihub.com/tool/deepbeepmeep-wan2gp) |
+| [AnimateDiff](https://github.com/guoyww/animatediff) | 12,307 | ▲ +3 | Official implementation of AnimateDiff. [↗](https://ossaihub.com/tool/guoyww-animatediff) |
+| [Open-Sora-Plan](https://github.com/pku-yuangroup/open-sora-plan) | 12,201 | ▲ +3 | This project aim to reproduce Sora (Open AI T2V model), we wish the open source community contribute to this… [↗](https://ossaihub.com/tool/pku-yuangroup-open-sora-plan) |
 
 ## Browser & Computer-Use Agents
 
@@ -289,26 +289,26 @@ Top 20 of [105 tracked Browser & Computer-Use Agents tools](https://ossaihub.com
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [Open Interpreter](https://github.com/openinterpreter/openinterpreter) | 69,014 | ▲ +54 | Natural language interface that lets LLMs run code, manipulate files, and control your machine locally in the… [↗](https://ossaihub.com/tool/open-interpreter-openinterpreter) |
-| [OpenManus (FoundationAgents)](https://github.com/foundationagents/openmanus) | 59,070 | ▲ +44 | Open-source AI agent framework for browser automation and computer-use tasks without API restrictions. [↗](https://ossaihub.com/tool/foundationagents-openmanus) |
-| [EasySpider](https://github.com/naibowang/easyspider) | 44,817 | ▲ +18 | A visual no-code/code-free web crawler/spider易采集：一个可视化浏览器自动化测试/数据采集/爬虫软件，可以无代码图形化的设计和执行爬虫任务。别名：ServiceWrapper… [↗](https://ossaihub.com/tool/naibowang-easyspider) |
-| [browser](https://github.com/lightpanda-io/browser) | 42,814 | ▲ +348 | Lightpanda: the headless browser designed for AI and automation [↗](https://ossaihub.com/tool/lightpanda-io-browser) |
-| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | 40,393 | ▲ +298 | Powerful browser automation MCP server based on Playwright — enables reliable web interaction, scraping, and… [↗](https://ossaihub.com/tool/playwright-mcp) |
-| [obscura](https://github.com/h4ckf0r0day/obscura) | 38,543 | ▲ +1,331 | The headless browser for AI agents and web scraping [↗](https://ossaihub.com/tool/h4ckf0r0day-obscura) |
-| [CloakBrowser](https://github.com/cloakhq/cloakbrowser) | 35,171 | ▲ +2,123 | Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level finge… [↗](https://ossaihub.com/tool/cloakhq-cloakbrowser) |
-| [cua](https://github.com/trycua/cua) | 33,635 | ▲ +774 | Open-source infrastructure for Computer-Use Agents. Sandboxes, SDKs, and benchmarks to train and evaluate AI… [↗](https://ossaihub.com/tool/trycua-cua) |
-| [OpenCLI](https://github.com/jackwener/opencli) | 31,538 | ▲ +282 | Make Any Website into CLI & Use your logged-in browser by AI agent. [↗](https://ossaihub.com/tool/jackwener-opencli) |
-| [page-agent](https://github.com/alibaba/page-agent) | 29,786 | ▲ +37 | JavaScript in-page GUI agent. Control web interfaces with natural language. [↗](https://ossaihub.com/tool/alibaba-page-agent) |
-| [agent-desktop](https://github.com/vercel-labs/agent-desktop) | 27,668 | ▲ +1,216 | Agent Desktop gives any agent reliable computer use on the desktop. Built with Rust, it sees any app's real U… [↗](https://ossaihub.com/tool/agent-desktop) |
-| [stagehand](https://github.com/browserbase/stagehand) | 26,215 | ▲ +84 | The SDK For Browser Agents [↗](https://ossaihub.com/tool/browserbase-stagehand) |
-| [OmniParser](https://github.com/microsoft/omniparser) | 25,665 | ▲ +33 | A simple screen parsing tool towards pure vision based GUI agent [↗](https://ossaihub.com/tool/microsoft-omniparser) |
-| [moli](https://github.com/lexmount/moli) | 24,776 | ▲ +259 | Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust [↗](https://ossaihub.com/tool/moli) |
-| [skyvern](https://github.com/skyvern-ai/skyvern) | 23,585 | ▲ +81 | Automate browser based workflows with AI [↗](https://ossaihub.com/tool/skyvern-ai-skyvern) |
-| [suna](https://github.com/kortix-ai/CompanyOS) | 20,843 | ▲ +51 | The Autonomous Company Operating System [↗](https://ossaihub.com/tool/kortix-ai-suna) |
-| [DeepResearch](https://github.com/alibaba-nlp/deepresearch) | 20,200 | ▲ +29 | Tongyi Deep Research, the Leading Open-source Deep Research Agent [↗](https://ossaihub.com/tool/alibaba-nlp-deepresearch) |
-| [maxun](https://github.com/getmaxun/maxun) | 18,602 | ▲ +47 | 🔥 The open-source no-code platform for web scraping, crawling, search and AI data extraction • Turn websites… [↗](https://ossaihub.com/tool/getmaxun-maxun) |
-| [web-ui](https://github.com/browser-use/web-ui) | 16,671 | ▲ +9 | 🖥️ Run AI Agent in your browser. [↗](https://ossaihub.com/tool/browser-use-web-ui) |
-| [midscene](https://github.com/web-infra-dev/midscene) | 15,826 | ▲ +82 | AI-powered vision-driven UI automation for web, mobile, and desktop platforms using natural language. [↗](https://ossaihub.com/tool/web-infra-dev-midscene) |
+| [Open Interpreter](https://github.com/openinterpreter/openinterpreter) | 69,018 | ▲ +47 | Natural language interface that lets LLMs run code, manipulate files, and control your machine locally in the… [↗](https://ossaihub.com/tool/open-interpreter-openinterpreter) |
+| [OpenManus (FoundationAgents)](https://github.com/foundationagents/openmanus) | 59,069 | ▲ +28 | Open-source AI agent framework for browser automation and computer-use tasks without API restrictions. [↗](https://ossaihub.com/tool/foundationagents-openmanus) |
+| [EasySpider](https://github.com/naibowang/easyspider) | 44,824 | ▲ +19 | A visual no-code/code-free web crawler/spider易采集：一个可视化浏览器自动化测试/数据采集/爬虫软件，可以无代码图形化的设计和执行爬虫任务。别名：ServiceWrapper… [↗](https://ossaihub.com/tool/naibowang-easyspider) |
+| [browser](https://github.com/lightpanda-io/browser) | 42,853 | ▲ +250 | Lightpanda: the headless browser designed for AI and automation [↗](https://ossaihub.com/tool/lightpanda-io-browser) |
+| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | 40,449 | ▲ +286 | Powerful browser automation MCP server based on Playwright — enables reliable web interaction, scraping, and… [↗](https://ossaihub.com/tool/playwright-mcp) |
+| [obscura](https://github.com/h4ckf0r0day/obscura) | 38,686 | ▲ +1,230 | The headless browser for AI agents and web scraping [↗](https://ossaihub.com/tool/h4ckf0r0day-obscura) |
+| [CloakBrowser](https://github.com/cloakhq/cloakbrowser) | 35,297 | ▲ +2,211 | Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level finge… [↗](https://ossaihub.com/tool/cloakhq-cloakbrowser) |
+| [cua](https://github.com/trycua/cua) | 33,813 | ▲ +844 | Open-source infrastructure for Computer-Use Agents. Sandboxes, SDKs, and benchmarks to train and evaluate AI… [↗](https://ossaihub.com/tool/trycua-cua) |
+| [OpenCLI](https://github.com/jackwener/opencli) | 31,563 | ▲ +259 | Make Any Website into CLI & Use your logged-in browser by AI agent. [↗](https://ossaihub.com/tool/jackwener-opencli) |
+| [page-agent](https://github.com/alibaba/page-agent) | 29,792 | ▲ +24 | JavaScript in-page GUI agent. Control web interfaces with natural language. [↗](https://ossaihub.com/tool/alibaba-page-agent) |
+| [agent-desktop](https://github.com/vercel-labs/agent-desktop) | 27,812 | ▲ +1,013 | Agent Desktop gives any agent reliable computer use on the desktop. Built with Rust, it sees any app's real U… [↗](https://ossaihub.com/tool/agent-desktop) |
+| [stagehand](https://github.com/browserbase/stagehand) | 26,232 | ▲ +77 | The SDK For Browser Agents [↗](https://ossaihub.com/tool/browserbase-stagehand) |
+| [OmniParser](https://github.com/microsoft/omniparser) | 25,666 | ▲ +18 | A simple screen parsing tool towards pure vision based GUI agent [↗](https://ossaihub.com/tool/microsoft-omniparser) |
+| [moli](https://github.com/lexmount/moli) | 24,820 | ▲ +303 | Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust [↗](https://ossaihub.com/tool/moli) |
+| [skyvern](https://github.com/skyvern-ai/skyvern) | 23,597 | ▲ +46 | Automate browser based workflows with AI [↗](https://ossaihub.com/tool/skyvern-ai-skyvern) |
+| [suna](https://github.com/kortix-ai/CompanyOS) | 20,848 | ▲ +44 | The Autonomous Company Operating System [↗](https://ossaihub.com/tool/kortix-ai-suna) |
+| [DeepResearch](https://github.com/alibaba-nlp/deepresearch) | 20,201 | ▲ +18 | Tongyi Deep Research, the Leading Open-source Deep Research Agent [↗](https://ossaihub.com/tool/alibaba-nlp-deepresearch) |
+| [maxun](https://github.com/getmaxun/maxun) | 18,609 | ▲ +42 | 🔥 The open-source no-code platform for web scraping, crawling, search and AI data extraction • Turn websites… [↗](https://ossaihub.com/tool/getmaxun-maxun) |
+| [web-ui](https://github.com/browser-use/web-ui) | 16,673 | ▲ +4 | 🖥️ Run AI Agent in your browser. [↗](https://ossaihub.com/tool/browser-use-web-ui) |
+| [midscene](https://github.com/web-infra-dev/midscene) | 15,842 | ▲ +62 | AI-powered vision-driven UI automation for web, mobile, and desktop platforms using natural language. [↗](https://ossaihub.com/tool/web-infra-dev-midscene) |
 
 ## Embodied AI & Robotics
 
@@ -316,26 +316,26 @@ Top 20 of [100 tracked Embodied AI & Robotics tools](https://ossaihub.com/catego
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [openpilot](https://github.com/commaai/openpilot) | 64,279 | ▲ +56 | openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ su… [↗](https://ossaihub.com/tool/commaai-openpilot) |
-| [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) | 31,010 | ▲ +42 | Python sample codes and textbook for robotics algorithms. [↗](https://ossaihub.com/tool/atsushisakai-pythonrobotics) |
-| [Hugging Face LeRobot](https://github.com/huggingface/lerobot) | 29,196 | ▲ +132 | PyTorch-native library delivering state-of-the-art vision-language-action models, datasets, and real-hardware… [↗](https://ossaihub.com/tool/huggingface-lerobot) |
-| [text-to-cad](https://github.com/earthtojake/text-to-cad) | 27,949 | ▲ +628 | A collection of agent skills for CAD, robotics and hardware design [↗](https://ossaihub.com/tool/earthtojake-text-to-cad) |
-| [AirSim Swarm](https://github.com/microsoft/airsim) | 18,646 | ▲ +12 | Microsoft's Unreal Engine-based high-fidelity drone simulator with native multi-UAV swarm support for vision-… [↗](https://ossaihub.com/tool/airsim-swarm) |
-| [Embodied-AI-Guide](https://github.com/tianxingchen/embodied-ai-guide) | 17,101 | ▲ +56 | Comprehensive Chinese/English guide to embodied AI technologies, with 10k+ stars as the most popular EAI tuto… [↗](https://ossaihub.com/tool/embodied-ai-guide) |
-| [ardupilot](https://github.com/ardupilot/ardupilot) | 16,470 | ▲ +49 | ArduPlane, ArduCopter, ArduRover, ArduSub source [↗](https://ossaihub.com/tool/ardupilot-ardupilot) |
-| [nicegui](https://github.com/zauberzeug/nicegui) | 16,368 | ▲ +14 | Python-based web UI framework with browser interface for dashboards, robotics, and smart home apps. [↗](https://ossaihub.com/tool/zauberzeug-nicegui) |
-| [stable-baselines3](https://github.com/dlr-rm/stable-baselines3) | 14,087 | ▲ +42 | PyTorch version of Stable Baselines, reliable implementations of reinforcement learning algorithms. [↗](https://ossaihub.com/tool/dlr-rm-stable-baselines3) |
-| [NVIDIA Cosmos](https://github.com/NVIDIA/cosmos) | 12,511 | ▲ +64 | NVIDIA's 2026 foundation world-model simulator for massively scalable embodied AI training and sim-to-real tr… [↗](https://ossaihub.com/tool/nvidia-cosmos) |
-| [open-source-rover](https://github.com/nasa-jpl/open-source-rover) | 9,812 | ▲ +8 | A build-it-yourself, 6-wheel rover based on the rovers on Mars! [↗](https://ossaihub.com/tool/nasa-jpl-open-source-rover) |
-| [NVIDIA Isaac Lab](https://github.com/isaac-sim/isaaclab) | 8,768 | ▲ +55 | Unified GPU-accelerated framework for scalable robot learning and sim-to-real transfer built on NVIDIA Isaac… [↗](https://ossaihub.com/tool/nvidia-isaac-lab) |
-| [OpenVLA](https://github.com/openvla/openvla) | 7,370 | ▲ +29 | Open-source 7B-parameter vision-language-action model for generalist robotic manipulation with LoRA fine-tuni… [↗](https://ossaihub.com/tool/openvla) |
-| [OpenMower](https://github.com/clemenselflein/openmower) | 6,773 | ▲ +11 | Let's upgrade cheap off-the-shelf robotic mowers to modern, smart RTK GPS based lawn mowing robots! [↗](https://ossaihub.com/tool/clemenselflein-openmower) |
-| [ROS 2](https://github.com/ros2/ros2) | 6,367 | ▲ +20 | The de-facto open middleware powering real-world AI robotics with standardized perception, planning, and cont… [↗](https://ossaihub.com/tool/ros2) |
-| [newton](https://github.com/newton-physics/newton) | 6,026 | ▲ +40 | An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting robo… [↗](https://ossaihub.com/tool/newton-physics-newton) |
-| [RLinf](https://github.com/rlinf/rlinf) | 5,763 | ▲ +52 | Scalable reinforcement learning infrastructure tailored for embodied and agentic AI research. [↗](https://ossaihub.com/tool/rlinf) |
-| [OpenCat-Quadruped-Robot](https://github.com/petoicamp/opencat-quadruped-robot) | 5,604 | ▲ +19 | An open source quadruped robot pet framework for developing Boston Dynamics-style four-legged robots that are… [↗](https://ossaihub.com/tool/petoicamp-opencat-quadruped-robot) |
-| [CADAM](https://github.com/adam-cad/cadam) | 5,471 | ▲ +14 | CADAM is the open source text-to-CAD web application [↗](https://ossaihub.com/tool/adam-cad-cadam) |
-| [robotics-coursework](https://github.com/mithi/robotics-coursework) | 5,410 | ▲ +11 | 🤖 Places where you can learn robotics (and stuff like that) online 🤖 [↗](https://ossaihub.com/tool/mithi-robotics-coursework) |
+| [openpilot](https://github.com/commaai/openpilot) | 64,288 | ▲ +53 | openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ su… [↗](https://ossaihub.com/tool/commaai-openpilot) |
+| [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) | 31,019 | ▲ +35 | Python sample codes and textbook for robotics algorithms. [↗](https://ossaihub.com/tool/atsushisakai-pythonrobotics) |
+| [Hugging Face LeRobot](https://github.com/huggingface/lerobot) | 29,212 | ▲ +109 | PyTorch-native library delivering state-of-the-art vision-language-action models, datasets, and real-hardware… [↗](https://ossaihub.com/tool/huggingface-lerobot) |
+| [text-to-cad](https://github.com/earthtojake/text-to-cad) | 28,025 | ▲ +518 | A collection of agent skills for CAD, robotics and hardware design [↗](https://ossaihub.com/tool/earthtojake-text-to-cad) |
+| [AirSim Swarm](https://github.com/microsoft/airsim) | 18,656 | ▲ +17 | Microsoft's Unreal Engine-based high-fidelity drone simulator with native multi-UAV swarm support for vision-… [↗](https://ossaihub.com/tool/airsim-swarm) |
+| [Embodied-AI-Guide](https://github.com/tianxingchen/embodied-ai-guide) | 17,112 | ▲ +49 | Comprehensive Chinese/English guide to embodied AI technologies, with 10k+ stars as the most popular EAI tuto… [↗](https://ossaihub.com/tool/embodied-ai-guide) |
+| [ardupilot](https://github.com/ardupilot/ardupilot) | 16,473 | ▲ +37 | ArduPlane, ArduCopter, ArduRover, ArduSub source [↗](https://ossaihub.com/tool/ardupilot-ardupilot) |
+| [nicegui](https://github.com/zauberzeug/nicegui) | 16,373 | ▲ +16 | Python-based web UI framework with browser interface for dashboards, robotics, and smart home apps. [↗](https://ossaihub.com/tool/zauberzeug-nicegui) |
+| [stable-baselines3](https://github.com/dlr-rm/stable-baselines3) | 14,098 | ▲ +47 | PyTorch version of Stable Baselines, reliable implementations of reinforcement learning algorithms. [↗](https://ossaihub.com/tool/dlr-rm-stable-baselines3) |
+| [NVIDIA Cosmos](https://github.com/NVIDIA/cosmos) | 12,525 | ▲ +54 | NVIDIA's 2026 foundation world-model simulator for massively scalable embodied AI training and sim-to-real tr… [↗](https://ossaihub.com/tool/nvidia-cosmos) |
+| [open-source-rover](https://github.com/nasa-jpl/open-source-rover) | 9,813 | ▲ +5 | A build-it-yourself, 6-wheel rover based on the rovers on Mars! [↗](https://ossaihub.com/tool/nasa-jpl-open-source-rover) |
+| [NVIDIA Isaac Lab](https://github.com/isaac-sim/isaaclab) | 8,780 | ▲ +49 | Unified GPU-accelerated framework for scalable robot learning and sim-to-real transfer built on NVIDIA Isaac… [↗](https://ossaihub.com/tool/nvidia-isaac-lab) |
+| [OpenVLA](https://github.com/openvla/openvla) | 7,372 | ▲ +19 | Open-source 7B-parameter vision-language-action model for generalist robotic manipulation with LoRA fine-tuni… [↗](https://ossaihub.com/tool/openvla) |
+| [OpenMower](https://github.com/clemenselflein/openmower) | 6,773 | ▲ +6 | Let's upgrade cheap off-the-shelf robotic mowers to modern, smart RTK GPS based lawn mowing robots! [↗](https://ossaihub.com/tool/clemenselflein-openmower) |
+| [ROS 2](https://github.com/ros2/ros2) | 6,371 | ▲ +18 | The de-facto open middleware powering real-world AI robotics with standardized perception, planning, and cont… [↗](https://ossaihub.com/tool/ros2) |
+| [newton](https://github.com/newton-physics/newton) | 6,032 | ▲ +29 | An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting robo… [↗](https://ossaihub.com/tool/newton-physics-newton) |
+| [RLinf](https://github.com/rlinf/rlinf) | 5,774 | ▲ +46 | Scalable reinforcement learning infrastructure tailored for embodied and agentic AI research. [↗](https://ossaihub.com/tool/rlinf) |
+| [OpenCat-Quadruped-Robot](https://github.com/petoicamp/opencat-quadruped-robot) | 5,607 | ▲ +17 | An open source quadruped robot pet framework for developing Boston Dynamics-style four-legged robots that are… [↗](https://ossaihub.com/tool/petoicamp-opencat-quadruped-robot) |
+| [CADAM](https://github.com/adam-cad/cadam) | 5,473 | ▲ +15 | CADAM is the open source text-to-CAD web application [↗](https://ossaihub.com/tool/adam-cad-cadam) |
+| [robotics-coursework](https://github.com/mithi/robotics-coursework) | 5,411 | ▲ +10 | 🤖 Places where you can learn robotics (and stuff like that) online 🤖 [↗](https://ossaihub.com/tool/mithi-robotics-coursework) |
 
 ## Model Training & Fine-Tuning
 
@@ -343,26 +343,26 @@ Top 20 of [83 tracked Model Training & Fine-Tuning tools](https://ossaihub.com/c
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [LLMs-from-scratch](https://github.com/rasbt/llms-from-scratch) | 109,399 | ▲ +422 | Sebastian Raschka's definitive PyTorch codebase for building a GPT-class LLM step-by-step — tokenization, pre… [↗](https://ossaihub.com/tool/llms-from-scratch) |
-| [PyTorch](https://github.com/pytorch/pytorch) | 105,859 | ▲ +188 | GPU-accelerated tensor library and deep learning framework with dynamic computation graphs. [↗](https://ossaihub.com/tool/pytorch-mobile) |
-| [Unsloth](https://github.com/unslothai/unsloth) | 80,601 | ▲ +459 | Fine-tune LLMs 2× faster with 70% less VRAM; run 70B models on 24GB GPU or free Colab with LoRA, DPO, GRPO su… [↗](https://ossaihub.com/tool/unsloth) |
-| [nanochat](https://github.com/karpathy/nanochat) | 61,034 | ▲ +203 | Karpathy's minimal, hackable full-stack framework for training a small high-quality LLM from scratch on a sin… [↗](https://ossaihub.com/tool/nanochat) |
-| [airllm](https://github.com/lyogavin/airllm) | 43,754 | ▲ +450 | AirLLM 70B inference with single 4GB GPU [↗](https://ossaihub.com/tool/lyogavin-airllm) |
-| [DeepSpeed](https://github.com/deepspeedai/deepspeed) | 43,384 | ▲ +26 | Microsoft's distributed training library enabling 100B+ parameter models on commodity hardware via ZeRO optim… [↗](https://ossaihub.com/tool/deepspeed) |
-| [ColossalAI](https://github.com/hpcaitech/colossalai) | 41,430 | ▲ +7 | Large-scale distributed training system with ZeRO, tensor parallelism, pipeline parallelism, and auto-paralle… [↗](https://ossaihub.com/tool/colossal-ai) |
-| [self-llm](https://github.com/datawhalechina/self-llm) | 32,900 | ▲ +52 | A comprehensive Chinese guide for deploying, using, and fine-tuning 50+ open-source LLMs locally. [↗](https://ossaihub.com/tool/datawhalechina-self-llm) |
-| [gitleaks](https://github.com/gitleaks/gitleaks) | 31,476 | ▲ +174 | Find secrets with Gitleaks 🔑 [↗](https://ossaihub.com/tool/gitleaks-gitleaks) |
-| [verl](https://github.com/verl-project/verl) | 24,424 | ▲ +86 | Volcengine's flexible, scalable RL post-training framework for LLMs — PPO, GRPO, distributed training with pr… [↗](https://ossaihub.com/tool/verl) |
-| [PEFT](https://github.com/huggingface/peft) | 21,937 | ▲ +22 | Parameter-Efficient Fine-Tuning library for Hugging Face; fine-tune billion-parameter models on consumer hard… [↗](https://ossaihub.com/tool/peft) |
-| [Megatron-LM](https://github.com/nvidia/megatron-lm) | 18,604 | ▲ +133 | NVIDIA's reference implementation for training massive transformers with tensor, pipeline, and sequence paral… [↗](https://ossaihub.com/tool/megatron-lm) |
-| [MS-SWIFT](https://github.com/modelscope/ms-swift) | 16,207 | ▲ +46 | ModelScope's Scalable Lightweight Infrastructure for Fine-Tuning: train 450+ LLMs and 200+ multimodal models… [↗](https://ossaihub.com/tool/ms-swift) |
-| [easy-dataset](https://github.com/conardli/easy-dataset) | 15,157 | ▲ +16 | A powerful tool for creating datasets for LLM fine-tuning 、RAG and Eval [↗](https://ossaihub.com/tool/conardli-easy-dataset) |
-| [litgpt](https://github.com/lightning-ai/litgpt) | 13,769 | ▲ +4 | Lightning AI's from-scratch implementations and recipes for 20+ LLMs — full control, LoRA/QLoRA, and scalable… [↗](https://ossaihub.com/tool/litgpt) |
-| [AI Toolkit (ostris)](https://github.com/ostris/ai-toolkit) | 12,758 | ▲ +57 | The ultimate training toolkit for finetuning diffusion models [↗](https://ossaihub.com/tool/ai-toolkit) |
-| [Soup](https://github.com/MakazhanAlpamys/Soup) | 10,999 | ▲ +211 | Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU. [↗](https://ossaihub.com/tool/soup) |
-| [OpenRLHF](https://github.com/openrlhf/openrlhf) | 10,193 | ▲ +13 | High-performance RLHF framework built on Ray + vLLM + DeepSpeed; PPO, DPO, KTO, REINFORCE++ for 70B+ models o… [↗](https://ossaihub.com/tool/openrlhf) |
-| [Oumi](https://github.com/oumi-ai/oumi) | 9,439 | ▼ -3 | End-to-end open platform for foundation models: training, evaluation, and deployment with reproducibility bak… [↗](https://ossaihub.com/tool/oumi) |
-| [firmware](https://github.com/meshtastic/firmware) | 8,659 | ▲ +24 | The official firmware for Meshtastic, an open-source, off-grid mesh communication system. [↗](https://ossaihub.com/tool/meshtastic-firmware) |
+| [LLMs-from-scratch](https://github.com/rasbt/llms-from-scratch) | 109,474 | ▲ +394 | Sebastian Raschka's definitive PyTorch codebase for building a GPT-class LLM step-by-step — tokenization, pre… [↗](https://ossaihub.com/tool/llms-from-scratch) |
+| [PyTorch](https://github.com/pytorch/pytorch) | 105,922 | ▲ +147 | GPU-accelerated tensor library and deep learning framework with dynamic computation graphs. [↗](https://ossaihub.com/tool/pytorch-mobile) |
+| [Unsloth](https://github.com/unslothai/unsloth) | 80,659 | ▲ +370 | Fine-tune LLMs 2× faster with 70% less VRAM; run 70B models on 24GB GPU or free Colab with LoRA, DPO, GRPO su… [↗](https://ossaihub.com/tool/unsloth) |
+| [nanochat](https://github.com/karpathy/nanochat) | 61,053 | ▲ +145 | Karpathy's minimal, hackable full-stack framework for training a small high-quality LLM from scratch on a sin… [↗](https://ossaihub.com/tool/nanochat) |
+| [airllm](https://github.com/lyogavin/airllm) | 43,839 | ▲ +379 | AirLLM 70B inference with single 4GB GPU [↗](https://ossaihub.com/tool/lyogavin-airllm) |
+| [DeepSpeed](https://github.com/deepspeedai/deepspeed) | 43,383 | ▲ +18 | Microsoft's distributed training library enabling 100B+ parameter models on commodity hardware via ZeRO optim… [↗](https://ossaihub.com/tool/deepspeed) |
+| [ColossalAI](https://github.com/hpcaitech/colossalai) | 41,429 | ▲ +2 | Large-scale distributed training system with ZeRO, tensor parallelism, pipeline parallelism, and auto-paralle… [↗](https://ossaihub.com/tool/colossal-ai) |
+| [self-llm](https://github.com/datawhalechina/self-llm) | 32,917 | ▲ +46 | A comprehensive Chinese guide for deploying, using, and fine-tuning 50+ open-source LLMs locally. [↗](https://ossaihub.com/tool/datawhalechina-self-llm) |
+| [gitleaks](https://github.com/gitleaks/gitleaks) | 31,514 | ▲ +153 | Find secrets with Gitleaks 🔑 [↗](https://ossaihub.com/tool/gitleaks-gitleaks) |
+| [verl](https://github.com/verl-project/verl) | 24,438 | ▲ +77 | Volcengine's flexible, scalable RL post-training framework for LLMs — PPO, GRPO, distributed training with pr… [↗](https://ossaihub.com/tool/verl) |
+| [PEFT](https://github.com/huggingface/peft) | 21,942 | ▲ +22 | Parameter-Efficient Fine-Tuning library for Hugging Face; fine-tune billion-parameter models on consumer hard… [↗](https://ossaihub.com/tool/peft) |
+| [Megatron-LM](https://github.com/nvidia/megatron-lm) | 18,609 | ▲ +98 | NVIDIA's reference implementation for training massive transformers with tensor, pipeline, and sequence paral… [↗](https://ossaihub.com/tool/megatron-lm) |
+| [MS-SWIFT](https://github.com/modelscope/ms-swift) | 16,214 | ▲ +35 | ModelScope's Scalable Lightweight Infrastructure for Fine-Tuning: train 450+ LLMs and 200+ multimodal models… [↗](https://ossaihub.com/tool/ms-swift) |
+| [easy-dataset](https://github.com/conardli/easy-dataset) | 15,160 | ▲ +15 | A powerful tool for creating datasets for LLM fine-tuning 、RAG and Eval [↗](https://ossaihub.com/tool/conardli-easy-dataset) |
+| [litgpt](https://github.com/lightning-ai/litgpt) | 13,771 | ▲ +3 | Lightning AI's from-scratch implementations and recipes for 20+ LLMs — full control, LoRA/QLoRA, and scalable… [↗](https://ossaihub.com/tool/litgpt) |
+| [AI Toolkit (ostris)](https://github.com/ostris/ai-toolkit) | 12,761 | ▲ +43 | The ultimate training toolkit for finetuning diffusion models [↗](https://ossaihub.com/tool/ai-toolkit) |
+| [Soup](https://github.com/MakazhanAlpamys/Soup) | 11,027 | ▲ +239 | Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU. [↗](https://ossaihub.com/tool/soup) |
+| [OpenRLHF](https://github.com/openrlhf/openrlhf) | 10,196 | ▲ +13 | High-performance RLHF framework built on Ray + vLLM + DeepSpeed; PPO, DPO, KTO, REINFORCE++ for 70B+ models o… [↗](https://ossaihub.com/tool/openrlhf) |
+| [Oumi](https://github.com/oumi-ai/oumi) | 9,440 | ▼ -2 | End-to-end open platform for foundation models: training, evaluation, and deployment with reproducibility bak… [↗](https://ossaihub.com/tool/oumi) |
+| [firmware](https://github.com/meshtastic/firmware) | 8,670 | ▲ +26 | The official firmware for Meshtastic, an open-source, off-grid mesh communication system. [↗](https://ossaihub.com/tool/meshtastic-firmware) |
 
 ## Multimodal AI
 
@@ -370,26 +370,26 @@ Top 20 of [79 tracked Multimodal AI tools](https://ossaihub.com/categories/multi
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [CLIP](https://github.com/openai/CLIP) | 34,686 | ▲ +32 | OpenAI's foundational image-text contrastive learning model—enabling zero-shot vision recognition and semanti… [↗](https://ossaihub.com/tool/clip) |
-| [MiniGPT-4](https://github.com/vision-cair/minigpt-4) | 25,549 | ▼ -3 | Vision-CAIR's early vision-language model leveraging frozen CLIP and language models for efficient visual rea… [↗](https://ossaihub.com/tool/minigpt-4) |
-| [screenpipe](https://github.com/screenpipe/screenpipe) | 22,627 | ▲ +102 | Run agents that work for you based on what you do. AI finally knows what you are doing [↗](https://ossaihub.com/tool/screenpipe-screenpipe) |
-| [Kosmos-2](https://github.com/microsoft/unilm) | 22,253 | ▲ +3 | Microsoft's grounded multimodal large language model combining vision, language, and spatial reasoning for de… [↗](https://ossaihub.com/tool/kosmos-2) |
-| [Qwen3-VL](https://github.com/qwenlm/qwen3-vl) | 20,283 | ▲ +32 | Native vision-language series with long-context visual understanding and agentic multimodal reasoning. [↗](https://ossaihub.com/tool/qwen3-vl) |
-| [OpenCLIP](https://github.com/mlfoundations/open_clip) | 14,302 | ▲ +17 | Mlfoundations' fully open CLIP implementation trained on diverse datasets (OpenAI, LAION, Metadata) with repr… [↗](https://ossaihub.com/tool/open-clip) |
-| [all-in-rag](https://github.com/datawhalechina/all-in-rag) | 13,446 | ▲ +124 | Comprehensive RAG (Retrieval-Augmented Generation) full-stack tutorial with theory, code, and production-read… [↗](https://ossaihub.com/tool/datawhalechina-all-in-rag) |
-| [rerun](https://github.com/rerun-io/rerun) | 11,899 | ▲ +39 | An open source SDK for logging, storing, querying, and visualizing multimodal and multi-rate data [↗](https://ossaihub.com/tool/rerun-io-rerun) |
-| [InternVL](https://github.com/opengvlab/internvl) | 10,175 | ▲ +3 | OpenGVLab's CVPR 2024 Oral-winning unified vision foundation model for VLMs, object detection, and semantic s… [↗](https://ossaihub.com/tool/internvl) |
-| [seatunnel](https://github.com/apache/seatunnel) | 9,846 | ▲ +16 | SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool. [↗](https://ossaihub.com/tool/apache-seatunnel) |
-| [MobileAgent](https://github.com/x-plug/mobileagent) | 9,421 | ▲ +22 | Mobile-Agent: The Powerful GUI Agent Family [↗](https://ossaihub.com/tool/x-plug-mobileagent) |
-| [ImageBind](https://github.com/facebookresearch/imagebind) | 9,087 | ▲ +1 | Meta's unified embedding space across 6 modalities (image, text, audio, video, thermal, depth) enabling cross… [↗](https://ossaihub.com/tool/imagebind) |
-| [nexa-sdk](https://github.com/qualcomm/GenieX) | 8,569 | ▲ +19 | Run frontier LLMs and VLMs with day-0 model support across GPU, NPU, and CPU, with comprehensive runtime cove… [↗](https://ossaihub.com/tool/qualcomm-nexa-sdk) |
-| [mlx-audio](https://github.com/Neywa-Labs/mlx-audio) | 8,364 | ▲ +36 | A text-to-speech (TTS), speech-to-text (STT) and speech-to-speech (STS) library built on Apple's MLX framewor… [↗](https://ossaihub.com/tool/blaizzy-mlx-audio) |
-| [Vision-Agents](https://github.com/GetStream/Agents) | 8,227 | ▲ +11 | Open Vision Agents by Stream. Build voice and vision agents quickly with any model or video provider. Uses St… [↗](https://ossaihub.com/tool/getstream-vision-agents) |
-| [CogVLM](https://github.com/zai-org/CogVLM) | 6,741 | ▼ -1 | Robust vision-language model with excellent OCR and document capabilities — community extensions keep it rele… [↗](https://ossaihub.com/tool/cogvlm-thudm) |
-| [genkit](https://github.com/genkit-ai/genkit) | 6,659 | ▲ +39 | Open-source framework for building AI-powered apps in JavaScript, Go, and Python, built and used in productio… [↗](https://ossaihub.com/tool/genkit-ai-genkit) |
-| [ai-notes](https://github.com/swyxio/ai-notes) | 6,255 | ▼ -2 | notes for software engineers getting up to speed on new AI developments. Serves as datastore for https://late… [↗](https://ossaihub.com/tool/swyxio-ai-notes) |
-| [Chinese-CLIP](https://github.com/ofa-sys/chinese-clip) | 6,064 | ▲ +4 | Chinese version of CLIP which achieves Chinese cross-modal retrieval and representation generation. [↗](https://ossaihub.com/tool/ofa-sys-chinese-clip) |
-| [mlx-vlm](https://github.com/Neywa-Labs/mlx-vlm) | 5,959 | ▲ +30 | MLX-VLM is a package for inference and fine-tuning of Vision Language Models (VLMs) on your Mac using MLX. [↗](https://ossaihub.com/tool/mlx-vlm) |
+| [CLIP](https://github.com/openai/CLIP) | 34,689 | ▲ +24 | OpenAI's foundational image-text contrastive learning model—enabling zero-shot vision recognition and semanti… [↗](https://ossaihub.com/tool/clip) |
+| [MiniGPT-4](https://github.com/vision-cair/minigpt-4) | 25,545 | ▼ -8 | Vision-CAIR's early vision-language model leveraging frozen CLIP and language models for efficient visual rea… [↗](https://ossaihub.com/tool/minigpt-4) |
+| [screenpipe](https://github.com/screenpipe/screenpipe) | 22,642 | ▲ +89 | Run agents that work for you based on what you do. AI finally knows what you are doing [↗](https://ossaihub.com/tool/screenpipe-screenpipe) |
+| [Kosmos-2](https://github.com/microsoft/unilm) | 22,254 | ▲ +1 | Microsoft's grounded multimodal large language model combining vision, language, and spatial reasoning for de… [↗](https://ossaihub.com/tool/kosmos-2) |
+| [Qwen3-VL](https://github.com/qwenlm/qwen3-vl) | 20,289 | ▲ +25 | Native vision-language series with long-context visual understanding and agentic multimodal reasoning. [↗](https://ossaihub.com/tool/qwen3-vl) |
+| [OpenCLIP](https://github.com/mlfoundations/open_clip) | 14,305 | ▲ +13 | Mlfoundations' fully open CLIP implementation trained on diverse datasets (OpenAI, LAION, Metadata) with repr… [↗](https://ossaihub.com/tool/open-clip) |
+| [all-in-rag](https://github.com/datawhalechina/all-in-rag) | 13,482 | ▲ +115 | Comprehensive RAG (Retrieval-Augmented Generation) full-stack tutorial with theory, code, and production-read… [↗](https://ossaihub.com/tool/datawhalechina-all-in-rag) |
+| [rerun](https://github.com/rerun-io/rerun) | 11,910 | ▲ +42 | An open source SDK for logging, storing, querying, and visualizing multimodal and multi-rate data [↗](https://ossaihub.com/tool/rerun-io-rerun) |
+| [InternVL](https://github.com/opengvlab/internvl) | 10,177 | ▲ +5 | OpenGVLab's CVPR 2024 Oral-winning unified vision foundation model for VLMs, object detection, and semantic s… [↗](https://ossaihub.com/tool/internvl) |
+| [seatunnel](https://github.com/apache/seatunnel) | 9,852 | ▲ +17 | SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool. [↗](https://ossaihub.com/tool/apache-seatunnel) |
+| [MobileAgent](https://github.com/x-plug/mobileagent) | 9,424 | ▲ +16 | Mobile-Agent: The Powerful GUI Agent Family [↗](https://ossaihub.com/tool/x-plug-mobileagent) |
+| [ImageBind](https://github.com/facebookresearch/imagebind) | 9,086 | ▼ -1 | Meta's unified embedding space across 6 modalities (image, text, audio, video, thermal, depth) enabling cross… [↗](https://ossaihub.com/tool/imagebind) |
+| [nexa-sdk](https://github.com/qualcomm/GenieX) | 8,573 | ▲ +20 | Run frontier LLMs and VLMs with day-0 model support across GPU, NPU, and CPU, with comprehensive runtime cove… [↗](https://ossaihub.com/tool/qualcomm-nexa-sdk) |
+| [mlx-audio](https://github.com/Neywa-Labs/mlx-audio) | 8,372 | ▲ +33 | A text-to-speech (TTS), speech-to-text (STT) and speech-to-speech (STS) library built on Apple's MLX framewor… [↗](https://ossaihub.com/tool/blaizzy-mlx-audio) |
+| [Vision-Agents](https://github.com/GetStream/Agents) | 8,223 | ▲ +0 | Open Vision Agents by Stream. Build voice and vision agents quickly with any model or video provider. Uses St… [↗](https://ossaihub.com/tool/getstream-vision-agents) |
+| [CogVLM](https://github.com/zai-org/CogVLM) | 6,739 | ▼ -4 | Robust vision-language model with excellent OCR and document capabilities — community extensions keep it rele… [↗](https://ossaihub.com/tool/cogvlm-thudm) |
+| [genkit](https://github.com/genkit-ai/genkit) | 6,675 | ▲ +51 | Open-source framework for building AI-powered apps in JavaScript, Go, and Python, built and used in productio… [↗](https://ossaihub.com/tool/genkit-ai-genkit) |
+| [ai-notes](https://github.com/swyxio/ai-notes) | 6,255 | ▼ -1 | notes for software engineers getting up to speed on new AI developments. Serves as datastore for https://late… [↗](https://ossaihub.com/tool/swyxio-ai-notes) |
+| [Chinese-CLIP](https://github.com/ofa-sys/chinese-clip) | 6,066 | ▲ +6 | Chinese version of CLIP which achieves Chinese cross-modal retrieval and representation generation. [↗](https://ossaihub.com/tool/ofa-sys-chinese-clip) |
+| [mlx-vlm](https://github.com/Neywa-Labs/mlx-vlm) | 5,961 | ▲ +24 | MLX-VLM is a package for inference and fine-tuning of Vision Language Models (VLMs) on your Mac using MLX. [↗](https://ossaihub.com/tool/mlx-vlm) |
 
 ## Document Intelligence & Parsing
 
@@ -397,26 +397,26 @@ Top 20 of [77 tracked Document Intelligence & Parsing tools](https://ossaihub.co
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [firecrawl](https://github.com/firecrawl/firecrawl) | 214,442 | ▲ +5,940 | API to search, scrape, and interact with the web at scale, powering AI agents with clean data. [↗](https://ossaihub.com/tool/firecrawl-firecrawl) |
-| [markitdown](https://github.com/microsoft/markitdown) | 199,310 | ▲ +1,109 | Lightweight Python utility converting various document formats to Markdown for LLM consumption. [↗](https://ossaihub.com/tool/microsoft-markitdown) |
-| [Scrapling](https://github.com/d4vinci/scrapling) | 107,467 | ▲ +1,995 | 🕷️ An adaptive Web Scraping framework that handles everything from a single request to a full-scale crawl! [↗](https://ossaihub.com/tool/d4vinci-scrapling) |
-| [PaddleOCR](https://github.com/paddlepaddle/paddleocr) | 93,574 | ▲ +447 | Baidu's rich, practical OCR tools with 80+ languages, ultra-lightweight models, and document layout analysis [↗](https://ossaihub.com/tool/paddleocr) |
-| [MinerU](https://github.com/opendatalab/mineru) | 84,598 | ▲ +322 | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflow… [↗](https://ossaihub.com/tool/opendatalab-mineru) |
-| [tesseract (tesseract-ocr)](https://github.com/tesseract-ocr/tesseract) | 77,747 | ▲ +104 | Open-source OCR engine using LSTM neural nets to recognize text in 100+ languages from images. [↗](https://ossaihub.com/tool/tesseract-ocr-tesseract) |
-| [Docling](https://github.com/docling-project/docling) | 71,281 | ▲ +314 | Universal document parser that turns PDFs/DOCX/PPTX/images/audio/LaTeX into clean structured Markdown/JSON. [↗](https://ossaihub.com/tool/docling-ds4sd) |
-| [Umi-OCR](https://github.com/hiroi-sora/umi-ocr) | 49,142 | ▲ +206 | OCR software, free and offline. 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。内置多国语言库。 [↗](https://ossaihub.com/tool/hiroi-sora-umi-ocr) |
-| [marker](https://github.com/datalab-to/marker) | 41,147 | ▲ +95 | Convert PDFs, images, and documents to markdown, JSON, or HTML with state-of-the-art accuracy. [↗](https://ossaihub.com/tool/datalab-to-marker) |
-| [tesseract.js](https://github.com/naptha/tesseract.js) | 38,881 | ▲ +28 | JavaScript OCR library that extracts text from images in 100+ languages using WebAssembly Tesseract. [↗](https://ossaihub.com/tool/naptha-tesseract-js) |
-| [OCRmyPDF](https://github.com/ocrmypdf/ocrmypdf) | 35,452 | ▲ +66 | OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched [↗](https://ossaihub.com/tool/ocrmypdf-ocrmypdf) |
-| [Detectron2](https://github.com/facebookresearch/detectron2) | 35,015 | ▲ +9 | Facebook AI Research's next-generation platform for object detection, segmentation, and keypoint detection bu… [↗](https://ossaihub.com/tool/detectron2) |
-| [opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) | 30,381 | ▲ +19 | PDF Parser for AI-ready data. Automate PDF accessibility. Open-source. [↗](https://ossaihub.com/tool/opendataloader-project-opendataloader-pdf) |
-| [EasyOCR](https://github.com/jaidedai/easyocr) | 30,184 | ▲ +19 | Ready-to-use OCR for 80+ languages with single-line API and GPU support. [↗](https://ossaihub.com/tool/easyocr) |
-| [surya](https://github.com/datalab-to/surya) | 21,636 | ▲ +18 | OCR, layout analysis, reading order, table recognition in 90+ languages [↗](https://ossaihub.com/tool/datalab-to-surya) |
-| [pdf-inspector](https://github.com/firecrawl/pdf-inspector) | 20,172 | ▲ +69 | Fast Rust library for PDF inspection, classification, and text extraction. Intelligently detects scanned vs t… [↗](https://ossaihub.com/tool/firecrawl-pdf-inspector) |
-| [unstructured](https://github.com/unstructured-io/unstructured) | 15,810 | ▲ +32 | Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming… [↗](https://ossaihub.com/tool/unstructured-io-unstructured) |
-| [Skill_Seekers](https://github.com/yusufkaraaslan/skill_seekers) | 15,398 | ▲ +34 | Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict d… [↗](https://ossaihub.com/tool/yusufkaraaslan-skill-seekers) |
-| [ddddocr](https://github.com/sml2h3/ddddocr) | 14,994 | ▲ +25 | 带带弟弟 通用验证码识别OCR pypi版 [↗](https://ossaihub.com/tool/sml2h3-ddddocr) |
-| [liteparse](https://github.com/run-llama/liteparse) | 13,560 | ▲ +312 | A fast, helpful, and open-source document parser [↗](https://ossaihub.com/tool/run-llama-liteparse) |
+| [firecrawl](https://github.com/firecrawl/firecrawl) | 215,529 | ▲ +4,960 | API to search, scrape, and interact with the web at scale, powering AI agents with clean data. [↗](https://ossaihub.com/tool/firecrawl-firecrawl) |
+| [markitdown](https://github.com/microsoft/markitdown) | 199,528 | ▲ +976 | Lightweight Python utility converting various document formats to Markdown for LLM consumption. [↗](https://ossaihub.com/tool/microsoft-markitdown) |
+| [Scrapling](https://github.com/d4vinci/scrapling) | 107,707 | ▲ +1,787 | 🕷️ An adaptive Web Scraping framework that handles everything from a single request to a full-scale crawl! [↗](https://ossaihub.com/tool/d4vinci-scrapling) |
+| [PaddleOCR](https://github.com/paddlepaddle/paddleocr) | 93,642 | ▲ +344 | Baidu's rich, practical OCR tools with 80+ languages, ultra-lightweight models, and document layout analysis [↗](https://ossaihub.com/tool/paddleocr) |
+| [MinerU](https://github.com/opendatalab/mineru) | 84,662 | ▲ +292 | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflow… [↗](https://ossaihub.com/tool/opendatalab-mineru) |
+| [tesseract (tesseract-ocr)](https://github.com/tesseract-ocr/tesseract) | 77,760 | ▲ +87 | Open-source OCR engine using LSTM neural nets to recognize text in 100+ languages from images. [↗](https://ossaihub.com/tool/tesseract-ocr-tesseract) |
+| [Docling](https://github.com/docling-project/docling) | 71,360 | ▲ +262 | Universal document parser that turns PDFs/DOCX/PPTX/images/audio/LaTeX into clean structured Markdown/JSON. [↗](https://ossaihub.com/tool/docling-ds4sd) |
+| [Umi-OCR](https://github.com/hiroi-sora/umi-ocr) | 49,173 | ▲ +168 | OCR software, free and offline. 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。内置多国语言库。 [↗](https://ossaihub.com/tool/hiroi-sora-umi-ocr) |
+| [marker](https://github.com/datalab-to/marker) | 41,166 | ▲ +81 | Convert PDFs, images, and documents to markdown, JSON, or HTML with state-of-the-art accuracy. [↗](https://ossaihub.com/tool/datalab-to-marker) |
+| [tesseract.js](https://github.com/naptha/tesseract.js) | 38,884 | ▲ +29 | JavaScript OCR library that extracts text from images in 100+ languages using WebAssembly Tesseract. [↗](https://ossaihub.com/tool/naptha-tesseract-js) |
+| [OCRmyPDF](https://github.com/ocrmypdf/ocrmypdf) | 35,460 | ▲ +53 | OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched [↗](https://ossaihub.com/tool/ocrmypdf-ocrmypdf) |
+| [Detectron2](https://github.com/facebookresearch/detectron2) | 35,016 | ▲ +4 | Facebook AI Research's next-generation platform for object detection, segmentation, and keypoint detection bu… [↗](https://ossaihub.com/tool/detectron2) |
+| [opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) | 30,382 | ▲ +8 | PDF Parser for AI-ready data. Automate PDF accessibility. Open-source. [↗](https://ossaihub.com/tool/opendataloader-project-opendataloader-pdf) |
+| [EasyOCR](https://github.com/jaidedai/easyocr) | 30,190 | ▲ +14 | Ready-to-use OCR for 80+ languages with single-line API and GPU support. [↗](https://ossaihub.com/tool/easyocr) |
+| [surya](https://github.com/datalab-to/surya) | 21,637 | ▲ +11 | OCR, layout analysis, reading order, table recognition in 90+ languages [↗](https://ossaihub.com/tool/datalab-to-surya) |
+| [pdf-inspector](https://github.com/firecrawl/pdf-inspector) | 20,188 | ▲ +76 | Fast Rust library for PDF inspection, classification, and text extraction. Intelligently detects scanned vs t… [↗](https://ossaihub.com/tool/firecrawl-pdf-inspector) |
+| [unstructured](https://github.com/unstructured-io/unstructured) | 15,813 | ▲ +20 | Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming… [↗](https://ossaihub.com/tool/unstructured-io-unstructured) |
+| [Skill_Seekers](https://github.com/yusufkaraaslan/skill_seekers) | 15,405 | ▲ +35 | Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict d… [↗](https://ossaihub.com/tool/yusufkaraaslan-skill-seekers) |
+| [ddddocr](https://github.com/sml2h3/ddddocr) | 14,996 | ▲ +18 | 带带弟弟 通用验证码识别OCR pypi版 [↗](https://ossaihub.com/tool/sml2h3-ddddocr) |
+| [liteparse](https://github.com/run-llama/liteparse) | 13,584 | ▲ +182 | A fast, helpful, and open-source document parser [↗](https://ossaihub.com/tool/run-llama-liteparse) |
 
 ## Audio & Music AI
 
@@ -424,26 +424,26 @@ Top 20 of [73 tracked Audio & Music AI tools](https://ossaihub.com/categories/au
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [OmniVoice-Studio](https://github.com/debpalash/VoiceStudio) | 121,405 | ▲ +3,825 | The open-source ElevenLabs alternative. Local voice cloning, design, creation and cinematic video dubbing wit… [↗](https://ossaihub.com/tool/debpalash-omnivoice-studio) |
-| [VibeVoice](https://github.com/microsoft/vibevoice) | 57,659 | ▲ +126 | Microsoft's open audio stack for TTS/ASR/voice cloning running locally with long-form support. [↗](https://ossaihub.com/tool/vibevoice) |
-| [Coqui TTS](https://github.com/coqui-ai/TTS) | 46,292 | ▲ +18 | Deep learning toolkit for Text-to-Speech synthesis with 1100+ pre-trained voices and fine-tuning support [↗](https://ossaihub.com/tool/coqui-tts) |
-| [VoxCPM](https://github.com/openbmb/voxcpm) | 43,452 | ▲ +507 | Tokenizer-free TTS for context-aware generation and true-to-life zero-shot cloning with fine-grained traits. [↗](https://ossaihub.com/tool/voxcpm) |
-| [ChatTTS](https://github.com/2noise/chattts) | 40,052 | ▲ +17 | Conversational TTS optimized for LLM assistants with natural dialogue, laughter, and multi-speaker support. [↗](https://ossaihub.com/tool/chattts) |
-| [RVC](https://github.com/rvc-project/retrieval-based-voice-conversion-webui) | 39,420 | ▲ +135 | Most popular open-source real-time voice conversion tool with high-quality voice cloning and minimal training… [↗](https://ossaihub.com/tool/rvc) |
-| [OpenVoice](https://github.com/myshell-ai/openvoice) | 38,371 | ▲ +53 | Instant voice cloning with granular control over emotion, accent, rhythm, and intonation—zero-shot and cross-… [↗](https://ossaihub.com/tool/openvoice) |
-| [Fish Speech](https://github.com/fishaudio/fish-speech) | 33,954 | ▲ +106 | High-quality multilingual TTS with excellent Chinese/English support, zero-shot cloning, and fast inference [↗](https://ossaihub.com/tool/fish-speech) |
-| [Ultimate Vocal Remover](https://github.com/anjok07/ultimatevocalremovergui) | 27,481 | ▲ +133 | Most popular GUI tool for vocal/instrumental separation combining multiple models (MDX-Net, Demucs, VR) [↗](https://ossaihub.com/tool/ultimate-vocal-remover) |
-| [IndexTTS-2](https://github.com/index-tts/index-tts) | 25,371 | ▲ +104 | Industrial-level zero-shot TTS with precise duration control and scalable natural generation. [↗](https://ossaihub.com/tool/indextts-2) |
-| [CosyVoice](https://github.com/QwenAudio/CosyVoice) | 24,593 | ▲ +99 | Zero-shot multilingual TTS with excellent expressiveness, emotion, and style transfer support [↗](https://ossaihub.com/tool/cosyvoice2) |
-| [AudioCraft](https://github.com/facebookresearch/audiocraft) | 23,988 | ▲ +37 | Meta's foundational framework for text-to-music and audio generation (MusicGen family). [↗](https://ossaihub.com/tool/audiocraft) |
-| [ebook2audiobook](https://github.com/drewthomasson/ebook2audiobook) | 20,720 | ▲ +68 | Generate audiobooks from e-books, voice cloning & 1158+ languages! [↗](https://ossaihub.com/tool/drewthomasson-ebook2audiobook) |
-| [VideoLingo](https://github.com/huanshere/videolingo) | 19,454 | ▲ +77 | Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video… [↗](https://ossaihub.com/tool/huanshere-videolingo) |
-| [Dia2](https://github.com/nari-labs/dia) | 19,434 | ▲ +17 | TTS model for ultra-realistic dialogue generation in one pass with emotion/tone control from audio conditioni… [↗](https://ossaihub.com/tool/dia2) |
-| [F5-TTS](https://github.com/swivid/f5-tts) | 15,707 | ▲ +61 | Ultra-fast non-autoregressive TTS with strong zero-shot cloning and natural prosody for real-time application… [↗](https://ossaihub.com/tool/f5-tts) |
-| [Qwen3-TTS (QwenLM)](https://github.com/qwenlm/qwen3-tts) | 14,809 | ▲ +184 | Alibaba's Qwen3-series TTS with ultra-high-quality cloning, free-form voice design, vivid multilingual genera… [↗](https://ossaihub.com/tool/qwen3-tts-qwenlm) |
-| [YuE](https://github.com/multimodal-art-projection/yue) | 13,839 | ▲ +134 | Open full-song music foundation model transforming lyrics into complete tracks with vocals and instrumentatio… [↗](https://ossaihub.com/tool/yue-music) |
-| [Pocket TTS](https://github.com/kyutai-labs/moshi) | 11,630 | ▲ +42 | Ultra-lightweight 100M-param TTS with 5-second voice cloning for edge devices. [↗](https://ossaihub.com/tool/pocket-tts) |
-| [Kokoro](https://github.com/hexgrad/kokoro) | 10,514 | ▲ +170 | Highly natural, low-latency TTS with strong cloning and actor-like expressiveness. [↗](https://ossaihub.com/tool/kokoro-tts) |
+| [OmniVoice-Studio](https://github.com/debpalash/VoiceStudio) | 121,872 | ▲ +3,173 | The open-source ElevenLabs alternative. Local voice cloning, design, creation and cinematic video dubbing wit… [↗](https://ossaihub.com/tool/debpalash-omnivoice-studio) |
+| [VibeVoice](https://github.com/microsoft/vibevoice) | 57,676 | ▲ +113 | Microsoft's open audio stack for TTS/ASR/voice cloning running locally with long-form support. [↗](https://ossaihub.com/tool/vibevoice) |
+| [Coqui TTS](https://github.com/coqui-ai/TTS) | 46,292 | ▲ +7 | Deep learning toolkit for Text-to-Speech synthesis with 1100+ pre-trained voices and fine-tuning support [↗](https://ossaihub.com/tool/coqui-tts) |
+| [VoxCPM](https://github.com/openbmb/voxcpm) | 43,513 | ▲ +511 | Tokenizer-free TTS for context-aware generation and true-to-life zero-shot cloning with fine-grained traits. [↗](https://ossaihub.com/tool/voxcpm) |
+| [ChatTTS](https://github.com/2noise/chattts) | 40,056 | ▲ +18 | Conversational TTS optimized for LLM assistants with natural dialogue, laughter, and multi-speaker support. [↗](https://ossaihub.com/tool/chattts) |
+| [RVC](https://github.com/rvc-project/retrieval-based-voice-conversion-webui) | 39,437 | ▲ +124 | Most popular open-source real-time voice conversion tool with high-quality voice cloning and minimal training… [↗](https://ossaihub.com/tool/rvc) |
+| [OpenVoice](https://github.com/myshell-ai/openvoice) | 38,370 | ▲ +33 | Instant voice cloning with granular control over emotion, accent, rhythm, and intonation—zero-shot and cross-… [↗](https://ossaihub.com/tool/openvoice) |
+| [Fish Speech](https://github.com/fishaudio/fish-speech) | 33,964 | ▲ +85 | High-quality multilingual TTS with excellent Chinese/English support, zero-shot cloning, and fast inference [↗](https://ossaihub.com/tool/fish-speech) |
+| [Ultimate Vocal Remover](https://github.com/anjok07/ultimatevocalremovergui) | 27,490 | ▲ +90 | Most popular GUI tool for vocal/instrumental separation combining multiple models (MDX-Net, Demucs, VR) [↗](https://ossaihub.com/tool/ultimate-vocal-remover) |
+| [IndexTTS-2](https://github.com/index-tts/index-tts) | 25,387 | ▲ +74 | Industrial-level zero-shot TTS with precise duration control and scalable natural generation. [↗](https://ossaihub.com/tool/indextts-2) |
+| [CosyVoice](https://github.com/QwenAudio/CosyVoice) | 24,606 | ▲ +86 | Zero-shot multilingual TTS with excellent expressiveness, emotion, and style transfer support [↗](https://ossaihub.com/tool/cosyvoice2) |
+| [AudioCraft](https://github.com/facebookresearch/audiocraft) | 23,992 | ▲ +17 | Meta's foundational framework for text-to-music and audio generation (MusicGen family). [↗](https://ossaihub.com/tool/audiocraft) |
+| [ebook2audiobook](https://github.com/drewthomasson/ebook2audiobook) | 20,747 | ▲ +74 | Generate audiobooks from e-books, voice cloning & 1158+ languages! [↗](https://ossaihub.com/tool/drewthomasson-ebook2audiobook) |
+| [VideoLingo](https://github.com/huanshere/videolingo) | 19,474 | ▲ +76 | Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video… [↗](https://ossaihub.com/tool/huanshere-videolingo) |
+| [Dia2](https://github.com/nari-labs/dia) | 19,434 | ▲ +8 | TTS model for ultra-realistic dialogue generation in one pass with emotion/tone control from audio conditioni… [↗](https://ossaihub.com/tool/dia2) |
+| [F5-TTS](https://github.com/swivid/f5-tts) | 15,711 | ▲ +44 | Ultra-fast non-autoregressive TTS with strong zero-shot cloning and natural prosody for real-time application… [↗](https://ossaihub.com/tool/f5-tts) |
+| [Qwen3-TTS (QwenLM)](https://github.com/qwenlm/qwen3-tts) | 14,838 | ▲ +178 | Alibaba's Qwen3-series TTS with ultra-high-quality cloning, free-form voice design, vivid multilingual genera… [↗](https://ossaihub.com/tool/qwen3-tts-qwenlm) |
+| [YuE](https://github.com/multimodal-art-projection/yue) | 13,856 | ▲ +102 | Open full-song music foundation model transforming lyrics into complete tracks with vocals and instrumentatio… [↗](https://ossaihub.com/tool/yue-music) |
+| [Pocket TTS](https://github.com/kyutai-labs/moshi) | 11,636 | ▲ +35 | Ultra-lightweight 100M-param TTS with 5-second voice cloning for edge devices. [↗](https://ossaihub.com/tool/pocket-tts) |
+| [Kokoro](https://github.com/hexgrad/kokoro) | 10,542 | ▲ +151 | Highly natural, low-latency TTS with strong cloning and actor-like expressiveness. [↗](https://ossaihub.com/tool/kokoro-tts) |
 
 ## RAG & Knowledge Graphs
 
@@ -451,26 +451,26 @@ Top 20 of [70 tracked RAG & Knowledge Graphs tools](https://ossaihub.com/categor
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [Graphify](https://github.com/Graphify-Labs/graphify) | 155,852 | ▲ +3,054 | Turns your files into a visual knowledge graph so AI assistants (Claude, Cursor, etc.) can understand your co… [↗](https://ossaihub.com/tool/graphify) |
-| [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 95,096 | ▲ +1,094 | Graphs that teach \> graphs that impress. Turn any code, or knowledge base (Karpathy LLM wiki), into an intera… [↗](https://ossaihub.com/tool/lum1104-understand-anything) |
-| [RAGFlow](https://github.com/infiniflow/ragflow) | 95,018 | ▲ +378 | Open-source RAG engine combining retrieval-augmented generation with agentic workflows for enterprise-scale A… [↗](https://ossaihub.com/tool/ragflow) |
-| [Crawl4AI](https://github.com/unclecode/crawl4ai) | 88,307 | ▲ +559 | 🚀🤖 Crawl4AI: Open-source LLM Friendly Web Crawler & Scraper. Don't be shy, join here: https://discord.gg/jP… [↗](https://ossaihub.com/tool/crawl4ai) |
-| [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 75,617 | ▲ +1,372 | LLM驱动的 A/H/美股智能分析器：多数据源行情 + 实时新闻 + LLM决策仪表盘 + 多渠道推送，零成本定时运行，纯白嫖. LLM-powered stock analysis system for A/H/US… [↗](https://ossaihub.com/tool/zhulinsen-daily-stock-analysis) |
-| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | 68,829 | ▲ +236 | Turn documents/PDFs/web into private RAG-powered chat with any LLM; multi-user, workspaces, agents, no-code. [↗](https://ossaihub.com/tool/anythingllm) |
-| [LlamaIndex](https://github.com/run-llama/llama_index) | 53,099 | ▲ +106 | The leading data framework for connecting LLMs to your data with powerful indexing, RAG, and agentic pipelines [↗](https://ossaihub.com/tool/llamaindex) |
-| [logseq](https://github.com/logseq/logseq) | 45,774 | ▲ +82 | A privacy-first, open-source platform for knowledge management and collaboration. Download link: http://githu… [↗](https://ossaihub.com/tool/logseq-logseq) |
-| [LightRAG](https://github.com/HKUDS/LightRAG) | 40,980 | ▲ +135 | Simple, fast graph-based RAG with dual-level retrieval (local + global) and incremental updates. [↗](https://ossaihub.com/tool/lightrag) |
-| [Trilium](https://github.com/TriliumNext/Trilium) | 39,223 | ▲ +152 | Free, open-source hierarchical note-taking app for building large personal knowledge bases with rich features. [↗](https://ossaihub.com/tool/triliumnext-trilium) |
-| [khoj](https://github.com/khoj-ai/khoj) | 38,316 | ▲ +86 | Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule aut… [↗](https://ossaihub.com/tool/khoj-ai-khoj) |
-| [GraphRAG](https://github.com/microsoft/graphrag) | 36,804 | ▲ +69 | Microsoft's modular graph-based RAG: builds entity + community knowledge graphs from raw text for hierarchica… [↗](https://ossaihub.com/tool/graphrag) |
-| [happy-llm](https://github.com/datawhalechina/happy-llm) | 35,176 | ▲ +91 | Comprehensive free Chinese tutorial for learning and building large language models from scratch. [↗](https://ossaihub.com/tool/datawhalechina-happy-llm) |
-| [onyx](https://github.com/onyx-dot-app/onyx) | 33,616 | ▲ +90 | Open Source AI Platform - AI Chat with advanced features that works with every LLM [↗](https://ossaihub.com/tool/onyx-dot-app-onyx) |
-| [graphiti](https://github.com/getzep/graphiti) | 33,231 | ▲ +176 | Build Real-Time Knowledge Graphs for AI Agents [↗](https://ossaihub.com/tool/getzep-graphiti) |
-| [qmd](https://github.com/tobi/qmd) | 31,766 | ▲ +209 | Tobi's local-first CLI search engine — hybrid BM25 + vector + LLM reranking over your docs, notes, and knowle… [↗](https://ossaihub.com/tool/qmd) |
-| [sim](https://github.com/simstudioai/sim) | 30,249 | ▲ +52 | Build, deploy, and orchestrate AI agents. Sim is the central intelligence layer for your AI workforce. [↗](https://ossaihub.com/tool/simstudioai-sim) |
-| [FastGPT](https://github.com/labring/FastGPT) | 30,129 | ▲ +33 | FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capab… [↗](https://ossaihub.com/tool/labring-fastgpt) |
-| [kotaemon](https://github.com/cinnamon/kotaemon) | 25,948 | ▲ +22 | An open-source RAG-based tool for chatting with your documents. [↗](https://ossaihub.com/tool/cinnamon-kotaemon) |
-| [RAG-Anything](https://github.com/hkuds/rag-anything) | 25,276 | ▲ +483 | "RAG-Anything: All-in-One RAG Framework" [↗](https://ossaihub.com/tool/hkuds-rag-anything) |
+| [Graphify](https://github.com/Graphify-Labs/graphify) | 156,351 | ▲ +2,712 | Turns your files into a visual knowledge graph so AI assistants (Claude, Cursor, etc.) can understand your co… [↗](https://ossaihub.com/tool/graphify) |
+| [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 95,215 | ▲ +657 | Graphs that teach \> graphs that impress. Turn any code, or knowledge base (Karpathy LLM wiki), into an intera… [↗](https://ossaihub.com/tool/lum1104-understand-anything) |
+| [RAGFlow](https://github.com/infiniflow/ragflow) | 95,075 | ▲ +317 | Open-source RAG engine combining retrieval-augmented generation with agentic workflows for enterprise-scale A… [↗](https://ossaihub.com/tool/ragflow) |
+| [Crawl4AI](https://github.com/unclecode/crawl4ai) | 88,413 | ▲ +441 | 🚀🤖 Crawl4AI: Open-source LLM Friendly Web Crawler & Scraper. Don't be shy, join here: https://discord.gg/jP… [↗](https://ossaihub.com/tool/crawl4ai) |
+| [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 75,746 | ▲ +1,039 | LLM驱动的 A/H/美股智能分析器：多数据源行情 + 实时新闻 + LLM决策仪表盘 + 多渠道推送，零成本定时运行，纯白嫖. LLM-powered stock analysis system for A/H/US… [↗](https://ossaihub.com/tool/zhulinsen-daily-stock-analysis) |
+| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | 68,865 | ▲ +203 | Turn documents/PDFs/web into private RAG-powered chat with any LLM; multi-user, workspaces, agents, no-code. [↗](https://ossaihub.com/tool/anythingllm) |
+| [LlamaIndex](https://github.com/run-llama/llama_index) | 53,114 | ▲ +98 | The leading data framework for connecting LLMs to your data with powerful indexing, RAG, and agentic pipelines [↗](https://ossaihub.com/tool/llamaindex) |
+| [logseq](https://github.com/logseq/logseq) | 45,782 | ▲ +68 | A privacy-first, open-source platform for knowledge management and collaboration. Download link: http://githu… [↗](https://ossaihub.com/tool/logseq-logseq) |
+| [LightRAG](https://github.com/HKUDS/LightRAG) | 40,996 | ▲ +110 | Simple, fast graph-based RAG with dual-level retrieval (local + global) and incremental updates. [↗](https://ossaihub.com/tool/lightrag) |
+| [Trilium](https://github.com/TriliumNext/Trilium) | 39,246 | ▲ +147 | Free, open-source hierarchical note-taking app for building large personal knowledge bases with rich features. [↗](https://ossaihub.com/tool/triliumnext-trilium) |
+| [khoj](https://github.com/khoj-ai/khoj) | 38,330 | ▲ +68 | Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule aut… [↗](https://ossaihub.com/tool/khoj-ai-khoj) |
+| [GraphRAG](https://github.com/microsoft/graphrag) | 36,813 | ▲ +54 | Microsoft's modular graph-based RAG: builds entity + community knowledge graphs from raw text for hierarchica… [↗](https://ossaihub.com/tool/graphrag) |
+| [happy-llm](https://github.com/datawhalechina/happy-llm) | 35,191 | ▲ +80 | Comprehensive free Chinese tutorial for learning and building large language models from scratch. [↗](https://ossaihub.com/tool/datawhalechina-happy-llm) |
+| [onyx](https://github.com/onyx-dot-app/onyx) | 33,636 | ▲ +76 | Open Source AI Platform - AI Chat with advanced features that works with every LLM [↗](https://ossaihub.com/tool/onyx-dot-app-onyx) |
+| [graphiti](https://github.com/getzep/graphiti) | 33,270 | ▲ +161 | Build Real-Time Knowledge Graphs for AI Agents [↗](https://ossaihub.com/tool/getzep-graphiti) |
+| [qmd](https://github.com/tobi/qmd) | 31,809 | ▲ +189 | Tobi's local-first CLI search engine — hybrid BM25 + vector + LLM reranking over your docs, notes, and knowle… [↗](https://ossaihub.com/tool/qmd) |
+| [sim](https://github.com/simstudioai/sim) | 30,256 | ▲ +39 | Build, deploy, and orchestrate AI agents. Sim is the central intelligence layer for your AI workforce. [↗](https://ossaihub.com/tool/simstudioai-sim) |
+| [FastGPT](https://github.com/labring/FastGPT) | 30,137 | ▲ +26 | FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capab… [↗](https://ossaihub.com/tool/labring-fastgpt) |
+| [kotaemon](https://github.com/cinnamon/kotaemon) | 25,950 | ▲ +14 | An open-source RAG-based tool for chatting with your documents. [↗](https://ossaihub.com/tool/cinnamon-kotaemon) |
+| [RAG-Anything](https://github.com/hkuds/rag-anything) | 25,332 | ▲ +498 | "RAG-Anything: All-in-One RAG Framework" [↗](https://ossaihub.com/tool/hkuds-rag-anything) |
 
 ## LLM Evaluation & Benchmarks
 
@@ -478,26 +478,26 @@ Top 20 of [69 tracked LLM Evaluation & Benchmarks tools](https://ossaihub.com/ca
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [Vicuna](https://github.com/lm-sys/fastchat) | 39,551 | ▲ +2 | LMSYS' fine-tuned LLaMA model achieving ChatGPT-like performance via instruction-following data synthesis [↗](https://ossaihub.com/tool/vicuna) |
-| [Promptfoo](https://github.com/promptfoo/promptfoo) | 27,900 | ▲ +281 | Leading tool for testing, evaluating, and red-teaming LLM prompts at scale with CI/CD integration [↗](https://ossaihub.com/tool/promptfoo) |
-| [Opik](https://github.com/comet-ml/opik) | 23,538 | ▲ +42 | End-to-end LLM evaluation & tracing platform with prompt experimentation [↗](https://ossaihub.com/tool/opik) |
-| [evals](https://github.com/openai/evals) | 19,825 | ▲ +32 | Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks. [↗](https://ossaihub.com/tool/openai-evals) |
-| [DeepEval](https://github.com/confident-ai/deepeval) | 19,813 | ▲ +178 | Developer-favorite LLM evaluation framework with 20+ production-grade metrics, synthetic test data, CI/CD int… [↗](https://ossaihub.com/tool/deepeval) |
-| [ragas](https://github.com/vibrantlabsai/ragas) | 16,493 | ▲ +76 | Leading RAG evaluation toolkit with LLM-as-judge, hallucination detection, faithfulness metrics, test generat… [↗](https://ossaihub.com/tool/ragas) |
-| [lm-evaluation-harness](https://github.com/eleutherai/lm-evaluation-harness) | 14,568 | ▲ +41 | A framework for few-shot evaluation of language models. [↗](https://ossaihub.com/tool/eleutherai-lm-evaluation-harness) |
-| [AI-Infra-Guard](https://github.com/tencent/ai-infra-guard) | 7,825 | ▲ +191 | A full-stack AI Red Teaming platform securing AI ecosystems via OpenClaw Security Scan, Agent Scan, Skills Sc… [↗](https://ossaihub.com/tool/tencent-ai-infra-guard) |
-| [opencompass](https://github.com/open-compass/opencompass) | 7,661 | ▲ +26 | OpenCompass is an LLM evaluation platform, supporting a wide range of models (Llama3, Mistral, InternLM2,GPT-… [↗](https://ossaihub.com/tool/open-compass-opencompass) |
-| [chinese-llm-benchmark](https://github.com/jeinlee1991/chinese-llm-benchmark) | 6,537 | ▲ +10 | ReLE评测：中文AI大模型能力评测（持续更新）：目前已囊括359个大模型，覆盖chatgpt、gpt-5.2、o4-mini、谷歌gemini-3-pro、Claude-4.6、文心ERNIE-X1.1、ERNIE-… [↗](https://ossaihub.com/tool/jeinlee1991-chinese-llm-benchmark) |
-| [AutoRAG](https://github.com/marker-inc-korea/autorag) | 6,295 | ▲ +72 | AutoRAG: An Open-Source Framework for Retrieval-Augmented Generation (RAG) Evaluation & Optimization with Aut… [↗](https://ossaihub.com/tool/marker-inc-korea-autorag) |
-| [SWE-bench](https://github.com/swe-bench/swe-bench) | 6,280 | ▲ +39 | SWE-bench: Can Language Models Resolve Real-world Github Issues? [↗](https://ossaihub.com/tool/swe-bench-swe-bench) |
-| [AgentOps](https://github.com/agentops-ai/agentops) | 5,981 | ▲ +10 | Production-grade observability, monitoring, and debugging for LLM agents — tracing every tool call, step, cos… [↗](https://ossaihub.com/tool/agentops) |
-| [LLM-Engineers-Handbook](https://github.com/packtpublishing/llm-engineers-handbook) | 5,453 | ▲ +13 | The LLM's practical guide: From the fundamentals to deploying advanced LLM and RAG apps to AWS using LLMOps b… [↗](https://ossaihub.com/tool/packtpublishing-llm-engineers-handbook) |
-| [Agenta](https://github.com/Agenta-AI/agenta) | 4,957 | ▲ +18 | End-to-end LLM app builder with playground, eval, and deployment — open-source focus on dev iteration. [↗](https://ossaihub.com/tool/agenta) |
-| [lmms-eval](https://github.com/evolvinglmms-lab/lmms-eval) | 4,515 | ▲ +5 | One-for-All Multimodal Evaluation Toolkit Across Text, Image, Video, and Audio Tasks [↗](https://ossaihub.com/tool/evolvinglmms-lab-lmms-eval) |
-| [VLMEvalKit](https://github.com/open-compass/VLMEvalKit) | 4,513 | ▲ +10 | Open-source evaluation toolkit of large multi-modality models (LMMs), support 220+ LMMs, 80+ benchmarks [↗](https://ossaihub.com/tool/vlmevalkit) |
-| [Observal](https://github.com/AgenticResourceRegistry/AgenticResourceRegistry) | 4,164 | ▼ -3 | Observal is an AI agent registry with first in class observabilty and eval framework [↗](https://ossaihub.com/tool/blazeup-ai-observal) |
-| [AgentBench](https://github.com/thudm/agentbench) | 3,838 | ▲ +6 | A Comprehensive Benchmark to Evaluate LLMs as Agents (ICLR'24) [↗](https://ossaihub.com/tool/thudm-agentbench) |
-| [lmnr](https://github.com/lmnr-ai/lmnr) | 3,536 | ▲ +15 | Laminar - open-source observability platform purpose-built for AI agents. YC S24. [↗](https://ossaihub.com/tool/lmnr-ai-lmnr) |
+| [Vicuna](https://github.com/lm-sys/fastchat) | 39,548 | ▼ -5 | LMSYS' fine-tuned LLaMA model achieving ChatGPT-like performance via instruction-following data synthesis [↗](https://ossaihub.com/tool/vicuna) |
+| [Promptfoo](https://github.com/promptfoo/promptfoo) | 27,944 | ▲ +239 | Leading tool for testing, evaluating, and red-teaming LLM prompts at scale with CI/CD integration [↗](https://ossaihub.com/tool/promptfoo) |
+| [Opik](https://github.com/comet-ml/opik) | 23,554 | ▲ +36 | End-to-end LLM evaluation & tracing platform with prompt experimentation [↗](https://ossaihub.com/tool/opik) |
+| [DeepEval](https://github.com/confident-ai/deepeval) | 19,858 | ▲ +176 | Developer-favorite LLM evaluation framework with 20+ production-grade metrics, synthetic test data, CI/CD int… [↗](https://ossaihub.com/tool/deepeval) |
+| [evals](https://github.com/openai/evals) | 19,827 | ▲ +20 | Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks. [↗](https://ossaihub.com/tool/openai-evals) |
+| [ragas](https://github.com/vibrantlabsai/ragas) | 16,510 | ▲ +75 | Leading RAG evaluation toolkit with LLM-as-judge, hallucination detection, faithfulness metrics, test generat… [↗](https://ossaihub.com/tool/ragas) |
+| [lm-evaluation-harness](https://github.com/eleutherai/lm-evaluation-harness) | 14,572 | ▲ +33 | A framework for few-shot evaluation of language models. [↗](https://ossaihub.com/tool/eleutherai-lm-evaluation-harness) |
+| [AI-Infra-Guard](https://github.com/tencent/ai-infra-guard) | 7,840 | ▲ +78 | A full-stack AI Red Teaming platform securing AI ecosystems via OpenClaw Security Scan, Agent Scan, Skills Sc… [↗](https://ossaihub.com/tool/tencent-ai-infra-guard) |
+| [opencompass](https://github.com/open-compass/opencompass) | 7,662 | ▲ +17 | OpenCompass is an LLM evaluation platform, supporting a wide range of models (Llama3, Mistral, InternLM2,GPT-… [↗](https://ossaihub.com/tool/open-compass-opencompass) |
+| [chinese-llm-benchmark](https://github.com/jeinlee1991/chinese-llm-benchmark) | 6,538 | ▲ +7 | ReLE评测：中文AI大模型能力评测（持续更新）：目前已囊括359个大模型，覆盖chatgpt、gpt-5.2、o4-mini、谷歌gemini-3-pro、Claude-4.6、文心ERNIE-X1.1、ERNIE-… [↗](https://ossaihub.com/tool/jeinlee1991-chinese-llm-benchmark) |
+| [AutoRAG](https://github.com/marker-inc-korea/autorag) | 6,406 | ▲ +183 | AutoRAG: An Open-Source Framework for Retrieval-Augmented Generation (RAG) Evaluation & Optimization with Aut… [↗](https://ossaihub.com/tool/marker-inc-korea-autorag) |
+| [SWE-bench](https://github.com/swe-bench/swe-bench) | 6,282 | ▲ +28 | SWE-bench: Can Language Models Resolve Real-world Github Issues? [↗](https://ossaihub.com/tool/swe-bench-swe-bench) |
+| [AgentOps](https://github.com/agentops-ai/agentops) | 5,984 | ▲ +9 | Production-grade observability, monitoring, and debugging for LLM agents — tracing every tool call, step, cos… [↗](https://ossaihub.com/tool/agentops) |
+| [LLM-Engineers-Handbook](https://github.com/packtpublishing/llm-engineers-handbook) | 5,456 | ▲ +13 | The LLM's practical guide: From the fundamentals to deploying advanced LLM and RAG apps to AWS using LLMOps b… [↗](https://ossaihub.com/tool/packtpublishing-llm-engineers-handbook) |
+| [Agenta](https://github.com/Agenta-AI/agenta) | 4,960 | ▲ +21 | End-to-end LLM app builder with playground, eval, and deployment — open-source focus on dev iteration. [↗](https://ossaihub.com/tool/agenta) |
+| [lmms-eval](https://github.com/evolvinglmms-lab/lmms-eval) | 4,515 | ▲ +3 | One-for-All Multimodal Evaluation Toolkit Across Text, Image, Video, and Audio Tasks [↗](https://ossaihub.com/tool/evolvinglmms-lab-lmms-eval) |
+| [VLMEvalKit](https://github.com/open-compass/VLMEvalKit) | 4,512 | ▲ +7 | Open-source evaluation toolkit of large multi-modality models (LMMs), support 220+ LMMs, 80+ benchmarks [↗](https://ossaihub.com/tool/vlmevalkit) |
+| [Observal](https://github.com/AgenticResourceRegistry/AgenticResourceRegistry) | 4,163 | ▼ -2 | Observal is an AI agent registry with first in class observabilty and eval framework [↗](https://ossaihub.com/tool/blazeup-ai-observal) |
+| [AgentBench](https://github.com/thudm/agentbench) | 3,840 | ▲ +8 | A Comprehensive Benchmark to Evaluate LLMs as Agents (ICLR'24) [↗](https://ossaihub.com/tool/thudm-agentbench) |
+| [lmnr](https://github.com/lmnr-ai/lmnr) | 3,541 | ▲ +18 | Laminar - open-source observability platform purpose-built for AI agents. YC S24. [↗](https://ossaihub.com/tool/lmnr-ai-lmnr) |
 
 ## Mobile & On-Device AI
 
@@ -505,26 +505,26 @@ Top 20 of [68 tracked Mobile & On-Device AI tools](https://ossaihub.com/categori
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [cs249r_book](https://github.com/harvard-edge/cs249r_book) | 30,369 | ▲ +64 | Machine Learning Systems [↗](https://ossaihub.com/tool/harvard-edge-cs249r-book) |
-| [MLX](https://github.com/ml-explore/mlx) | 29,346 | ▲ +73 | MLX: An array framework for Apple silicon [↗](https://ossaihub.com/tool/mlx) |
-| [Chatterbox TTS](https://github.com/resemble-ai/chatterbox) | 28,326 | ▲ +260 | State-of-the-art open TTS family with Turbo (350M efficient) for low-latency production and multilingual vari… [↗](https://ossaihub.com/tool/chatterbox-tts) |
-| [MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V) | 27,220 | ▲ +31 | OpenBMB 2B-8B model delivering near-7B performance on mobile with multilingual and multimodal support [↗](https://ossaihub.com/tool/minicpm-v) |
-| [MLC-LLM](https://github.com/mlc-ai/mlc-llm) | 23,479 | ▲ +47 | Compile any LLM to run natively on phones, browsers, GPUs, and edge devices with OpenAI-compatible APIs and n… [↗](https://ossaihub.com/tool/mlc-llm-mlc-ai) |
-| [nats-server](https://github.com/nats-io/nats-server) | 21,268 | ▲ +138 | High-Performance server for NATS.io, the cloud and edge native messaging system. [↗](https://ossaihub.com/tool/nats-io-nats-server) |
-| [Cactus](https://github.com/cactus-compute/cactus) | 15,033 | ▲ +130 | High-performance inference engine built for running LLMs, VLMs, and speech models on any smartphone, includin… [↗](https://ossaihub.com/tool/cactus) |
-| [Moonshine](https://github.com/moonshine-ai/moonshine) | 11,648 | ▲ +55 | Ultra-compact open-source STT models optimized for mobile/embedded devices with strong accuracy and low laten… [↗](https://ossaihub.com/tool/moonshine) |
-| [RunAnywhere SDK](https://github.com/runanywhereai/runanywhere-sdks) | 10,359 | ▲ +4 | Open-source SDK for running LLMs and multimodal models on-device across iOS/Android. [↗](https://ossaihub.com/tool/runanywhere-sdk) |
-| [PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai) | 9,962 | ▲ +205 | Offline, on-device LLM GUI app for iOS/Android supporting small models with metrics. [↗](https://ossaihub.com/tool/pocketpal-ai) |
-| [Duix-Mobile](https://github.com/duixcom/duix-mobile) | 8,368 | ▲ +14 | SDK for real-time interactive AI avatars/digital humans on mobile devices. [↗](https://ossaihub.com/tool/duix-mobile) |
-| [LiteRT-LM](https://github.com/google-ai-edge/litert-lm) | 6,972 | ▲ +44 | LiteRT-LM is Google's production-ready, high-performance, open-source inference framework for deploying Large… [↗](https://ossaihub.com/tool/google-ai-edge-litert-lm) |
-| [NeuTTS](https://github.com/neuphonic/neutts) | 6,348 | ▲ +3 | Collection of efficient on-device TTS models with instant voice cloning capabilities. [↗](https://ossaihub.com/tool/neutts) |
-| [Gemma 3n](https://github.com/google-deepmind/gemma) | 5,891 | ▲ +19 | Secure/on-device optimized Gemma variant with strong edge reasoning. [↗](https://ossaihub.com/tool/gemma-3n) |
-| [mimiclaw](https://github.com/memovai/mimiclaw) | 5,847 | ▲ +7 | MimiClaw: Harness on a $5 chip. No OS(Linux). No Node.js. No Mac mini. No Raspberry Pi. No VPS. Hardware agen… [↗](https://ossaihub.com/tool/mimiclaw) |
-| [ExecuTorch](https://github.com/pytorch/executorch) | 5,204 | ▲ +11 | Official PyTorch on-device inference framework optimized for mobile and embedded hardware. [↗](https://ossaihub.com/tool/executorch) |
-| [PocketSphinx](https://github.com/cmusphinx/pocketsphinx) | 4,356 | ▲ +3 | Lightweight, embedded speech-to-text engine for mobile and IoT devices. [↗](https://ossaihub.com/tool/pocketsphinx) |
-| [Off Grid Mobile AI](https://github.com/off-grid-ai/OGAM) | 3,715 | ▲ +159 | Complete offline AI suite for phones: chat, image gen, vision, voice, tool-calling—all local. [↗](https://ossaihub.com/tool/off-grid-mobile-ai) |
-| [claude-code-local](https://github.com/nicedreamzapp/claude-code-local) | 3,567 | ▲ +36 | Run Claude Code 100% on-device with local AI on Apple Silicon. MLX-native Anthropic-API server, 65 tok/s Qwen… [↗](https://ossaihub.com/tool/nicedreamzapp-claude-code-local) |
-| [Mano-P](https://github.com/mininglamp-ai/mano-p) | 2,860 | ▲ +6 | Mano-P: Open-source GUI-VLA agent for edge devices. #1 on OSWorld (specialized, 58.2%). Runs locally on Apple… [↗](https://ossaihub.com/tool/mininglamp-ai-mano-p) |
+| [cs249r_book](https://github.com/harvard-edge/cs249r_book) | 30,377 | ▲ +62 | Machine Learning Systems [↗](https://ossaihub.com/tool/harvard-edge-cs249r-book) |
+| [MLX](https://github.com/ml-explore/mlx) | 29,355 | ▲ +59 | MLX: An array framework for Apple silicon [↗](https://ossaihub.com/tool/mlx) |
+| [Chatterbox TTS](https://github.com/resemble-ai/chatterbox) | 28,374 | ▲ +253 | State-of-the-art open TTS family with Turbo (350M efficient) for low-latency production and multilingual vari… [↗](https://ossaihub.com/tool/chatterbox-tts) |
+| [MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V) | 27,225 | ▲ +21 | OpenBMB 2B-8B model delivering near-7B performance on mobile with multilingual and multimodal support [↗](https://ossaihub.com/tool/minicpm-v) |
+| [MLC-LLM](https://github.com/mlc-ai/mlc-llm) | 23,495 | ▲ +11 | Compile any LLM to run natively on phones, browsers, GPUs, and edge devices with OpenAI-compatible APIs and n… [↗](https://ossaihub.com/tool/mlc-llm-mlc-ai) |
+| [nats-server](https://github.com/nats-io/nats-server) | 21,296 | ▲ +138 | High-Performance server for NATS.io, the cloud and edge native messaging system. [↗](https://ossaihub.com/tool/nats-io-nats-server) |
+| [Cactus](https://github.com/cactus-compute/cactus) | 15,050 | ▲ +136 | High-performance inference engine built for running LLMs, VLMs, and speech models on any smartphone, includin… [↗](https://ossaihub.com/tool/cactus) |
+| [Moonshine](https://github.com/moonshine-ai/moonshine) | 11,658 | ▲ +47 | Ultra-compact open-source STT models optimized for mobile/embedded devices with strong accuracy and low laten… [↗](https://ossaihub.com/tool/moonshine) |
+| [RunAnywhere SDK](https://github.com/runanywhereai/runanywhere-sdks) | 10,363 | ▲ +9 | Open-source SDK for running LLMs and multimodal models on-device across iOS/Android. [↗](https://ossaihub.com/tool/runanywhere-sdk) |
+| [PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai) | 9,991 | ▲ +173 | Offline, on-device LLM GUI app for iOS/Android supporting small models with metrics. [↗](https://ossaihub.com/tool/pocketpal-ai) |
+| [Duix-Mobile](https://github.com/duixcom/duix-mobile) | 8,369 | ▲ +7 | SDK for real-time interactive AI avatars/digital humans on mobile devices. [↗](https://ossaihub.com/tool/duix-mobile) |
+| [LiteRT-LM](https://github.com/google-ai-edge/litert-lm) | 6,981 | ▲ +40 | LiteRT-LM is Google's production-ready, high-performance, open-source inference framework for deploying Large… [↗](https://ossaihub.com/tool/google-ai-edge-litert-lm) |
+| [NeuTTS](https://github.com/neuphonic/neutts) | 6,348 | ▲ +1 | Collection of efficient on-device TTS models with instant voice cloning capabilities. [↗](https://ossaihub.com/tool/neutts) |
+| [Gemma 3n](https://github.com/google-deepmind/gemma) | 5,896 | ▲ +17 | Secure/on-device optimized Gemma variant with strong edge reasoning. [↗](https://ossaihub.com/tool/gemma-3n) |
+| [mimiclaw](https://github.com/memovai/mimiclaw) | 5,850 | ▲ +6 | MimiClaw: Harness on a $5 chip. No OS(Linux). No Node.js. No Mac mini. No Raspberry Pi. No VPS. Hardware agen… [↗](https://ossaihub.com/tool/mimiclaw) |
+| [ExecuTorch](https://github.com/pytorch/executorch) | 5,209 | ▲ +11 | Official PyTorch on-device inference framework optimized for mobile and embedded hardware. [↗](https://ossaihub.com/tool/executorch) |
+| [PocketSphinx](https://github.com/cmusphinx/pocketsphinx) | 4,354 | ▲ +0 | Lightweight, embedded speech-to-text engine for mobile and IoT devices. [↗](https://ossaihub.com/tool/pocketsphinx) |
+| [Off Grid Mobile AI](https://github.com/off-grid-ai/OGAM) | 3,736 | ▲ +130 | Complete offline AI suite for phones: chat, image gen, vision, voice, tool-calling—all local. [↗](https://ossaihub.com/tool/off-grid-mobile-ai) |
+| [claude-code-local](https://github.com/nicedreamzapp/claude-code-local) | 3,575 | ▲ +39 | Run Claude Code 100% on-device with local AI on Apple Silicon. MLX-native Anthropic-API server, 65 tok/s Qwen… [↗](https://ossaihub.com/tool/nicedreamzapp-claude-code-local) |
+| [Mano-P](https://github.com/mininglamp-ai/mano-p) | 2,860 | ▲ +5 | Mano-P: Open-source GUI-VLA agent for edge devices. #1 on OSWorld (specialized, 58.2%). Runs locally on Apple… [↗](https://ossaihub.com/tool/mininglamp-ai-mano-p) |
 
 ## Vector Databases & Embeddings
 
@@ -532,26 +532,26 @@ Top 20 of [61 tracked Vector Databases & Embeddings tools](https://ossaihub.com/
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [supabase](https://github.com/supabase/supabase) | 115,731 | ▲ +397 | The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile… [↗](https://ossaihub.com/tool/supabase-supabase) |
-| [redis](https://github.com/redis/redis) | 77,874 | ▲ +233 | For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and mos… [↗](https://ossaihub.com/tool/redis-redis) |
-| [meilisearch](https://github.com/meilisearch/meilisearch) | 60,077 | ▲ +94 | A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. [↗](https://ossaihub.com/tool/meilisearch-meilisearch) |
-| [Milvus](https://github.com/milvus-io/milvus) | 46,779 | ▲ +48 | High-performance distributed vector database for AI-powered semantic search and retrieval at scale. [↗](https://ossaihub.com/tool/milvus) |
-| [Faiss](https://github.com/facebookresearch/faiss) | 42,000 | ▲ +93 | Meta's battle-tested library for efficient similarity search and clustering of dense vectors — billion-scale… [↗](https://ossaihub.com/tool/faiss) |
-| [tidb](https://github.com/pingcap/tidb) | 40,795 | ▲ +26 | TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for tran… [↗](https://ossaihub.com/tool/pingcap-tidb) |
-| [WeKnora](https://github.com/tencent/weknora) | 38,590 | ▲ +455 | LLM-powered framework for deep document understanding, semantic retrieval, and context-aware answers using RA… [↗](https://ossaihub.com/tool/tencent-weknora) |
-| [Qdrant](https://github.com/qdrant/qdrant) | 35,842 | ▲ +160 | Fast Rust-based vector search engine for semantic matching, similarity search, and AI applications. [↗](https://ossaihub.com/tool/qdrant) |
-| [dragonfly](https://github.com/dragonflydb/dragonfly) | 31,978 | ▲ +57 | A modern replacement for Redis and Memcached [↗](https://ossaihub.com/tool/dragonflydb-dragonfly) |
-| [Chroma](https://github.com/chroma-core/chroma) | 29,813 | ▲ +72 | Lightweight Python embedding database for fast prototyping. [↗](https://ossaihub.com/tool/chroma) |
-| [Resume-Matcher](https://github.com/srbhr/Resume-Matcher) | 29,478 | ▲ +76 | Improve your resumes with Resume Matcher. Get insights, keyword suggestions and tune your resumes to job desc… [↗](https://ossaihub.com/tool/srbhr-resume-matcher) |
-| [typesense](https://github.com/typesense/typesense) | 27,197 | ▲ +29 | Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch ⚡ 🔍 ✨ Fast,… [↗](https://ossaihub.com/tool/typesense-typesense) |
-| [pgvector](https://github.com/pgvector/pgvector) | 23,892 | ▲ +95 | Postgres extension for vector similarity search — use your existing database for embeddings with IVFFlat and… [↗](https://ossaihub.com/tool/pgvector) |
-| [turbovec](https://github.com/ryancodrai/turbovec) | 17,530 | ▲ +23 | A vector index built on TurboQuant, written in Rust with Python bindings [↗](https://ossaihub.com/tool/ryancodrai-turbovec) |
-| [Weaviate](https://github.com/weaviate/weaviate) | 16,975 | ▲ +17 | AI-native vector DB with modules, hybrid search, and GraphQL API. [↗](https://ossaihub.com/tool/weaviate) |
-| [LEANN](https://github.com/StarTrail-org/LEANN) | 13,848 | ▲ +36 | \[MLsys2026\]: RAG on Everything with LEANN. Enjoy 97% storage savings while running a fast, accurate, and 100%… [↗](https://ossaihub.com/tool/yichuan-w-leann) |
-| [langchain4j](https://github.com/langchain4j/langchain4j) | 13,465 | ▲ +25 | LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It of… [↗](https://ossaihub.com/tool/langchain4j-langchain4j) |
-| [claude-context](https://github.com/zilliztech/claude-context) | 12,748 | ▲ +26 | Code search MCP for Claude Code. Make entire codebase the context for any coding agent. [↗](https://ossaihub.com/tool/zilliztech-claude-context) |
-| [FlagEmbedding](https://github.com/flagopen/flagembedding) | 12,380 | ▲ +22 | Retrieval and Retrieval-augmented LLMs [↗](https://ossaihub.com/tool/flagopen-flagembedding) |
-| [LanceDB](https://github.com/lancedb/lancedb) | 12,018 | ▲ +42 | Developer-friendly serverless vector DB in Rust: embedded, multimodal, with zero-copy versioning over Parquet… [↗](https://ossaihub.com/tool/lancedb) |
+| [supabase](https://github.com/supabase/supabase) | 115,792 | ▲ +260 | The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile… [↗](https://ossaihub.com/tool/supabase-supabase) |
+| [redis](https://github.com/redis/redis) | 77,928 | ▲ +154 | For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and mos… [↗](https://ossaihub.com/tool/redis-redis) |
+| [meilisearch](https://github.com/meilisearch/meilisearch) | 60,093 | ▲ +76 | A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. [↗](https://ossaihub.com/tool/meilisearch-meilisearch) |
+| [Milvus](https://github.com/milvus-io/milvus) | 46,792 | ▲ +45 | High-performance distributed vector database for AI-powered semantic search and retrieval at scale. [↗](https://ossaihub.com/tool/milvus) |
+| [Faiss](https://github.com/facebookresearch/faiss) | 42,011 | ▲ +79 | Meta's battle-tested library for efficient similarity search and clustering of dense vectors — billion-scale… [↗](https://ossaihub.com/tool/faiss) |
+| [tidb](https://github.com/pingcap/tidb) | 40,801 | ▲ +22 | TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for tran… [↗](https://ossaihub.com/tool/pingcap-tidb) |
+| [WeKnora](https://github.com/tencent/weknora) | 38,699 | ▲ +422 | LLM-powered framework for deep document understanding, semantic retrieval, and context-aware answers using RA… [↗](https://ossaihub.com/tool/tencent-weknora) |
+| [Qdrant](https://github.com/qdrant/qdrant) | 35,861 | ▲ +140 | Fast Rust-based vector search engine for semantic matching, similarity search, and AI applications. [↗](https://ossaihub.com/tool/qdrant) |
+| [dragonfly](https://github.com/dragonflydb/dragonfly) | 31,997 | ▲ +56 | A modern replacement for Redis and Memcached [↗](https://ossaihub.com/tool/dragonflydb-dragonfly) |
+| [Chroma](https://github.com/chroma-core/chroma) | 29,823 | ▲ +34 | Lightweight Python embedding database for fast prototyping. [↗](https://ossaihub.com/tool/chroma) |
+| [Resume-Matcher](https://github.com/srbhr/Resume-Matcher) | 29,495 | ▲ +71 | Improve your resumes with Resume Matcher. Get insights, keyword suggestions and tune your resumes to job desc… [↗](https://ossaihub.com/tool/srbhr-resume-matcher) |
+| [typesense](https://github.com/typesense/typesense) | 27,201 | ▲ +25 | Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch ⚡ 🔍 ✨ Fast,… [↗](https://ossaihub.com/tool/typesense-typesense) |
+| [pgvector](https://github.com/pgvector/pgvector) | 23,907 | ▲ +79 | Postgres extension for vector similarity search — use your existing database for embeddings with IVFFlat and… [↗](https://ossaihub.com/tool/pgvector) |
+| [turbovec](https://github.com/ryancodrai/turbovec) | 17,532 | ▲ +16 | A vector index built on TurboQuant, written in Rust with Python bindings [↗](https://ossaihub.com/tool/ryancodrai-turbovec) |
+| [Weaviate](https://github.com/weaviate/weaviate) | 16,982 | ▲ +15 | AI-native vector DB with modules, hybrid search, and GraphQL API. [↗](https://ossaihub.com/tool/weaviate) |
+| [LEANN](https://github.com/StarTrail-org/LEANN) | 13,852 | ▲ +36 | \[MLsys2026\]: RAG on Everything with LEANN. Enjoy 97% storage savings while running a fast, accurate, and 100%… [↗](https://ossaihub.com/tool/yichuan-w-leann) |
+| [langchain4j](https://github.com/langchain4j/langchain4j) | 13,473 | ▲ +27 | LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It of… [↗](https://ossaihub.com/tool/langchain4j-langchain4j) |
+| [claude-context](https://github.com/zilliztech/claude-context) | 12,750 | ▲ +17 | Code search MCP for Claude Code. Make entire codebase the context for any coding agent. [↗](https://ossaihub.com/tool/zilliztech-claude-context) |
+| [FlagEmbedding](https://github.com/flagopen/flagembedding) | 12,384 | ▲ +20 | Retrieval and Retrieval-augmented LLMs [↗](https://ossaihub.com/tool/flagopen-flagembedding) |
+| [LanceDB](https://github.com/lancedb/lancedb) | 12,027 | ▲ +36 | Developer-friendly serverless vector DB in Rust: embedded, multimodal, with zero-copy versioning over Parquet… [↗](https://ossaihub.com/tool/lancedb) |
 
 ## Prompt Engineering & Structured Output
 
@@ -559,26 +559,26 @@ Top 20 of [58 tracked Prompt Engineering & Structured Output tools](https://ossa
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [caveman](https://github.com/juliusbrussee/caveman) | 124,220 | ▲ +1,649 | 🪨 why use many token when few token do trick — Claude Code skill that cuts 65% of tokens by talking like cav… [↗](https://ossaihub.com/tool/juliusbrussee-caveman) |
-| [headroom](https://github.com/headroomlabs-ai/headroom) | 81,267 | ▲ +541 | Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 60-95% fewer tokens, same answe… [↗](https://ossaihub.com/tool/chopratejas-headroom) |
-| [Prompt Engineering Guide](https://github.com/dair-ai/prompt-engineering-guide) | 80,497 | ▲ +161 | Comprehensive open-source guide to prompt engineering techniques, applications, and best practices for LLMs. [↗](https://ossaihub.com/tool/prompt-engineering-guide) |
-| [academic-research-skills](https://github.com/imbad0202/academic-research-skills) | 59,280 | ▲ +894 | Academic Research Skills for Claude Code: research → write → review → revise → finalize [↗](https://ossaihub.com/tool/imbad0202-academic-research-skills) |
-| [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) | 55,519 | ▲ +379 | A collection of notebooks/recipes showcasing some fun and effective ways of using Claude. [↗](https://ossaihub.com/tool/claude-cookbooks) |
-| [prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) | 42,941 | ▲ +556 | An AI prompt optimizer for writing better prompts and getting better AI results. [↗](https://ossaihub.com/tool/linshenkx-prompt-optimizer) |
-| [DSPy](https://github.com/stanfordnlp/dspy) | 39,333 | ▲ +127 | Framework to program (not prompt) LLMs with optimizable modules and pipelines [↗](https://ossaihub.com/tool/dspy) |
-| [SGLang](https://github.com/sgl-project/sglang) | 39,266 | ▲ +247 | Blazing-fast serving framework with RadixAttention, speculative decoding, continuous batching, low-latency in… [↗](https://ossaihub.com/tool/sglang) |
-| [ScrapeGraphAI](https://github.com/scrapegraphai/scrapegraph-ai) | 33,022 | ▲ +111 | LLM-powered web scraping with enforced structured JSON outputs [↗](https://ossaihub.com/tool/scrapegraphai) |
-| [toon](https://github.com/toon-format/toon) | 25,677 | ▲ +19 | 🎒 Token-Oriented Object Notation (TOON) – compact, human-readable serialization of JSON data for LLM prompts… [↗](https://ossaihub.com/tool/toon) |
-| [agency-agents-zh](https://github.com/jnmetacode/agency-agents-zh) | 22,469 | ▲ +173 | 🎭 211 个即插即用的 AI 专家角色 — 支持 Hermes Agent/Claude Code/Cursor/Copilot 等 16 种工具，覆盖工程/设计/营销/金融等 18 个部门。含 46 个中国市场原… [↗](https://ossaihub.com/tool/jnmetacode-agency-agents-zh) |
-| [prompt-master](https://github.com/nidhinjs/prompt-master) | 16,502 | ▲ +213 | A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context… [↗](https://ossaihub.com/tool/nidhinjs-prompt-master) |
-| [Outlines](https://github.com/dottxt-ai/outlines) | 16,029 | ▲ +8 | Guaranteed structured generation (JSON, regex, CFG) during inference for any LLM backend [↗](https://ossaihub.com/tool/outlines-dottxt-ai) |
-| [LangGPT](https://github.com/langgptai/langgpt) | 12,761 | ▲ +26 | LangGPT: Empowering everyone to become a prompt expert! 🚀 📌 结构化提示词（Structured Prompt）提出者 📌 元提示词（Meta-Promp… [↗](https://ossaihub.com/tool/langgptai-langgpt) |
-| [awesome-chatgpt-zh](https://github.com/embraceagi/awesome-chatgpt-zh) | 11,891 | ▲ +18 | ChatGPT 中文指南🔥，ChatGPT 中文调教指南，指令指南，应用开发指南，精选资源清单，更好的使用 chatGPT 让你的生产力 up up up! 🚀 [↗](https://ossaihub.com/tool/embraceagi-awesome-chatgpt-zh) |
-| [BAML](https://github.com/BoundaryML/baml) | 9,614 | ▲ +81 | Type-safe prompting language + SDK that turns prompt engineering into schema engineering for reliable LLM out… [↗](https://ossaihub.com/tool/baml) |
-| [ChatGPT-Shortcut](https://github.com/rockbenben/chatgpt-shortcut) | 9,000 | ▲ +23 | 🚀💪Maximize your efficiency and productivity. The ultimate hub to manage, customize, and share prompts. (Eng… [↗](https://ossaihub.com/tool/rockbenben-chatgpt-shortcut) |
-| [TypeChat](https://github.com/microsoft/TypeChat) | 8,696 | ▲ +3 | Microsoft's type-driven library for generating structured outputs from LLMs using TypeScript types. [↗](https://ossaihub.com/tool/typechat) |
-| [FinRobot](https://github.com/ai4finance-foundation/finrobot) | 8,501 | ▲ +31 | FinRobot: An Open-Source AI Agent Platform for Financial Analysis using LLMs 🚀 🚀 🚀 [↗](https://ossaihub.com/tool/ai4finance-foundation-finrobot) |
-| [OpenEvolve](https://github.com/algorithmicsuperintelligence/openevolve) | 7,913 | ▲ +52 | Open implementation of evolutionary prompt/code optimization inspired by AlphaEvolve [↗](https://ossaihub.com/tool/openevolve) |
+| [caveman](https://github.com/juliusbrussee/caveman) | 124,489 | ▲ +1,500 | 🪨 why use many token when few token do trick — Claude Code skill that cuts 65% of tokens by talking like cav… [↗](https://ossaihub.com/tool/juliusbrussee-caveman) |
+| [headroom](https://github.com/headroomlabs-ai/headroom) | 81,403 | ▲ +494 | Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 60-95% fewer tokens, same answe… [↗](https://ossaihub.com/tool/chopratejas-headroom) |
+| [Prompt Engineering Guide](https://github.com/dair-ai/prompt-engineering-guide) | 80,516 | ▲ +127 | Comprehensive open-source guide to prompt engineering techniques, applications, and best practices for LLMs. [↗](https://ossaihub.com/tool/prompt-engineering-guide) |
+| [academic-research-skills](https://github.com/imbad0202/academic-research-skills) | 59,436 | ▲ +793 | Academic Research Skills for Claude Code: research → write → review → revise → finalize [↗](https://ossaihub.com/tool/imbad0202-academic-research-skills) |
+| [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) | 55,587 | ▲ +321 | A collection of notebooks/recipes showcasing some fun and effective ways of using Claude. [↗](https://ossaihub.com/tool/claude-cookbooks) |
+| [prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) | 43,043 | ▲ +467 | An AI prompt optimizer for writing better prompts and getting better AI results. [↗](https://ossaihub.com/tool/linshenkx-prompt-optimizer) |
+| [DSPy](https://github.com/stanfordnlp/dspy) | 39,352 | ▲ +111 | Framework to program (not prompt) LLMs with optimizable modules and pipelines [↗](https://ossaihub.com/tool/dspy) |
+| [SGLang](https://github.com/sgl-project/sglang) | 39,313 | ▲ +225 | Blazing-fast serving framework with RadixAttention, speculative decoding, continuous batching, low-latency in… [↗](https://ossaihub.com/tool/sglang) |
+| [ScrapeGraphAI](https://github.com/scrapegraphai/scrapegraph-ai) | 33,038 | ▲ +86 | LLM-powered web scraping with enforced structured JSON outputs [↗](https://ossaihub.com/tool/scrapegraphai) |
+| [toon](https://github.com/toon-format/toon) | 25,683 | ▲ +20 | 🎒 Token-Oriented Object Notation (TOON) – compact, human-readable serialization of JSON data for LLM prompts… [↗](https://ossaihub.com/tool/toon) |
+| [agency-agents-zh](https://github.com/jnmetacode/agency-agents-zh) | 22,489 | ▲ +151 | 🎭 211 个即插即用的 AI 专家角色 — 支持 Hermes Agent/Claude Code/Cursor/Copilot 等 16 种工具，覆盖工程/设计/营销/金融等 18 个部门。含 46 个中国市场原… [↗](https://ossaihub.com/tool/jnmetacode-agency-agents-zh) |
+| [prompt-master](https://github.com/nidhinjs/prompt-master) | 16,532 | ▲ +192 | A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context… [↗](https://ossaihub.com/tool/nidhinjs-prompt-master) |
+| [Outlines](https://github.com/dottxt-ai/outlines) | 16,033 | ▲ +6 | Guaranteed structured generation (JSON, regex, CFG) during inference for any LLM backend [↗](https://ossaihub.com/tool/outlines-dottxt-ai) |
+| [LangGPT](https://github.com/langgptai/langgpt) | 12,765 | ▲ +20 | LangGPT: Empowering everyone to become a prompt expert! 🚀 📌 结构化提示词（Structured Prompt）提出者 📌 元提示词（Meta-Promp… [↗](https://ossaihub.com/tool/langgptai-langgpt) |
+| [awesome-chatgpt-zh](https://github.com/embraceagi/awesome-chatgpt-zh) | 11,895 | ▲ +9 | ChatGPT 中文指南🔥，ChatGPT 中文调教指南，指令指南，应用开发指南，精选资源清单，更好的使用 chatGPT 让你的生产力 up up up! 🚀 [↗](https://ossaihub.com/tool/embraceagi-awesome-chatgpt-zh) |
+| [BAML](https://github.com/BoundaryML/baml) | 9,616 | ▲ +27 | Type-safe prompting language + SDK that turns prompt engineering into schema engineering for reliable LLM out… [↗](https://ossaihub.com/tool/baml) |
+| [ChatGPT-Shortcut](https://github.com/rockbenben/chatgpt-shortcut) | 9,001 | ▲ +19 | 🚀💪Maximize your efficiency and productivity. The ultimate hub to manage, customize, and share prompts. (Eng… [↗](https://ossaihub.com/tool/rockbenben-chatgpt-shortcut) |
+| [TypeChat](https://github.com/microsoft/TypeChat) | 8,696 | ▲ +1 | Microsoft's type-driven library for generating structured outputs from LLMs using TypeScript types. [↗](https://ossaihub.com/tool/typechat) |
+| [FinRobot](https://github.com/ai4finance-foundation/finrobot) | 8,508 | ▲ +23 | FinRobot: An Open-Source AI Agent Platform for Financial Analysis using LLMs 🚀 🚀 🚀 [↗](https://ossaihub.com/tool/ai4finance-foundation-finrobot) |
+| [OpenEvolve](https://github.com/algorithmicsuperintelligence/openevolve) | 7,923 | ▲ +50 | Open implementation of evolutionary prompt/code optimization inspired by AlphaEvolve [↗](https://ossaihub.com/tool/openevolve) |
 
 ## Reinforcement Learning & Simulators
 
@@ -586,26 +586,26 @@ Top 20 of [54 tracked Reinforcement Learning & Simulators tools](https://ossaihu
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [Genesis World (formerly Genesis)](https://github.com/Genesis-Embodied-AI/genesis-world) | 30,342 | ▲ +32 | High-performance physics simulator with legged robot support and cross-sim unification for RL benchmarking. [↗](https://ossaihub.com/tool/genesis) |
-| [ml-agents](https://github.com/unity-technologies/ml-agents) | 19,925 | ▲ +35 | The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project that enables games and simula… [↗](https://ossaihub.com/tool/unity-technologies-ml-agents) |
-| [MuJoCo](https://github.com/google-deepmind/mujoco) | 18,647 | ▲ +194 | Industry-standard physics engine for fast, accurate contact-rich robot simulation. [↗](https://ossaihub.com/tool/mujoco) |
-| [awesome-artificial-intelligence](https://github.com/owainlewis/awesome-artificial-intelligence) | 16,915 | ▲ +31 | A curated list of Artificial Intelligence (AI) courses, books, video lectures and papers. [↗](https://ossaihub.com/tool/owainlewis-awesome-artificial-intelligence) |
-| [PyBullet](https://github.com/bulletphysics/bullet3) | 14,932 | ▲ +38 | Lightweight, Python-friendly physics simulator widely used for RL robotics prototyping. [↗](https://ossaihub.com/tool/pybullet) |
-| [Gymnasium](https://github.com/farama-foundation/gymnasium) | 12,874 | ▲ +21 | The standard API for reinforcement learning environments — formerly OpenAI Gym, now maintained by Farama Foun… [↗](https://ossaihub.com/tool/gymnasium) |
-| [ART](https://github.com/openpipe/art) | 10,903 | ▲ +35 | Agent Reinforcement Trainer: train multi-step agents for real-world tasks using GRPO. Give your agents on-the… [↗](https://ossaihub.com/tool/openpipe-art) |
-| [cleanrl](https://github.com/vwxyzjn/cleanrl) | 10,746 | ▲ +30 | High-quality single file implementation of Deep Reinforcement Learning algorithms with research-friendly feat… [↗](https://ossaihub.com/tool/vwxyzjn-cleanrl) |
-| [machine_learning_examples](https://github.com/lazyprogrammer/machine_learning_examples) | 8,957 | ▲ +6 | A collection of machine learning examples and tutorials. [↗](https://ossaihub.com/tool/lazyprogrammer-machine-learning-examples) |
-| [vowpal_wabbit](https://github.com/vowpalwabbit/vowpal_wabbit) | 8,749 | ▲ +3 | Vowpal Wabbit is a machine learning system which pushes the frontier of machine learning with techniques such… [↗](https://ossaihub.com/tool/vowpalwabbit-vowpal-wabbit) |
-| [Mooncake](https://github.com/kvcache-ai/mooncake) | 7,175 | ▲ +52 | Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI. [↗](https://ossaihub.com/tool/kvcache-ai-mooncake) |
-| [PufferLib](https://github.com/pufferai/pufferlib) | 7,028 | ▲ +117 | Puffing up reinforcement learning [↗](https://ossaihub.com/tool/pufferai-pufferlib) |
-| [Practical_RL](https://github.com/yandexdataschool/practical_rl) | 6,628 | ▲ +7 | Open-source RL course with hands-on assignments covering value-based, policy-based, and model-based methods. [↗](https://ossaihub.com/tool/yandexdataschool-practical-rl) |
-| [VLM-R1](https://github.com/om-ai-lab/vlm-r1) | 6,049 | ▼ -1 | Solve Visual Understanding with Reinforced VLMs [↗](https://ossaihub.com/tool/om-ai-lab-vlm-r1) |
-| [AReaL](https://github.com/areal-project/AReaL) | 5,944 | ▲ +14 | The RL Bridge for LLM-based Agent Applications. Made Simple & Flexible. [↗](https://ossaihub.com/tool/inclusionai-areal) |
-| [OpenClaw-RL](https://github.com/gen-verse/openclaw-rl) | 5,751 | ▲ +0 | Talk-to-train async RL framework — turn conversations into training signals for personalizing agents without… [↗](https://ossaihub.com/tool/openclaw-rl) |
-| [open_spiel](https://github.com/google-deepmind/open_spiel) | 5,631 | ▲ +24 | OpenSpiel is a collection of environments and algorithms for research in general reinforcement learning and s… [↗](https://ossaihub.com/tool/google-deepmind-open-spiel) |
-| [EasyR1](https://github.com/hiyouga/easyr1) | 5,223 | ▲ +4 | EasyR1: An Efficient, Scalable, Multi-Modality RL Training Framework based on veRL [↗](https://ossaihub.com/tool/hiyouga-easyr1) |
-| [deep-rl-class](https://github.com/huggingface/deep-rl-class) | 5,110 | ▲ +8 | This repo contains the Hugging Face Deep Reinforcement Learning Course. [↗](https://ossaihub.com/tool/huggingface-deep-rl-class) |
-| [DM Control](https://github.com/google-deepmind/dm_control) | 4,735 | ▲ +4 | High-quality continuous control benchmark suite with MuJoCo physics from DeepMind. [↗](https://ossaihub.com/tool/dm-control) |
+| [Genesis World (formerly Genesis)](https://github.com/Genesis-Embodied-AI/genesis-world) | 30,349 | ▲ +30 | High-performance physics simulator with legged robot support and cross-sim unification for RL benchmarking. [↗](https://ossaihub.com/tool/genesis) |
+| [ml-agents](https://github.com/unity-technologies/ml-agents) | 19,925 | ▲ +29 | The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project that enables games and simula… [↗](https://ossaihub.com/tool/unity-technologies-ml-agents) |
+| [MuJoCo](https://github.com/google-deepmind/mujoco) | 18,674 | ▲ +176 | Industry-standard physics engine for fast, accurate contact-rich robot simulation. [↗](https://ossaihub.com/tool/mujoco) |
+| [awesome-artificial-intelligence](https://github.com/owainlewis/awesome-artificial-intelligence) | 16,920 | ▲ +29 | A curated list of Artificial Intelligence (AI) courses, books, video lectures and papers. [↗](https://ossaihub.com/tool/owainlewis-awesome-artificial-intelligence) |
+| [PyBullet](https://github.com/bulletphysics/bullet3) | 14,934 | ▲ +29 | Lightweight, Python-friendly physics simulator widely used for RL robotics prototyping. [↗](https://ossaihub.com/tool/pybullet) |
+| [Gymnasium](https://github.com/farama-foundation/gymnasium) | 12,877 | ▲ +18 | The standard API for reinforcement learning environments — formerly OpenAI Gym, now maintained by Farama Foun… [↗](https://ossaihub.com/tool/gymnasium) |
+| [ART](https://github.com/openpipe/art) | 10,907 | ▲ +36 | Agent Reinforcement Trainer: train multi-step agents for real-world tasks using GRPO. Give your agents on-the… [↗](https://ossaihub.com/tool/openpipe-art) |
+| [cleanrl](https://github.com/vwxyzjn/cleanrl) | 10,751 | ▲ +21 | High-quality single file implementation of Deep Reinforcement Learning algorithms with research-friendly feat… [↗](https://ossaihub.com/tool/vwxyzjn-cleanrl) |
+| [machine_learning_examples](https://github.com/lazyprogrammer/machine_learning_examples) | 8,958 | ▲ +9 | A collection of machine learning examples and tutorials. [↗](https://ossaihub.com/tool/lazyprogrammer-machine-learning-examples) |
+| [vowpal_wabbit](https://github.com/vowpalwabbit/vowpal_wabbit) | 8,750 | ▲ +5 | Vowpal Wabbit is a machine learning system which pushes the frontier of machine learning with techniques such… [↗](https://ossaihub.com/tool/vowpalwabbit-vowpal-wabbit) |
+| [Mooncake](https://github.com/kvcache-ai/mooncake) | 7,185 | ▲ +46 | Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI. [↗](https://ossaihub.com/tool/kvcache-ai-mooncake) |
+| [PufferLib](https://github.com/pufferai/pufferlib) | 7,035 | ▲ +121 | Puffing up reinforcement learning [↗](https://ossaihub.com/tool/pufferai-pufferlib) |
+| [Practical_RL](https://github.com/yandexdataschool/practical_rl) | 6,629 | ▲ +7 | Open-source RL course with hands-on assignments covering value-based, policy-based, and model-based methods. [↗](https://ossaihub.com/tool/yandexdataschool-practical-rl) |
+| [VLM-R1](https://github.com/om-ai-lab/vlm-r1) | 6,047 | ▼ -3 | Solve Visual Understanding with Reinforced VLMs [↗](https://ossaihub.com/tool/om-ai-lab-vlm-r1) |
+| [AReaL](https://github.com/areal-project/AReaL) | 5,947 | ▲ +9 | The RL Bridge for LLM-based Agent Applications. Made Simple & Flexible. [↗](https://ossaihub.com/tool/inclusionai-areal) |
+| [OpenClaw-RL](https://github.com/gen-verse/openclaw-rl) | 5,751 | ▼ -1 | Talk-to-train async RL framework — turn conversations into training signals for personalizing agents without… [↗](https://ossaihub.com/tool/openclaw-rl) |
+| [open_spiel](https://github.com/google-deepmind/open_spiel) | 5,634 | ▲ +21 | OpenSpiel is a collection of environments and algorithms for research in general reinforcement learning and s… [↗](https://ossaihub.com/tool/google-deepmind-open-spiel) |
+| [EasyR1](https://github.com/hiyouga/easyr1) | 5,222 | ▲ +2 | EasyR1: An Efficient, Scalable, Multi-Modality RL Training Framework based on veRL [↗](https://ossaihub.com/tool/hiyouga-easyr1) |
+| [deep-rl-class](https://github.com/huggingface/deep-rl-class) | 5,110 | ▲ +5 | This repo contains the Hugging Face Deep Reinforcement Learning Course. [↗](https://ossaihub.com/tool/huggingface-deep-rl-class) |
+| [DM Control](https://github.com/google-deepmind/dm_control) | 4,735 | ▲ +2 | High-quality continuous control benchmark suite with MuJoCo physics from DeepMind. [↗](https://ossaihub.com/tool/dm-control) |
 
 ## Synthetic Data Generation
 
@@ -613,24 +613,24 @@ Top 20 of [50 tracked Synthetic Data Generation tools](https://ossaihub.com/cate
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [stanford_alpaca](https://github.com/tatsu-lab/stanford_alpaca) | 30,213 | ▼ -7 | Code and documentation to train Stanford's Alpaca models, and generate the data. [↗](https://ossaihub.com/tool/tatsu-lab-stanford-alpaca) |
-| [WizardLM 2](https://github.com/nlpxucan/wizardlm) | 9,471 | ▼ -1 | Microsoft's instruction-following LLM using Evol-Instruct for superior complex task performance [↗](https://ossaihub.com/tool/wizardlm-2) |
-| [DataFlow](https://github.com/opendcai/dataflow) | 8,697 | ▲ +17 | Easy Data Preparation with latest LLMs-based Operators and Pipelines. [↗](https://ossaihub.com/tool/opendcai-dataflow) |
-| [data-juicer](https://github.com/datajuicer/data-juicer) | 7,292 | ▲ +20 | Data processing for and with foundation models! 🍎 🍋 🌽 ➡️ ➡️🍸 🍹 🍷 [↗](https://ossaihub.com/tool/datajuicer-data-juicer) |
-| [snorkel](https://github.com/snorkel-team/snorkel) | 6,031 | ▲ +3 | A system for quickly generating training data with weak supervision [↗](https://ossaihub.com/tool/snorkel-team-snorkel) |
-| [Kiln](https://github.com/kiln-ai/kiln) | 5,314 | ▲ +20 | Build, Evaluate, and Optimize AI Systems. Includes evals, RAG, agents, fine-tuning, synthetic data generation… [↗](https://ossaihub.com/tool/kiln-ai-kiln) |
-| [self-instruct](https://github.com/yizhongw/self-instruct) | 4,617 | ▲ +3 | Aligning pretrained language models with instruction data generated by themselves. [↗](https://ossaihub.com/tool/yizhongw-self-instruct) |
-| [open-instruct](https://github.com/allenai/open-instruct) | 3,954 | ▲ +7 | Framework for instruction-tuning and post-training language models with SFT, DPO, and RLVR techniques. [↗](https://ossaihub.com/tool/allenai-open-instruct) |
-| [BlenderProc](https://github.com/dlr-rm/blenderproc) | 3,826 | ▲ +14 | Procedural Blender pipeline for generating photorealistic synthetic training data at scale. [↗](https://ossaihub.com/tool/dlr-rm-blenderproc) |
-| [SDV](https://github.com/sdv-dev/sdv) | 3,614 | ▲ +6 | Synthetic data generation for tabular data [↗](https://ossaihub.com/tool/sdv-dev-sdv) |
-| [synthea](https://github.com/synthetichealth/synthea) | 3,500 | ▲ +17 | Generates synthetic patient populations with realistic medical records in FHIR, C-CDA, and CSV formats. [↗](https://ossaihub.com/tool/synthetichealth-synthea) |
-| [Distilabel](https://github.com/argilla-io/distilabel) | 3,473 | ▲ +4 | Build synthetic datasets and preference data for post-training (SFT, DPO) with modular pipelines and integrat… [↗](https://ossaihub.com/tool/distilabel) |
-| [pgmpy](https://github.com/pgmpy/pgmpy) | 3,394 | ▲ +5 | Python Toolkit for Causal and Probabilistic Reasoning [↗](https://ossaihub.com/tool/pgmpy-pgmpy) |
+| [stanford_alpaca](https://github.com/tatsu-lab/stanford_alpaca) | 30,210 | ▼ -12 | Code and documentation to train Stanford's Alpaca models, and generate the data. [↗](https://ossaihub.com/tool/tatsu-lab-stanford-alpaca) |
+| [WizardLM 2](https://github.com/nlpxucan/wizardlm) | 9,473 | ▲ +0 | Microsoft's instruction-following LLM using Evol-Instruct for superior complex task performance [↗](https://ossaihub.com/tool/wizardlm-2) |
+| [DataFlow](https://github.com/opendcai/dataflow) | 8,701 | ▲ +11 | Easy Data Preparation with latest LLMs-based Operators and Pipelines. [↗](https://ossaihub.com/tool/opendcai-dataflow) |
+| [data-juicer](https://github.com/datajuicer/data-juicer) | 7,294 | ▲ +16 | Data processing for and with foundation models! 🍎 🍋 🌽 ➡️ ➡️🍸 🍹 🍷 [↗](https://ossaihub.com/tool/datajuicer-data-juicer) |
+| [snorkel](https://github.com/snorkel-team/snorkel) | 6,032 | ▲ +4 | A system for quickly generating training data with weak supervision [↗](https://ossaihub.com/tool/snorkel-team-snorkel) |
+| [Kiln](https://github.com/kiln-ai/kiln) | 5,314 | ▲ +17 | Build, Evaluate, and Optimize AI Systems. Includes evals, RAG, agents, fine-tuning, synthetic data generation… [↗](https://ossaihub.com/tool/kiln-ai-kiln) |
+| [self-instruct](https://github.com/yizhongw/self-instruct) | 4,618 | ▲ +1 | Aligning pretrained language models with instruction data generated by themselves. [↗](https://ossaihub.com/tool/yizhongw-self-instruct) |
+| [open-instruct](https://github.com/allenai/open-instruct) | 3,958 | ▲ +8 | Framework for instruction-tuning and post-training language models with SFT, DPO, and RLVR techniques. [↗](https://ossaihub.com/tool/allenai-open-instruct) |
+| [BlenderProc](https://github.com/dlr-rm/blenderproc) | 3,830 | ▲ +14 | Procedural Blender pipeline for generating photorealistic synthetic training data at scale. [↗](https://ossaihub.com/tool/dlr-rm-blenderproc) |
+| [SDV](https://github.com/sdv-dev/sdv) | 3,614 | ▲ +4 | Synthetic data generation for tabular data [↗](https://ossaihub.com/tool/sdv-dev-sdv) |
+| [synthea](https://github.com/synthetichealth/synthea) | 3,501 | ▲ +11 | Generates synthetic patient populations with realistic medical records in FHIR, C-CDA, and CSV formats. [↗](https://ossaihub.com/tool/synthetichealth-synthea) |
+| [Distilabel](https://github.com/argilla-io/distilabel) | 3,478 | ▲ +8 | Build synthetic datasets and preference data for post-training (SFT, DPO) with modular pipelines and integrat… [↗](https://ossaihub.com/tool/distilabel) |
+| [pgmpy](https://github.com/pgmpy/pgmpy) | 3,395 | ▲ +4 | Python Toolkit for Causal and Probabilistic Reasoning [↗](https://ossaihub.com/tool/pgmpy-pgmpy) |
 | [synthetic-data-generator](https://github.com/hitsz-ids/synthetic-data-generator) | 2,443 | ▲ +1 | SDG is a specialized framework designed to generate high-quality structured tabular data. [↗](https://ossaihub.com/tool/hitsz-ids-synthetic-data-generator) |
-| [DataDesigner](https://github.com/nvidia-nemo/datadesigner) | 2,435 | ▲ +11 | 🎨 NeMo Data Designer: Generate high-quality synthetic data from scratch or from seed data. [↗](https://ossaihub.com/tool/nvidia-nemo-datadesigner) |
-| [NeMo Curator](https://github.com/NVIDIA-NeMo/Curator) | 1,880 | ▲ +8 | NVIDIA's toolkit for cleaning datasets with bias/toxicity detectors and PII redaction [↗](https://ossaihub.com/tool/nemo-curator) |
-| [curator](https://github.com/bespokelabsai/curator) | 1,763 | ▼ -3 | Bulk inference and scalable data curation framework for generating and processing synthetic training data wit… [↗](https://ossaihub.com/tool/bespokelabsai-curator) |
-| [fg-data-synthetic](https://github.com/data-centric-ai-community/fg-data-synthetic) | 1,660 | ▼ -2 | Synthetic data generators for tabular and time-series data [↗](https://ossaihub.com/tool/data-centric-ai-community-fg-data-synthetic) |
+| [DataDesigner](https://github.com/nvidia-nemo/datadesigner) | 2,439 | ▲ +12 | 🎨 NeMo Data Designer: Generate high-quality synthetic data from scratch or from seed data. [↗](https://ossaihub.com/tool/nvidia-nemo-datadesigner) |
+| [NeMo Curator](https://github.com/NVIDIA-NeMo/Curator) | 1,882 | ▲ +6 | NVIDIA's toolkit for cleaning datasets with bias/toxicity detectors and PII redaction [↗](https://ossaihub.com/tool/nemo-curator) |
+| [curator](https://github.com/bespokelabsai/curator) | 1,766 | ▲ +1 | Bulk inference and scalable data curation framework for generating and processing synthetic training data wit… [↗](https://ossaihub.com/tool/bespokelabsai-curator) |
+| [fg-data-synthetic](https://github.com/data-centric-ai-community/fg-data-synthetic) | 1,661 | ▼ -1 | Synthetic data generators for tabular and time-series data [↗](https://ossaihub.com/tool/data-centric-ai-community-fg-data-synthetic) |
 | [aisheets](https://github.com/huggingface/aisheets) | 1,656 | ▼ -1 | No-code AI-powered spreadsheet tool to build, enrich, and transform datasets using open-source models from Hu… [↗](https://ossaihub.com/tool/huggingface-aisheets) |
 | [CTGAN](https://github.com/sdv-dev/ctgan) | 1,580 | ▲ +1 | Deep learning GAN model for generating high-fidelity synthetic tabular data from real datasets. [↗](https://ossaihub.com/tool/sdv-dev-ctgan) |
 
@@ -640,26 +640,26 @@ Top 20 of [47 tracked Agent Memory Systems tools](https://ossaihub.com/categorie
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [claude-mem](https://github.com/thedotmack/claude-mem) | 121,174 | ▲ +1,717 | A Claude Code plugin that automatically captures everything Claude does during your coding sessions, compress… [↗](https://ossaihub.com/tool/thedotmack-claude-mem) |
-| [MiroFish](https://github.com/666ghj/mirofish) | 87,283 | ▲ +744 | A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物 [↗](https://ossaihub.com/tool/666ghj-mirofish) |
-| [Mem0](https://github.com/mem0ai/mem0) | 69,882 | ▲ +465 | Intelligent long-term memory layer for AI agents with personalization and evolution [↗](https://ossaihub.com/tool/mem0) |
-| [MemPalace](https://github.com/mempalace/mempalace) | 60,782 | ▲ +101 | Memory palace system for AI agents — long-term episodic memory with spatial retrieval metaphors; tackles the… [↗](https://ossaihub.com/tool/mempalace) |
-| [Cognee](https://github.com/topoteretes/cognee) | 33,788 | ▲ +241 | Knowledge graph + memory layer for structured, queryable agent understanding. [↗](https://ossaihub.com/tool/cognee) |
-| [supermemory](https://github.com/supermemoryai/supermemory) | 31,923 | ▲ +219 | Memory engine and app that is extremely fast, scalable. The Memory API for the AI era. [↗](https://ossaihub.com/tool/supermemoryai-supermemory) |
-| [TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 31,301 | ▲ +164 | TencentDB Agent Memory delivers fully local long-term memory for AI Agents via a 4-tier progressive pipeline,… [↗](https://ossaihub.com/tool/tencent-tencentdb-agent-memory) |
-| [dolt](https://github.com/dolthub/dolt) | 25,031 | ▲ +60 | Git-like version control for SQL databases with branching, merging, and collaborative data workflows. [↗](https://ossaihub.com/tool/dolthub-dolt) |
-| [ai-memory](https://github.com/akitaonrails/ai-memory) | 16,676 | ▲ +338 | Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors [↗](https://ossaihub.com/tool/ai-memory) |
-| [zvec](https://github.com/alibaba/zvec) | 16,312 | ▲ +28 | A lightweight, lightning-fast, in-process vector database [↗](https://ossaihub.com/tool/alibaba-zvec) |
-| [memU](https://github.com/nevamind-ai/memu) | 14,647 | ▲ +11 | Memory for 24/7 proactive agents like openclaw (moltbot, clawdbot). [↗](https://ossaihub.com/tool/nevamind-ai-memu) |
-| [EverOS](https://github.com/evermind-ai/everos) | 14,036 | ▲ +44 | Long-term memory operating system for AI agents with structured knowledge extraction and retrieval. [↗](https://ossaihub.com/tool/evermind-ai-everos) |
-| [MemOS](https://github.com/memtensor/memos) | 12,553 | ▲ +53 | AI memory OS for LLM and Agent systems(moltbot,clawdbot,openclaw), enabling persistent Skill memory for cross… [↗](https://ossaihub.com/tool/memtensor-memos) |
-| [engram](https://github.com/Gentleman-Programming/engram) | 8,376 | ▲ +87 | Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP… [↗](https://ossaihub.com/tool/engram-memory) |
-| [honcho](https://github.com/plastic-labs/honcho) | 8,365 | ▲ +109 | Memory library for building stateful agents [↗](https://ossaihub.com/tool/plastic-labs-honcho) |
-| [awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering) | 5,284 | ▲ +49 | Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observabilit… [↗](https://ossaihub.com/tool/ai-boost-awesome-harness-engineering) |
-| [Zep](https://github.com/getzep/zep) | 5,032 | ▲ +19 | Fast, scalable memory store for conversational agents with summarization and fact extraction. [↗](https://ossaihub.com/tool/zep) |
-| [OpenMemory](https://github.com/CaviraOSS/LongMemory) | 4,604 | ▲ +19 | Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravi… [↗](https://ossaihub.com/tool/caviraoss-openmemory) |
-| [HippoRAG](https://github.com/osu-nlp-group/hipporag) | 4,151 | ▲ +11 | Neurobiologically-inspired long-term memory for LLMs using personalized PageRank over a knowledge graph of en… [↗](https://ossaihub.com/tool/hipporag) |
-| [MIRIX](https://github.com/mirix-ai/mirix) | 3,525 | ▲ +8 | Mirix is a multi-agent personal assistant designed to track on-screen activities and answer user questions in… [↗](https://ossaihub.com/tool/mirix-ai-mirix) |
+| [claude-mem](https://github.com/thedotmack/claude-mem) | 121,420 | ▲ +1,539 | A Claude Code plugin that automatically captures everything Claude does during your coding sessions, compress… [↗](https://ossaihub.com/tool/thedotmack-claude-mem) |
+| [MiroFish](https://github.com/666ghj/mirofish) | 87,427 | ▲ +646 | A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物 [↗](https://ossaihub.com/tool/666ghj-mirofish) |
+| [Mem0](https://github.com/mem0ai/mem0) | 69,968 | ▲ +468 | Intelligent long-term memory layer for AI agents with personalization and evolution [↗](https://ossaihub.com/tool/mem0) |
+| [MemPalace](https://github.com/mempalace/mempalace) | 60,798 | ▲ +79 | Memory palace system for AI agents — long-term episodic memory with spatial retrieval metaphors; tackles the… [↗](https://ossaihub.com/tool/mempalace) |
+| [Cognee](https://github.com/topoteretes/cognee) | 33,814 | ▲ +177 | Knowledge graph + memory layer for structured, queryable agent understanding. [↗](https://ossaihub.com/tool/cognee) |
+| [supermemory](https://github.com/supermemoryai/supermemory) | 32,005 | ▲ +202 | Memory engine and app that is extremely fast, scalable. The Memory API for the AI era. [↗](https://ossaihub.com/tool/supermemoryai-supermemory) |
+| [TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 31,322 | ▲ +115 | TencentDB Agent Memory delivers fully local long-term memory for AI Agents via a 4-tier progressive pipeline,… [↗](https://ossaihub.com/tool/tencent-tencentdb-agent-memory) |
+| [dolt](https://github.com/dolthub/dolt) | 25,042 | ▲ +55 | Git-like version control for SQL databases with branching, merging, and collaborative data workflows. [↗](https://ossaihub.com/tool/dolthub-dolt) |
+| [ai-memory](https://github.com/akitaonrails/ai-memory) | 16,723 | ▲ +278 | Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors [↗](https://ossaihub.com/tool/ai-memory) |
+| [zvec](https://github.com/alibaba/zvec) | 16,317 | ▲ +27 | A lightweight, lightning-fast, in-process vector database [↗](https://ossaihub.com/tool/alibaba-zvec) |
+| [memU](https://github.com/nevamind-ai/memu) | 14,655 | ▲ +8 | Memory for 24/7 proactive agents like openclaw (moltbot, clawdbot). [↗](https://ossaihub.com/tool/nevamind-ai-memu) |
+| [EverOS](https://github.com/evermind-ai/everos) | 14,042 | ▲ +31 | Long-term memory operating system for AI agents with structured knowledge extraction and retrieval. [↗](https://ossaihub.com/tool/evermind-ai-everos) |
+| [MemOS](https://github.com/memtensor/memos) | 12,564 | ▲ +46 | AI memory OS for LLM and Agent systems(moltbot,clawdbot,openclaw), enabling persistent Skill memory for cross… [↗](https://ossaihub.com/tool/memtensor-memos) |
+| [engram](https://github.com/Gentleman-Programming/engram) | 8,393 | ▲ +72 | Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP… [↗](https://ossaihub.com/tool/engram-memory) |
+| [honcho](https://github.com/plastic-labs/honcho) | 8,378 | ▲ +80 | Memory library for building stateful agents [↗](https://ossaihub.com/tool/plastic-labs-honcho) |
+| [awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering) | 5,290 | ▲ +44 | Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observabilit… [↗](https://ossaihub.com/tool/ai-boost-awesome-harness-engineering) |
+| [Zep](https://github.com/getzep/zep) | 5,034 | ▲ +14 | Fast, scalable memory store for conversational agents with summarization and fact extraction. [↗](https://ossaihub.com/tool/zep) |
+| [OpenMemory](https://github.com/CaviraOSS/LongMemory) | 4,606 | ▲ +19 | Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravi… [↗](https://ossaihub.com/tool/caviraoss-openmemory) |
+| [HippoRAG](https://github.com/osu-nlp-group/hipporag) | 4,157 | ▲ +16 | Neurobiologically-inspired long-term memory for LLMs using personalized PageRank over a knowledge graph of en… [↗](https://ossaihub.com/tool/hipporag) |
+| [MIRIX](https://github.com/mirix-ai/mirix) | 3,525 | ▲ +7 | Mirix is a multi-agent personal assistant designed to track on-screen activities and answer user questions in… [↗](https://ossaihub.com/tool/mirix-ai-mirix) |
 
 ## Ethics & Safety
 
@@ -667,26 +667,26 @@ Top 20 of [43 tracked Ethics & Safety tools](https://ossaihub.com/categories/eth
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [SHAP](https://github.com/shap/shap) | 25,904 | ▲ +9 | SHapley Additive exPlanations—a game-theoretic approach to explain machine learning model predictions using S… [↗](https://ossaihub.com/tool/shap) |
-| [Llama Guard](https://github.com/meta-llama/llama-cookbook) | 18,602 | ▲ +4 | Open safety classifiers for content moderation and harm detection built on Llama. [↗](https://ossaihub.com/tool/llama-guard) |
-| [parlant](https://github.com/emcie-co/parlant) | 18,365 | ▲ +24 | The interaction control harness for customer-facing AI agents - optimized for building controlled, consistent… [↗](https://ossaihub.com/tool/emcie-co-parlant) |
-| [dirsearch](https://github.com/maurosoria/dirsearch) | 15,137 | ▲ +18 | Web path scanner [↗](https://ossaihub.com/tool/maurosoria-dirsearch) |
-| [sliver](https://github.com/bishopfox/sliver) | 12,474 | ▲ +56 | Adversary Emulation Framework [↗](https://ossaihub.com/tool/bishopfox-sliver) |
-| [LIME](https://github.com/marcotcr/lime) | 12,182 | ▲ +7 | Local Interpretable Model-Agnostic Explanations—explaining predictions of any black-box classifier by approxi… [↗](https://ossaihub.com/tool/lime) |
-| [presidio](https://github.com/data-privacy-stack/presidio) | 12,147 | ▲ +117 | An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text,… [↗](https://ossaihub.com/tool/microsoft-presidio) |
-| [Garak](https://github.com/NVIDIA/garak) | 10,273 | ▲ +111 | NVIDIA's comprehensive LLM vulnerability scanner with 20,000+ automated attacks across 100+ vectors [↗](https://ossaihub.com/tool/garak) |
-| [agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit) | 6,633 | ▲ +30 | AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability… [↗](https://ossaihub.com/tool/microsoft-agent-governance-toolkit) |
-| [Adversarial Robustness Toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) | 6,336 | ▲ +8 | IBM's toolkit with LLM-specific adversarial attacks, defenses, and evaluation suites [↗](https://ossaihub.com/tool/adversarial-robustness-toolbox) |
-| [Cairn](https://github.com/oritera/cairn) | 6,331 | ▲ +476 | A AI general-purpose state-space search engine, validated first on autonomous penetration testing. [↗](https://ossaihub.com/tool/oritera-cairn) |
-| [Captum](https://github.com/meta-pytorch/captum) | 5,727 | ▲ +2 | PyTorch model interpretability framework providing feature attribution methods to understand and debug neural… [↗](https://ossaihub.com/tool/captum) |
-| [afrog](https://github.com/zan8in/afrog) | 4,483 | ▲ +14 | A Security Tool for Bug Bounty, Pentest and Red Teaming. [↗](https://ossaihub.com/tool/zan8in-afrog) |
-| [JailbreakBench (verazuo)](https://github.com/verazuo/jailbreak_llms) | 3,914 | ▲ +13 | Standardized benchmark for evaluating LLM jailbreak resistance with 100+ curated attack prompts and success-r… [↗](https://ossaihub.com/tool/jailbreakbench) |
-| [blackarch](https://github.com/blackarch/blackarch) | 3,588 | ▲ +15 | An ArchLinux based distribution for penetration testers and security researchers. [↗](https://ossaihub.com/tool/blackarch-blackarch) |
-| [TextAttack](https://github.com/QData/TextAttack) | 3,484 | ▲ +0 | Leading framework for adversarial attacks, robustness testing, and data augmentation in NLP with 50+ attack r… [↗](https://ossaihub.com/tool/textattack-qdata) |
-| [pentestagent](https://github.com/gh05tcrew/pentestagent) | 3,357 | ▲ +25 | PentestAgent is an AI agent framework for black-box security testing, supporting bug bounty, red-team, and pe… [↗](https://ossaihub.com/tool/gh05tcrew-pentestagent) |
-| [DeepTeam](https://github.com/confident-ai/deepteam) | 3,132 | ▲ +9 | LLM red-teaming framework for penetration testing and safety validation [↗](https://ossaihub.com/tool/deepteam) |
-| [AIF360](https://github.com/trusted-ai/aif360) | 2,887 | ▲ +3 | IBM's comprehensive toolkit for detecting and mitigating bias across the ML lifecycle with 70+ metrics [↗](https://ossaihub.com/tool/aif360) |
-| [RedELK](https://github.com/outflanknl/redelk) | 2,693 | ▲ +0 | Red Team's SIEM - tool for Red Teams used for tracking and alarming about Blue Team activities as well as bet… [↗](https://ossaihub.com/tool/outflanknl-redelk) |
+| [SHAP](https://github.com/shap/shap) | 25,908 | ▲ +8 | SHapley Additive exPlanations—a game-theoretic approach to explain machine learning model predictions using S… [↗](https://ossaihub.com/tool/shap) |
+| [Llama Guard](https://github.com/meta-llama/llama-cookbook) | 18,602 | ▲ +2 | Open safety classifiers for content moderation and harm detection built on Llama. [↗](https://ossaihub.com/tool/llama-guard) |
+| [parlant](https://github.com/emcie-co/parlant) | 18,367 | ▲ +18 | The interaction control harness for customer-facing AI agents - optimized for building controlled, consistent… [↗](https://ossaihub.com/tool/emcie-co-parlant) |
+| [dirsearch](https://github.com/maurosoria/dirsearch) | 15,143 | ▲ +13 | Web path scanner [↗](https://ossaihub.com/tool/maurosoria-dirsearch) |
+| [sliver](https://github.com/bishopfox/sliver) | 12,483 | ▲ +47 | Adversary Emulation Framework [↗](https://ossaihub.com/tool/bishopfox-sliver) |
+| [LIME](https://github.com/marcotcr/lime) | 12,181 | ▲ +2 | Local Interpretable Model-Agnostic Explanations—explaining predictions of any black-box classifier by approxi… [↗](https://ossaihub.com/tool/lime) |
+| [presidio](https://github.com/data-privacy-stack/presidio) | 12,167 | ▲ +94 | An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text,… [↗](https://ossaihub.com/tool/microsoft-presidio) |
+| [Garak](https://github.com/NVIDIA/garak) | 10,289 | ▲ +98 | NVIDIA's comprehensive LLM vulnerability scanner with 20,000+ automated attacks across 100+ vectors [↗](https://ossaihub.com/tool/garak) |
+| [agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit) | 6,636 | ▲ +23 | AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability… [↗](https://ossaihub.com/tool/microsoft-agent-governance-toolkit) |
+| [Cairn](https://github.com/oritera/cairn) | 6,490 | ▲ +443 | A AI general-purpose state-space search engine, validated first on autonomous penetration testing. [↗](https://ossaihub.com/tool/oritera-cairn) |
+| [Adversarial Robustness Toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) | 6,336 | ▲ +6 | IBM's toolkit with LLM-specific adversarial attacks, defenses, and evaluation suites [↗](https://ossaihub.com/tool/adversarial-robustness-toolbox) |
+| [Captum](https://github.com/meta-pytorch/captum) | 5,728 | ▲ +2 | PyTorch model interpretability framework providing feature attribution methods to understand and debug neural… [↗](https://ossaihub.com/tool/captum) |
+| [afrog](https://github.com/zan8in/afrog) | 4,486 | ▲ +13 | A Security Tool for Bug Bounty, Pentest and Red Teaming. [↗](https://ossaihub.com/tool/zan8in-afrog) |
+| [JailbreakBench (verazuo)](https://github.com/verazuo/jailbreak_llms) | 3,918 | ▲ +15 | Standardized benchmark for evaluating LLM jailbreak resistance with 100+ curated attack prompts and success-r… [↗](https://ossaihub.com/tool/jailbreakbench) |
+| [blackarch](https://github.com/blackarch/blackarch) | 3,588 | ▲ +11 | An ArchLinux based distribution for penetration testers and security researchers. [↗](https://ossaihub.com/tool/blackarch-blackarch) |
+| [TextAttack](https://github.com/QData/TextAttack) | 3,484 | ▲ +1 | Leading framework for adversarial attacks, robustness testing, and data augmentation in NLP with 50+ attack r… [↗](https://ossaihub.com/tool/textattack-qdata) |
+| [pentestagent](https://github.com/gh05tcrew/pentestagent) | 3,356 | ▲ +15 | PentestAgent is an AI agent framework for black-box security testing, supporting bug bounty, red-team, and pe… [↗](https://ossaihub.com/tool/gh05tcrew-pentestagent) |
+| [DeepTeam](https://github.com/confident-ai/deepteam) | 3,133 | ▲ +7 | LLM red-teaming framework for penetration testing and safety validation [↗](https://ossaihub.com/tool/deepteam) |
+| [AIF360](https://github.com/trusted-ai/aif360) | 2,888 | ▲ +2 | IBM's comprehensive toolkit for detecting and mitigating bias across the ML lifecycle with 70+ metrics [↗](https://ossaihub.com/tool/aif360) |
+| [RedELK](https://github.com/outflanknl/redelk) | 2,693 | ▼ -1 | Red Team's SIEM - tool for Red Teams used for tracking and alarming about Blue Team activities as well as bet… [↗](https://ossaihub.com/tool/outflanknl-redelk) |
 
 ## LLM Observability & Tracing
 
@@ -694,26 +694,26 @@ Top 20 of [40 tracked LLM Observability & Tracing tools](https://ossaihub.com/ca
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [Langfuse](https://github.com/langfuse/langfuse) | 38,074 | ▲ +283 | Self-hosted LLM observability platform — tracing prompts, completions, costs, latency, and custom evaluations… [↗](https://ossaihub.com/tool/langfuse) |
-| [signoz](https://github.com/signoz/signoz) | 32,775 | ▲ +51 | SigNoz is an open-source observability platform native to OpenTelemetry with logs, traces and metrics in a si… [↗](https://ossaihub.com/tool/signoz-signoz) |
-| [MLflow](https://github.com/mlflow/mlflow) | 29,048 | ▲ +96 | Open ML lifecycle platform with LLM prompt tracking & evaluation [↗](https://ossaihub.com/tool/mlflow) |
-| [llm-action](https://github.com/liguodongiot/llm-action) | 25,309 | ▲ +5 | Comprehensive LLM engineering knowledge base covering training, inference, compression, and deployment techni… [↗](https://ossaihub.com/tool/liguodongiot-llm-action) |
-| [RagaAI-Catalyst](https://github.com/raga-ai-hub/ragaai-catalyst) | 16,197 | ▲ +1 | Python SDK for Agent AI Observability, Monitoring and Evaluation Framework. Includes features like agent, llm… [↗](https://ossaihub.com/tool/raga-ai-hub-ragaai-catalyst) |
-| [Portkey](https://github.com/portkey-ai/gateway) | 13,471 | ▲ +34 | Production-grade AI gateway: 250+ LLMs unified, guardrails, caching, load balancing, PII redaction, cost cont… [↗](https://ossaihub.com/tool/portkey) |
-| [Phoenix](https://github.com/Arize-ai/phoenix) | 12,514 | ▲ +116 | Arize's open-source LLM observability platform; visualize traces, embeddings, hallucinations, retrieval quali… [↗](https://ossaihub.com/tool/arize-phoenix) |
+| [Langfuse](https://github.com/langfuse/langfuse) | 38,137 | ▲ +263 | Self-hosted LLM observability platform — tracing prompts, completions, costs, latency, and custom evaluations… [↗](https://ossaihub.com/tool/langfuse) |
+| [signoz](https://github.com/signoz/signoz) | 32,779 | ▲ +32 | SigNoz is an open-source observability platform native to OpenTelemetry with logs, traces and metrics in a si… [↗](https://ossaihub.com/tool/signoz-signoz) |
+| [MLflow](https://github.com/mlflow/mlflow) | 29,057 | ▲ +78 | Open ML lifecycle platform with LLM prompt tracking & evaluation [↗](https://ossaihub.com/tool/mlflow) |
+| [llm-action](https://github.com/liguodongiot/llm-action) | 25,318 | ▲ +8 | Comprehensive LLM engineering knowledge base covering training, inference, compression, and deployment techni… [↗](https://ossaihub.com/tool/liguodongiot-llm-action) |
+| [RagaAI-Catalyst](https://github.com/raga-ai-hub/ragaai-catalyst) | 16,195 | ▼ -3 | Python SDK for Agent AI Observability, Monitoring and Evaluation Framework. Includes features like agent, llm… [↗](https://ossaihub.com/tool/raga-ai-hub-ragaai-catalyst) |
+| [Portkey](https://github.com/portkey-ai/gateway) | 13,475 | ▲ +22 | Production-grade AI gateway: 250+ LLMs unified, guardrails, caching, load balancing, PII redaction, cost cont… [↗](https://ossaihub.com/tool/portkey) |
+| [Phoenix](https://github.com/Arize-ai/phoenix) | 12,524 | ▲ +87 | Arize's open-source LLM observability platform; visualize traces, embeddings, hallucinations, retrieval quali… [↗](https://ossaihub.com/tool/arize-phoenix) |
 | [Weights & Biases](https://github.com/wandb/wandb) | 11,351 | ▲ +17 | AI developer platform for experiment tracking, hyperparameter optimization, and model management—building and… [↗](https://ossaihub.com/tool/wandb) |
-| [Bifrost](https://github.com/maximhq/bifrost) | 10,146 | ▲ +152 | Enterprise AI gateway from Maxim — adaptive load balancer, cluster mode, guardrails, semantic caching, and un… [↗](https://ossaihub.com/tool/bifrost) |
-| [Evidently](https://github.com/evidentlyai/evidently) | 8,091 | ▲ +9 | Open-source ML/LLM observability for evaluating, testing, monitoring with drift detection, quality metrics, i… [↗](https://ossaihub.com/tool/evidently) |
-| [manifest](https://github.com/mnfst/llm-gateway) | 7,668 | ▲ +15 | Smart Model Routing for Personal AI Agents. Cut Costs up to 70% 🦞👧🦚 [↗](https://ossaihub.com/tool/mnfst-manifest) |
-| [OpenLLMetry](https://github.com/traceloop/openllmetry) | 7,564 | ▲ +11 | OpenTelemetry-based observability SDK for LLM applications with automatic instrumentation for 30+ LLM provide… [↗](https://ossaihub.com/tool/openllmetry) |
-| [Giskard](https://github.com/Giskard-AI/giskard-oss) | 5,976 | ▲ +4 | Evaluation & testing toolkit for ML/LLM models with automatic dataset generation and bias detection [↗](https://ossaihub.com/tool/giskard) |
-| [coze-loop](https://github.com/coze-dev/coze-loop) | 5,803 | ▲ +4 | Next-generation AI Agent Optimization Platform: Cozeloop addresses challenges in AI agent development by prov… [↗](https://ossaihub.com/tool/coze-dev-coze-loop) |
-| [cube-studio](https://github.com/tencentmusic/cube-studio) | 5,087 | ▲ +1 | cube studio开源云原生一站式机器学习/深度学习/大模型AI平台，mlops算法链路全流程，算力租赁平台，notebook在线开发，拖拉拽任务流pipeline编排，多机多卡分布式训练，超参搜索，推理服务VGP… [↗](https://ossaihub.com/tool/tencentmusic-cube-studio) |
-| [LangWatch](https://github.com/langwatch/langwatch) | 5,061 | ▲ +7 | Open-source LLM observability + evaluation platform: tracing, prompt optimization, dataset-driven evals, and… [↗](https://ossaihub.com/tool/langwatch) |
-| [latitude-llm](https://github.com/latitude-dev/latitude-llm) | 4,763 | ▲ +6 | Latitude is the open-source agent engineering platform [↗](https://ossaihub.com/tool/latitude-dev-latitude-llm) |
-| [logfire](https://github.com/pydantic/logfire) | 4,574 | ▲ +8 | AI observability platform for production LLM and agent systems. [↗](https://ossaihub.com/tool/pydantic-logfire) |
-| [llm-twin-course](https://github.com/itsdecodingai/llm-twin-course) | 4,419 | ▲ +5 | 🤖 𝗟𝗲𝗮𝗿𝗻 for 𝗳𝗿𝗲𝗲 how to 𝗯𝘂𝗶𝗹𝗱 an end-to-end 𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻-𝗿𝗲𝗮𝗱𝘆 𝗟𝗟𝗠 & 𝗥𝗔𝗚 𝘀… [↗](https://ossaihub.com/tool/decodingai-magazine-llm-twin-course) |
-| [TruLens](https://github.com/truera/trulens) | 3,708 | ▲ +39 | Open-source evaluation framework for LLM apps — measuring RAG faithfulness, relevance, groundedness, and answ… [↗](https://ossaihub.com/tool/trulens) |
+| [Bifrost](https://github.com/maximhq/bifrost) | 10,169 | ▲ +124 | Enterprise AI gateway from Maxim — adaptive load balancer, cluster mode, guardrails, semantic caching, and un… [↗](https://ossaihub.com/tool/bifrost) |
+| [Evidently](https://github.com/evidentlyai/evidently) | 8,094 | ▲ +10 | Open-source ML/LLM observability for evaluating, testing, monitoring with drift detection, quality metrics, i… [↗](https://ossaihub.com/tool/evidently) |
+| [manifest](https://github.com/mnfst/llm-gateway) | 7,670 | ▲ +13 | Smart Model Routing for Personal AI Agents. Cut Costs up to 70% 🦞👧🦚 [↗](https://ossaihub.com/tool/mnfst-manifest) |
+| [OpenLLMetry](https://github.com/traceloop/openllmetry) | 7,564 | ▲ +7 | OpenTelemetry-based observability SDK for LLM applications with automatic instrumentation for 30+ LLM provide… [↗](https://ossaihub.com/tool/openllmetry) |
+| [Giskard](https://github.com/Giskard-AI/giskard-oss) | 5,983 | ▲ +10 | Evaluation & testing toolkit for ML/LLM models with automatic dataset generation and bias detection [↗](https://ossaihub.com/tool/giskard) |
+| [coze-loop](https://github.com/coze-dev/coze-loop) | 5,805 | ▲ +4 | Next-generation AI Agent Optimization Platform: Cozeloop addresses challenges in AI agent development by prov… [↗](https://ossaihub.com/tool/coze-dev-coze-loop) |
+| [cube-studio](https://github.com/tencentmusic/cube-studio) | 5,088 | ▲ +1 | cube studio开源云原生一站式机器学习/深度学习/大模型AI平台，mlops算法链路全流程，算力租赁平台，notebook在线开发，拖拉拽任务流pipeline编排，多机多卡分布式训练，超参搜索，推理服务VGP… [↗](https://ossaihub.com/tool/tencentmusic-cube-studio) |
+| [LangWatch](https://github.com/langwatch/langwatch) | 5,062 | ▲ +7 | Open-source LLM observability + evaluation platform: tracing, prompt optimization, dataset-driven evals, and… [↗](https://ossaihub.com/tool/langwatch) |
+| [latitude-llm](https://github.com/latitude-dev/latitude-llm) | 4,765 | ▲ +5 | Latitude is the open-source agent engineering platform [↗](https://ossaihub.com/tool/latitude-dev-latitude-llm) |
+| [logfire](https://github.com/pydantic/logfire) | 4,577 | ▲ +9 | AI observability platform for production LLM and agent systems. [↗](https://ossaihub.com/tool/pydantic-logfire) |
+| [llm-twin-course](https://github.com/itsdecodingai/llm-twin-course) | 4,420 | ▲ +7 | 🤖 𝗟𝗲𝗮𝗿𝗻 for 𝗳𝗿𝗲𝗲 how to 𝗯𝘂𝗶𝗹𝗱 an end-to-end 𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻-𝗿𝗲𝗮𝗱𝘆 𝗟𝗟𝗠 & 𝗥𝗔𝗚 𝘀… [↗](https://ossaihub.com/tool/decodingai-magazine-llm-twin-course) |
+| [TruLens](https://github.com/truera/trulens) | 3,711 | ▲ +21 | Open-source evaluation framework for LLM apps — measuring RAG faithfulness, relevance, groundedness, and answ… [↗](https://ossaihub.com/tool/trulens) |
 
 ## Data Labeling & Annotation
 
@@ -721,26 +721,26 @@ Top 20 of [35 tracked Data Labeling & Annotation tools](https://ossaihub.com/cat
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [Supervision](https://github.com/roboflow/supervision) | 51,771 | ▲ +65 | Modern reusable utilities for annotation, visualization, detection pipelines, and model evaluation in product… [↗](https://ossaihub.com/tool/supervision) |
-| [label-studio](https://github.com/HumanSignal/label-studio) | 28,803 | ▲ +50 | Label Studio is a multi-type data labeling and annotation tool with standardized output format [↗](https://ossaihub.com/tool/humansignal-label-studio) |
-| [cleanlab](https://github.com/cleanlab/cleanlab) | 11,765 | ▲ +7 | Cleanlab's open-source library is the standard data-centric AI package for data quality and machine learning… [↗](https://ossaihub.com/tool/cleanlab-cleanlab) |
-| [doccano](https://github.com/doccano/doccano) | 10,821 | ▲ +8 | Open source annotation tool for machine learning practitioners. [↗](https://ossaihub.com/tool/doccano-doccano) |
-| [argilla](https://github.com/argilla-io/argilla) | 5,219 | ▲ +8 | Argilla is a collaboration tool for AI engineers and domain experts to build high-quality datasets [↗](https://ossaihub.com/tool/argilla-io-argilla) |
-| [anylabeling](https://github.com/vietanhdev/anylabeling) | 3,534 | ▲ +1 | Effortless AI-assisted data labeling with AI support from YOLO, Segment Anything (SAM+SAM2/2.1+SAM3), MobileS… [↗](https://ossaihub.com/tool/vietanhdev-anylabeling) |
-| [coco-annotator](https://github.com/jsbroks/coco-annotator) | 2,288 | ▲ +1 | :pencil2: Web-based image segmentation tool for object detection, localization, and keypoints [↗](https://ossaihub.com/tool/jsbroks-coco-annotator) |
-| [ISAT_with_segment_anything](https://github.com/yatenglg/isat_with_segment_anything) | 2,210 | ▲ +1 | Labeling tool with SAM(segment anything model),supports SAM, SAM2, SAM3, sam-hq, MobileSAM EdgeSAM etc.交互式半自动… [↗](https://ossaihub.com/tool/yatenglg-isat-with-segment-anything) |
+| [Supervision](https://github.com/roboflow/supervision) | 51,784 | ▲ +54 | Modern reusable utilities for annotation, visualization, detection pipelines, and model evaluation in product… [↗](https://ossaihub.com/tool/supervision) |
+| [label-studio](https://github.com/HumanSignal/label-studio) | 28,809 | ▲ +37 | Label Studio is a multi-type data labeling and annotation tool with standardized output format [↗](https://ossaihub.com/tool/humansignal-label-studio) |
+| [cleanlab](https://github.com/cleanlab/cleanlab) | 11,766 | ▲ +5 | Cleanlab's open-source library is the standard data-centric AI package for data quality and machine learning… [↗](https://ossaihub.com/tool/cleanlab-cleanlab) |
+| [doccano](https://github.com/doccano/doccano) | 10,822 | ▲ +6 | Open source annotation tool for machine learning practitioners. [↗](https://ossaihub.com/tool/doccano-doccano) |
+| [argilla](https://github.com/argilla-io/argilla) | 5,220 | ▲ +5 | Argilla is a collaboration tool for AI engineers and domain experts to build high-quality datasets [↗](https://ossaihub.com/tool/argilla-io-argilla) |
+| [anylabeling](https://github.com/vietanhdev/anylabeling) | 3,535 | ▲ +2 | Effortless AI-assisted data labeling with AI support from YOLO, Segment Anything (SAM+SAM2/2.1+SAM3), MobileS… [↗](https://ossaihub.com/tool/vietanhdev-anylabeling) |
+| [coco-annotator](https://github.com/jsbroks/coco-annotator) | 2,289 | ▲ +1 | :pencil2: Web-based image segmentation tool for object detection, localization, and keypoints [↗](https://ossaihub.com/tool/jsbroks-coco-annotator) |
+| [ISAT_with_segment_anything](https://github.com/yatenglg/isat_with_segment_anything) | 2,209 | ▲ +0 | Labeling tool with SAM(segment anything model),supports SAM, SAM2, SAM3, sam-hq, MobileSAM EdgeSAM etc.交互式半自动… [↗](https://ossaihub.com/tool/yatenglg-isat-with-segment-anything) |
 | [universal-data-tool](https://github.com/universaldatatool/universal-data-tool) | 2,073 | ▲ +1 | Collaborate & label any type of data, images, text, or documents, in an easy web interface or desktop app. [↗](https://ossaihub.com/tool/universaldatatool-universal-data-tool) |
-| [gromit-mpx](https://github.com/bk138/gromit-mpx) | 1,438 | ▲ +1 | Gromit-MPX is an on-screen annotation tool that works with any Unix desktop environment under X11 as well as… [↗](https://ossaihub.com/tool/bk138-gromit-mpx) |
-| [audino](https://github.com/midas-research/audino) | 1,148 | ▼ -1 | Open-source audio annotation tool for transcription, labeling, and speech recognition tasks. [↗](https://ossaihub.com/tool/midas-research-audino) |
-| [expressive-code](https://github.com/expressive-code/expressive-code) | 972 | ▲ +1 | A text marking & annotation engine for presenting source code on the web. [↗](https://ossaihub.com/tool/expressive-code-expressive-code) |
+| [gromit-mpx](https://github.com/bk138/gromit-mpx) | 1,438 | ▲ +0 | Gromit-MPX is an on-screen annotation tool that works with any Unix desktop environment under X11 as well as… [↗](https://ossaihub.com/tool/bk138-gromit-mpx) |
+| [audino](https://github.com/midas-research/audino) | 1,149 | ▲ +0 | Open-source audio annotation tool for transcription, labeling, and speech recognition tasks. [↗](https://ossaihub.com/tool/midas-research-audino) |
+| [expressive-code](https://github.com/expressive-code/expressive-code) | 972 | ▲ +0 | A text marking & annotation engine for presenting source code on the web. [↗](https://ossaihub.com/tool/expressive-code-expressive-code) |
 | [OpenLabeling](https://github.com/cartucho/openlabeling) | 966 | ▲ +0 | Open-source GUI tool for annotating images and videos with bounding boxes in YOLO and PASCAL VOC formats. [↗](https://ossaihub.com/tool/cartucho-openlabeling) |
-| [inception](https://github.com/eclipse-inception/inception) | 737 | ▲ +4 | INCEpTION provides a semantic annotation platform offering intelligent annotation assistance and knowledge ma… [↗](https://ossaihub.com/tool/inception-project-inception) |
-| [Yolo_Label](https://github.com/developer0hye/yolo_label) | 714 | ▲ +0 | GUI for marking bounded boxes of objects in images for training neural network YOLO [↗](https://ossaihub.com/tool/developer0hye-yolo-label) |
+| [inception](https://github.com/eclipse-inception/inception) | 738 | ▲ +5 | INCEpTION provides a semantic annotation platform offering intelligent annotation assistance and knowledge ma… [↗](https://ossaihub.com/tool/inception-project-inception) |
+| [Yolo_Label](https://github.com/developer0hye/yolo_label) | 713 | ▼ -1 | GUI for marking bounded boxes of objects in images for training neural network YOLO [↗](https://ossaihub.com/tool/developer0hye-yolo-label) |
 | [semi-auto-image-annotation-tool](https://github.com/virajmavani/semi-auto-image-annotation-tool) | 596 | ▲ +0 | Anno-Mage: A Semi Automatic Image Annotation Tool which helps you in annotating images by suggesting you anno… [↗](https://ossaihub.com/tool/virajmavani-semi-auto-image-annotation-tool) |
-| [lost](https://github.com/l3p-cv/lost) | 581 | ▲ +1 | Label Objects and Save Time (LOST) - Design your own smart Image Annotation process in a web-based environmen… [↗](https://ossaihub.com/tool/l3p-cv-lost) |
+| [lost](https://github.com/l3p-cv/lost) | 581 | ▲ +0 | Label Objects and Save Time (LOST) - Design your own smart Image Annotation process in a web-based environmen… [↗](https://ossaihub.com/tool/l3p-cv-lost) |
 | [Rectlabel-support](https://github.com/ryouchinsa/rectlabel-support) | 551 | ▲ +0 | RectLabel is an offline image annotation tool for object detection and segmentation. [↗](https://ossaihub.com/tool/ryouchinsa-rectlabel-support) |
 | [potato](https://github.com/davidjurgens/potato) | 450 | ▲ +0 | Self-hosted YAML-configured annotation platform for NLP, agents, and multimodal data without coding. [↗](https://ossaihub.com/tool/davidjurgens-potato) |
-| [leed_pdf_viewer](https://github.com/rudi-q/leed_pdf_viewer) | 449 | ▲ +2 | Open-source PDF annotation and drawing tool built for privacy. Sketch and annotate PDFs with natural pen-like… [↗](https://ossaihub.com/tool/rudi-q-leed-pdf-viewer) |
+| [VisioFirm](https://github.com/oschai/visiofirm) | 449 | ▲ +5 | AI-powered web-based annotation tool for computer vision with YOLO, SAM2, and video support. [↗](https://ossaihub.com/tool/oschai-visiofirm) |
 
 ## LLM Gateways & Routing
 
@@ -748,26 +748,26 @@ Top 20 of [33 tracked LLM Gateways & Routing tools](https://ossaihub.com/categor
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 91,662 | ▲ +1,646 | Universal LLM proxy with smart routing, load balancing, retries, fallbacks, and OpenAI-compatible endpoint fo… [↗](https://ossaihub.com/tool/omniroute) |
-| [LiteLLM](https://github.com/BerriAI/litellm) | 64,271 | ▲ +455 | Universal proxy/router for 100+ LLM providers with unified OpenAI-compatible API, load balancing, fallbacks,… [↗](https://ossaihub.com/tool/litellm) |
-| [new-api](https://github.com/QuantumNous/new-api) | 52,845 | ▲ +376 | A unified AI model hub for aggregation & distribution. It supports cross-converting various LLMs into OpenAI-… [↗](https://ossaihub.com/tool/quantumnous-new-api) |
-| [kong](https://github.com/kong/kong) | 44,437 | ▲ +26 | Cloud-native API, LLM, and MCP gateway with high performance, extensibility, and AI traffic capabilities. [↗](https://ossaihub.com/tool/kong-kong) |
-| [apisix](https://github.com/apache/apisix) | 17,393 | ▲ +28 | The Cloud-Native API Gateway and AI Gateway [↗](https://ossaihub.com/tool/apache-apisix) |
-| [casdoor](https://github.com/casdoor/casdoor) | 15,000 | ▲ +62 | An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with… [↗](https://ossaihub.com/tool/casdoor-casdoor) |
-| [higress](https://github.com/higress-group/higress) | 9,897 | ▲ +61 | Cloud-native AI gateway based on Envoy with Wasm plugin extensibility for LLM routing and MCP server hosting. [↗](https://ossaihub.com/tool/higress-group-higress) |
-| [coai](https://github.com/coaidev/coai) | 9,341 | ▼ -3 | 🚀 Next Generation Multi-tenant AI One-Stop Solution. Builtin Admin & Billing System. Enterprise-Grade Unifie… [↗](https://ossaihub.com/tool/coaidev-coai) |
-| [plano](https://github.com/katanemo/plano) | 7,131 | ▲ +12 | Plano is an AI-native proxy and data plane for agentic apps — with built-in orchestration, safety, observabil… [↗](https://ossaihub.com/tool/katanemo-plano) |
-| [vLLM Semantic Router](https://github.com/vllm-project/semantic-router) | 6,605 | ▲ +83 | Signal-driven semantic router from the vLLM project — mixture-of-models routing across local/cloud LLMs optim… [↗](https://ossaihub.com/tool/vllm-semantic-router) |
-| [agentgateway](https://github.com/agentgateway/agentgateway) | 6,576 | ▲ +178 | Next-gen AI-native proxy/gateway — routes to OpenAI/Anthropic/Gemini/Bedrock with load balancing, failover, g… [↗](https://ossaihub.com/tool/agentgateway) |
-| [Helicone](https://github.com/Helicone/helicone) | 6,298 | ▲ +4 | Open-source observability platform for LLM applications with caching, cost tracking, and performance monitori… [↗](https://ossaihub.com/tool/helicone) |
+| [OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 91,875 | ▲ +1,423 | Universal LLM proxy with smart routing, load balancing, retries, fallbacks, and OpenAI-compatible endpoint fo… [↗](https://ossaihub.com/tool/omniroute) |
+| [LiteLLM](https://github.com/BerriAI/litellm) | 64,372 | ▲ +419 | Universal proxy/router for 100+ LLM providers with unified OpenAI-compatible API, load balancing, fallbacks,… [↗](https://ossaihub.com/tool/litellm) |
+| [new-api](https://github.com/QuantumNous/new-api) | 52,929 | ▲ +338 | A unified AI model hub for aggregation & distribution. It supports cross-converting various LLMs into OpenAI-… [↗](https://ossaihub.com/tool/quantumnous-new-api) |
+| [kong](https://github.com/kong/kong) | 44,440 | ▲ +21 | Cloud-native API, LLM, and MCP gateway with high performance, extensibility, and AI traffic capabilities. [↗](https://ossaihub.com/tool/kong-kong) |
+| [apisix](https://github.com/apache/apisix) | 17,394 | ▲ +15 | The Cloud-Native API Gateway and AI Gateway [↗](https://ossaihub.com/tool/apache-apisix) |
+| [casdoor](https://github.com/casdoor/casdoor) | 15,013 | ▲ +54 | An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with… [↗](https://ossaihub.com/tool/casdoor-casdoor) |
+| [higress](https://github.com/higress-group/higress) | 9,909 | ▲ +52 | Cloud-native AI gateway based on Envoy with Wasm plugin extensibility for LLM routing and MCP server hosting. [↗](https://ossaihub.com/tool/higress-group-higress) |
+| [coai](https://github.com/coaidev/coai) | 9,342 | ▲ +1 | 🚀 Next Generation Multi-tenant AI One-Stop Solution. Builtin Admin & Billing System. Enterprise-Grade Unifie… [↗](https://ossaihub.com/tool/coaidev-coai) |
+| [plano](https://github.com/katanemo/plano) | 7,133 | ▲ +9 | Plano is an AI-native proxy and data plane for agentic apps — with built-in orchestration, safety, observabil… [↗](https://ossaihub.com/tool/katanemo-plano) |
+| [vLLM Semantic Router](https://github.com/vllm-project/semantic-router) | 6,611 | ▲ +78 | Signal-driven semantic router from the vLLM project — mixture-of-models routing across local/cloud LLMs optim… [↗](https://ossaihub.com/tool/vllm-semantic-router) |
+| [agentgateway](https://github.com/agentgateway/agentgateway) | 6,608 | ▲ +163 | Next-gen AI-native proxy/gateway — routes to OpenAI/Anthropic/Gemini/Bedrock with load balancing, failover, g… [↗](https://ossaihub.com/tool/agentgateway) |
+| [Helicone](https://github.com/Helicone/helicone) | 6,302 | ▲ +9 | Open-source observability platform for LLM applications with caching, cost tracking, and performance monitori… [↗](https://ossaihub.com/tool/helicone) |
 | [Thunderbolt](https://github.com/thunderbird/thunderbolt) | 4,838 | ▲ +7 | TypeScript-based model routing + control layer — own your data, eliminate vendor lock-in, route across any LL… [↗](https://ossaihub.com/tool/thunderbolt) |
-| [octelium](https://github.com/octelium/octelium) | 4,221 | ▲ +20 | A next-gen FOSS self-hosted unified zero trust secure access platform that can operate as a remote access VPN… [↗](https://ossaihub.com/tool/octelium-octelium) |
-| [goclaw](https://github.com/nextlevelbuilder/goclaw) | 3,724 | ▲ +2 | GoClaw - GoClaw is OpenClaw rebuilt in Go — with multi-tenant isolation, 5-layer security, and native concurr… [↗](https://ossaihub.com/tool/nextlevelbuilder-goclaw) |
-| [claude-tap](https://github.com/liaohch3/claude-tap) | 3,380 | ▲ +13 | Intercept and inspect Coding Agent API traffic from Claude Code, Codex CLI, Gemini CLI, Cursor CLI, OpenCode,… [↗](https://ossaihub.com/tool/liaohch3-claude-tap) |
-| [WindsurfAPI](https://github.com/dwgx/windsurfapi) | 3,158 | ▼ -2 | Windsurf-to-OpenAI compatible API proxy [↗](https://ossaihub.com/tool/dwgx-windsurfapi) |
-| [LLMRouter](https://github.com/ulab-uiuc/llmrouter) | 3,105 | ▲ +11 | Intelligent LLM router with 16+ strategies for dynamic model selection by task complexity, cost, latency, and… [↗](https://ossaihub.com/tool/llmrouter-ulab) |
-| [ccs](https://github.com/kaitranntt/ccs) | 2,909 | ▼ -1 | Switch between Claude accounts, Gemini, Copilot, OpenRouter (300+ models) via CLIProxyAPI OAuth proxy. Visual… [↗](https://ossaihub.com/tool/kaitranntt-ccs) |
-| [octopus](https://github.com/bestruirui/octopus) | 2,764 | ▲ +12 | One Hub All LLMs For You \| 为个人打造的 LLM API 聚合服务 [↗](https://ossaihub.com/tool/bestruirui-octopus) |
+| [octelium](https://github.com/octelium/octelium) | 4,223 | ▲ +12 | A next-gen FOSS self-hosted unified zero trust secure access platform that can operate as a remote access VPN… [↗](https://ossaihub.com/tool/octelium-octelium) |
+| [goclaw](https://github.com/nextlevelbuilder/goclaw) | 3,726 | ▲ +3 | GoClaw - GoClaw is OpenClaw rebuilt in Go — with multi-tenant isolation, 5-layer security, and native concurr… [↗](https://ossaihub.com/tool/nextlevelbuilder-goclaw) |
+| [claude-tap](https://github.com/liaohch3/claude-tap) | 3,380 | ▲ +11 | Intercept and inspect Coding Agent API traffic from Claude Code, Codex CLI, Gemini CLI, Cursor CLI, OpenCode,… [↗](https://ossaihub.com/tool/liaohch3-claude-tap) |
+| [WindsurfAPI](https://github.com/dwgx/windsurfapi) | 3,159 | ▼ -4 | Windsurf-to-OpenAI compatible API proxy [↗](https://ossaihub.com/tool/dwgx-windsurfapi) |
+| [LLMRouter](https://github.com/ulab-uiuc/llmrouter) | 3,107 | ▲ +13 | Intelligent LLM router with 16+ strategies for dynamic model selection by task complexity, cost, latency, and… [↗](https://ossaihub.com/tool/llmrouter-ulab) |
+| [ccs](https://github.com/kaitranntt/ccs) | 2,912 | ▲ +3 | Switch between Claude accounts, Gemini, Copilot, OpenRouter (300+ models) via CLIProxyAPI OAuth proxy. Visual… [↗](https://ossaihub.com/tool/kaitranntt-ccs) |
+| [octopus](https://github.com/bestruirui/octopus) | 2,763 | ▲ +6 | One Hub All LLMs For You \| 为个人打造的 LLM API 聚合服务 [↗](https://ossaihub.com/tool/bestruirui-octopus) |
 
 ## Desktop & Personal Agents
 
@@ -775,26 +775,26 @@ Top 20 of [29 tracked Desktop & Personal Agents tools](https://ossaihub.com/cate
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [OpenClaw](https://github.com/openclaw/openclaw) | 395,526 | ▲ +380 | Local-first personal AI assistant for any OS — lives in your chat/voice channels, keeps your data on-device,… [↗](https://ossaihub.com/tool/openclaw) |
-| [Browser Use](https://github.com/browser-use/browser-use) | 122,507 | ▲ +588 | Web-browser-controlling agents for automation, research, scraping, interaction; navigates sites and fills for… [↗](https://ossaihub.com/tool/browser-use) |
-| [cherry-studio](https://github.com/CherryHQ/cherry-studio) | 54,039 | ▲ +216 | AI productivity studio with smart chat, autonomous agents, and 300+ assistants. Unified access to frontier LL… [↗](https://ossaihub.com/tool/cherry-studio) |
-| [siyuan](https://github.com/siyuan-note/siyuan) | 47,492 | ▲ +130 | A privacy-first, self-hosted, fully open source personal knowledge management software, written in typescript… [↗](https://ossaihub.com/tool/siyuan-note-siyuan) |
-| [openhuman](https://github.com/tinyhumansai/openhuman) | 42,975 | ▲ +139 | OpenHuman is an open source personal AI for Mac, Windows and Linux — local-first memory, agent orchestration,… [↗](https://ossaihub.com/tool/openhuman) |
-| [hermes-webui](https://github.com/nesquena/hermes-webui) | 19,693 | ▲ +70 | Hermes WebUI: The best way to use Hermes Agent from the web or from your phone! [↗](https://ossaihub.com/tool/hermes-webui) |
-| [browser-harness](https://github.com/browser-use/browser-harness) | 19,329 | ▲ +104 | Browser Harness \| Self-healing harness that enables LLMs to complete any task. [↗](https://ossaihub.com/tool/browser-use-browser-harness) |
-| [eigent](https://github.com/eigent-ai/eigent) | 15,948 | ▲ +70 | Eigent: The Open Source Cowork Desktop to Unlock Your Exceptional Productivity. Local and Free Alternative to… [↗](https://ossaihub.com/tool/eigent-ai-eigent) |
-| [hermes-desktop](https://github.com/fathah/hermes-desktop) | 14,660 | — | Desktop Companion for Hermes Agent [↗](https://ossaihub.com/tool/hermes-desktop) |
-| [Octop](https://github.com/TencentCloud/Octop) | 12,703 | — | A smarter, self-hosted AI assistant — multi-user, multi-agent. [↗](https://ossaihub.com/tool/octop) |
-| [shell_gpt](https://github.com/TheR1D/shell_gpt) | 12,331 | ▲ +8 | A command-line productivity tool powered by AI large language models like GPT-5, will help you accomplish you… [↗](https://ossaihub.com/tool/shell-gpt) |
-| [rakazo](https://github.com/elie222/rakazo) | 10,662 | — | Open-source Grok Bot alternative. Choose your own model and sandbox. [↗](https://ossaihub.com/tool/rakazo) |
-| [aichat](https://github.com/sigoden/aichat) | 10,624 | ▲ +27 | All-in-one LLM CLI tool featuring Shell Assistant, Chat-REPL, RAG, AI Tools & Agents, with access to OpenAI,… [↗](https://ossaihub.com/tool/sigoden-aichat) |
-| [Self-Operating Computer](https://github.com/othersideai/self-operating-computer) | 10,320 | ▲ +8 | Multimodal AI agent that operates your computer by taking screenshots and generating mouse/keyboard actions. [↗](https://ossaihub.com/tool/self-operating-computer) |
-| [osaurus](https://github.com/osaurus-ai/osaurus) | 8,242 | ▲ +37 | Own your AI. The native macOS harness for AI agents -- any model, persistent memory, autonomous execution, cr… [↗](https://ossaihub.com/tool/osaurus) |
-| [Orkas](https://github.com/Orkas-AI/Orkas) | 7,681 | ▼ -1,891 | Local-first, open-source desktop app (Electron, MIT) where a commander LLM directs specialist sub-agents and… [↗](https://ossaihub.com/tool/orkas) |
-| [openhanako](https://github.com/liliMozi/openhanako) | 6,903 | ▲ +26 | A personal AI agent with memory, personality, and autonomy. [↗](https://ossaihub.com/tool/openhanako) |
-| [deepchat](https://github.com/ThinkInAIXYZ/deepchat) | 6,419 | ▲ +11 | 🐬DeepChat - A smart assistant that connects powerful AI to your personal world [↗](https://ossaihub.com/tool/deepchat) |
-| [maka](https://github.com/apache/maka) | 6,026 | ▲ +24 | Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it… [↗](https://ossaihub.com/tool/maka-agent) |
-| [BitFun](https://github.com/openBitFun/OpenBitFun) | 4,679 | ▲ +565 | BitFun is a desktop-grade Agent runtimeand a ready-to-use suite of desktop Agent applications.with built-in C… [↗](https://ossaihub.com/tool/gcwing-bitfun) |
+| [OpenClaw](https://github.com/openclaw/openclaw) | 395,589 | ▲ +321 | Local-first personal AI assistant for any OS — lives in your chat/voice channels, keeps your data on-device,… [↗](https://ossaihub.com/tool/openclaw) |
+| [Browser Use](https://github.com/browser-use/browser-use) | 122,618 | ▲ +500 | Web-browser-controlling agents for automation, research, scraping, interaction; navigates sites and fills for… [↗](https://ossaihub.com/tool/browser-use) |
+| [cherry-studio](https://github.com/CherryHQ/cherry-studio) | 54,071 | ▲ +171 | AI productivity studio with smart chat, autonomous agents, and 300+ assistants. Unified access to frontier LL… [↗](https://ossaihub.com/tool/cherry-studio) |
+| [siyuan](https://github.com/siyuan-note/siyuan) | 47,510 | ▲ +100 | A privacy-first, self-hosted, fully open source personal knowledge management software, written in typescript… [↗](https://ossaihub.com/tool/siyuan-note-siyuan) |
+| [openhuman](https://github.com/tinyhumansai/openhuman) | 43,003 | ▲ +143 | OpenHuman is an open source personal AI for Mac, Windows and Linux — local-first memory, agent orchestration,… [↗](https://ossaihub.com/tool/openhuman) |
+| [hermes-webui](https://github.com/nesquena/hermes-webui) | 19,711 | ▲ +73 | Hermes WebUI: The best way to use Hermes Agent from the web or from your phone! [↗](https://ossaihub.com/tool/hermes-webui) |
+| [browser-harness](https://github.com/browser-use/browser-harness) | 19,355 | ▲ +102 | Browser Harness \| Self-healing harness that enables LLMs to complete any task. [↗](https://ossaihub.com/tool/browser-use-browser-harness) |
+| [eigent](https://github.com/eigent-ai/eigent) | 15,958 | ▲ +61 | Eigent: The Open Source Cowork Desktop to Unlock Your Exceptional Productivity. Local and Free Alternative to… [↗](https://ossaihub.com/tool/eigent-ai-eigent) |
+| [hermes-desktop](https://github.com/fathah/hermes-desktop) | 14,670 | — | Desktop Companion for Hermes Agent [↗](https://ossaihub.com/tool/hermes-desktop) |
+| [Octop](https://github.com/TencentCloud/Octop) | 12,748 | — | A smarter, self-hosted AI assistant — multi-user, multi-agent. [↗](https://ossaihub.com/tool/octop) |
+| [shell_gpt](https://github.com/TheR1D/shell_gpt) | 12,334 | ▲ +5 | A command-line productivity tool powered by AI large language models like GPT-5, will help you accomplish you… [↗](https://ossaihub.com/tool/shell-gpt) |
+| [rakazo](https://github.com/elie222/rakazo) | 10,841 | — | Open-source Grok Bot alternative. Choose your own model and sandbox. [↗](https://ossaihub.com/tool/rakazo) |
+| [aichat](https://github.com/sigoden/aichat) | 10,625 | ▲ +23 | All-in-one LLM CLI tool featuring Shell Assistant, Chat-REPL, RAG, AI Tools & Agents, with access to OpenAI,… [↗](https://ossaihub.com/tool/sigoden-aichat) |
+| [Self-Operating Computer](https://github.com/othersideai/self-operating-computer) | 10,320 | ▲ +3 | Multimodal AI agent that operates your computer by taking screenshots and generating mouse/keyboard actions. [↗](https://ossaihub.com/tool/self-operating-computer) |
+| [osaurus](https://github.com/osaurus-ai/osaurus) | 8,246 | ▲ +35 | Own your AI. The native macOS harness for AI agents -- any model, persistent memory, autonomous execution, cr… [↗](https://ossaihub.com/tool/osaurus) |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | 7,686 | ▼ -1,890 | Local-first, open-source desktop app (Electron, MIT) where a commander LLM directs specialist sub-agents and… [↗](https://ossaihub.com/tool/orkas) |
+| [openhanako](https://github.com/liliMozi/openhanako) | 6,904 | ▲ +20 | A personal AI agent with memory, personality, and autonomy. [↗](https://ossaihub.com/tool/openhanako) |
+| [deepchat](https://github.com/ThinkInAIXYZ/deepchat) | 6,423 | ▲ +15 | 🐬DeepChat - A smart assistant that connects powerful AI to your personal world [↗](https://ossaihub.com/tool/deepchat) |
+| [maka](https://github.com/apache/maka) | 6,030 | ▲ +20 | Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it… [↗](https://ossaihub.com/tool/maka-agent) |
+| [BitFun](https://github.com/openBitFun/OpenBitFun) | 4,689 | ▲ +494 | BitFun is a desktop-grade Agent runtimeand a ready-to-use suite of desktop Agent applications.with built-in C… [↗](https://ossaihub.com/tool/gcwing-bitfun) |
 
 ## AI DevOps & Deployment
 
@@ -802,21 +802,21 @@ Top 15 of [15 tracked AI DevOps & Deployment tools](https://ossaihub.com/categor
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [LocalAI](https://github.com/mudler/LocalAI) | 50,648 | ▲ +125 | Drop-in OpenAI-compatible REST API for running LLMs, images, audio, video entirely locally; no GPU required. [↗](https://ossaihub.com/tool/localai) |
-| [AgentScope](https://github.com/agentscope-ai/agentscope) | 37,004 | ▲ +371 | Alibaba's flexible multi-agent simulation and orchestration platform [↗](https://ossaihub.com/tool/agentscope) |
-| [Mastra](https://github.com/mastra-ai/mastra) | 29,945 | ▲ +160 | TypeScript-native framework for building, testing, and deploying production agents with workflows. [↗](https://ossaihub.com/tool/mastra-mastra-ai) |
-| [Haystack](https://github.com/deepset-ai/haystack) | 27,148 | ▲ +47 | Open-source orchestration for LLM pipelines with prompt templating & structured RAG [↗](https://ossaihub.com/tool/haystack-deepset-ai) |
-| [Letta](https://github.com/letta-ai/letta) | 25,617 | ▲ +85 | Stateful, memory-rich LLM agents with persistent memory, self-editing, archival storage, and adaptive reasoni… [↗](https://ossaihub.com/tool/letta-letta-ai-2) |
-| [opensre](https://github.com/Tracer-Cloud/opensre) | 17,295 | ▲ +2,245 | The open-source agent for CI/CD reliability. [↗](https://ossaihub.com/tool/opensre) |
-| [semantica](https://github.com/semantica-agi/semantica) | 14,915 | ▲ +140 | Semantica 🧠 — A framework for building semantic layers, context graphs, and decision intelligence systems wi… [↗](https://ossaihub.com/tool/hawksight-ai-semantica) |
-| [Hive](https://github.com/aden-hive/hive) | 11,197 | ▲ +29 | Goal-driven autonomous agent framework with self-improving evolution loops [↗](https://ossaihub.com/tool/hive-agent) |
-| [Superagent](https://github.com/superagent-ai/superagent) | 6,900 | ▲ +14 | Modular, plugin-based framework for building autonomous LLM agents [↗](https://ossaihub.com/tool/superagent) |
-| [gpustack](https://github.com/gpustack/gpustack) | 6,151 | ▲ +41 | A GPU cluster manager for high-performance AI model serving (vLLM, SGLang) and on-demand SSH-accessible GPU i… [↗](https://ossaihub.com/tool/gpustack) |
-| [FastDeploy](https://github.com/PaddlePaddle/FastDeploy) | 3,728 | ▲ +5 | High-performance Inference and Deployment Toolkit for LLMs and VLMs based on PaddlePaddle [↗](https://ossaihub.com/tool/fastdeploy) |
-| [LocalCowork](https://github.com/Liquid4All/cookbook) | 2,802 | ▲ +5 | Fully local, on-device AI agent with ultra-fast tool routing on consumer hardware [↗](https://ossaihub.com/tool/localcowork) |
-| [claw-compactor](https://github.com/open-compress/claw-compactor) | 2,002 | ▼ -3 | 14-stage Fusion Pipeline for LLM token compression — reversible compression, AST-aware code analysis, intelli… [↗](https://ossaihub.com/tool/open-compress-claw-compactor) |
-| [ai-infra-engineer-learning](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning) | 1,932 | ▲ +20 | AI Infrastructure Engineer Learning Track - Production ML infrastructure curriculum (2-4 years experience) [↗](https://ossaihub.com/tool/ai-infra-curriculum-ai-infra-engineer-learning) |
-| [UniRL](https://github.com/tencent-hunyuan/unirl) | 1,057 | ▲ +4 | UniRL is a Framework for Unified Multimodal Model Reinforcement Learning [↗](https://ossaihub.com/tool/tencent-hunyuan-unirl) |
+| [LocalAI](https://github.com/mudler/LocalAI) | 50,664 | ▲ +105 | Drop-in OpenAI-compatible REST API for running LLMs, images, audio, video entirely locally; no GPU required. [↗](https://ossaihub.com/tool/localai) |
+| [AgentScope](https://github.com/agentscope-ai/agentscope) | 37,080 | ▲ +322 | Alibaba's flexible multi-agent simulation and orchestration platform [↗](https://ossaihub.com/tool/agentscope) |
+| [Mastra](https://github.com/mastra-ai/mastra) | 29,977 | ▲ +145 | TypeScript-native framework for building, testing, and deploying production agents with workflows. [↗](https://ossaihub.com/tool/mastra-mastra-ai) |
+| [Haystack](https://github.com/deepset-ai/haystack) | 27,156 | ▲ +42 | Open-source orchestration for LLM pipelines with prompt templating & structured RAG [↗](https://ossaihub.com/tool/haystack-deepset-ai) |
+| [Letta](https://github.com/letta-ai/letta) | 25,629 | ▲ +70 | Stateful, memory-rich LLM agents with persistent memory, self-editing, archival storage, and adaptive reasoni… [↗](https://ossaihub.com/tool/letta-letta-ai-2) |
+| [opensre](https://github.com/Tracer-Cloud/opensre) | 17,657 | ▲ +1,981 | The open-source agent for CI/CD reliability. [↗](https://ossaihub.com/tool/opensre) |
+| [semantica](https://github.com/semantica-agi/semantica) | 14,938 | ▲ +112 | Semantica 🧠 — A framework for building semantic layers, context graphs, and decision intelligence systems wi… [↗](https://ossaihub.com/tool/hawksight-ai-semantica) |
+| [Hive](https://github.com/aden-hive/hive) | 11,201 | ▲ +20 | Goal-driven autonomous agent framework with self-improving evolution loops [↗](https://ossaihub.com/tool/hive-agent) |
+| [Superagent](https://github.com/superagent-ai/superagent) | 6,899 | ▲ +12 | Modular, plugin-based framework for building autonomous LLM agents [↗](https://ossaihub.com/tool/superagent) |
+| [gpustack](https://github.com/gpustack/gpustack) | 6,156 | ▲ +36 | A GPU cluster manager for high-performance AI model serving (vLLM, SGLang) and on-demand SSH-accessible GPU i… [↗](https://ossaihub.com/tool/gpustack) |
+| [FastDeploy](https://github.com/PaddlePaddle/FastDeploy) | 3,728 | ▲ +4 | High-performance Inference and Deployment Toolkit for LLMs and VLMs based on PaddlePaddle [↗](https://ossaihub.com/tool/fastdeploy) |
+| [LocalCowork](https://github.com/Liquid4All/cookbook) | 2,802 | ▲ +4 | Fully local, on-device AI agent with ultra-fast tool routing on consumer hardware [↗](https://ossaihub.com/tool/localcowork) |
+| [claw-compactor](https://github.com/open-compress/claw-compactor) | 2,004 | ▲ +1 | 14-stage Fusion Pipeline for LLM token compression — reversible compression, AST-aware code analysis, intelli… [↗](https://ossaihub.com/tool/open-compress-claw-compactor) |
+| [ai-infra-engineer-learning](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning) | 1,935 | ▲ +17 | AI Infrastructure Engineer Learning Track - Production ML infrastructure curriculum (2-4 years experience) [↗](https://ossaihub.com/tool/ai-infra-curriculum-ai-infra-engineer-learning) |
+| [UniRL](https://github.com/tencent-hunyuan/unirl) | 1,065 | ▲ +13 | UniRL is a Framework for Unified Multimodal Model Reinforcement Learning [↗](https://ossaihub.com/tool/tencent-hunyuan-unirl) |
 
 ## AI Security & Red Teaming
 
@@ -824,17 +824,17 @@ Top 11 of [11 tracked AI Security & Red Teaming tools](https://ossaihub.com/cate
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [strix](https://github.com/usestrix/strix) | 78,596 | ▲ +1,230 | Open-source AI penetration testing tool to find and fix your app’s vulnerabilities. [↗](https://ossaihub.com/tool/strix) |
-| [shannon](https://github.com/KeygraphHQ/shannon) | 52,557 | ▲ +303 | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vec… [↗](https://ossaihub.com/tool/shannon) |
-| [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | 37,013 | ▲ +344 | 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE… [↗](https://ossaihub.com/tool/anthropic-cybersecurity-skills) |
-| [SkillSpector](https://github.com/NVIDIA/SkillSpector) | 28,447 | ▲ +954 | Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt inje… [↗](https://ossaihub.com/tool/skillspector) |
-| [PyRIT](https://github.com/microsoft/PyRIT) | 5,234 | ▲ +186 | The Python Risk Identification Tool for generative AI (PyRIT) is an open source framework built to empower se… [↗](https://ossaihub.com/tool/pyrit-microsoft) |
-| [Purple Llama](https://github.com/meta-llama/PurpleLlama) | 4,499 | ▲ +6 | Set of tools to assess and improve LLM security. [↗](https://ossaihub.com/tool/purplellama) |
-| [pentest-ai-agents](https://github.com/0xSteph/pentest-ai-agents) | 2,504 | ▲ +12 | Turn Claude Code into your offensive security research assistant. Specialized AI subagents for authorized pen… [↗](https://ossaihub.com/tool/pentest-ai-agents) |
+| [strix](https://github.com/usestrix/strix) | 78,781 | ▲ +1,088 | Open-source AI penetration testing tool to find and fix your app’s vulnerabilities. [↗](https://ossaihub.com/tool/strix) |
+| [shannon](https://github.com/KeygraphHQ/shannon) | 52,611 | ▲ +269 | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vec… [↗](https://ossaihub.com/tool/shannon) |
+| [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | 37,068 | ▲ +263 | 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE… [↗](https://ossaihub.com/tool/anthropic-cybersecurity-skills) |
+| [SkillSpector](https://github.com/NVIDIA/SkillSpector) | 28,604 | ▲ +860 | Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt inje… [↗](https://ossaihub.com/tool/skillspector) |
+| [PyRIT](https://github.com/microsoft/PyRIT) | 5,250 | ▲ +144 | The Python Risk Identification Tool for generative AI (PyRIT) is an open source framework built to empower se… [↗](https://ossaihub.com/tool/pyrit-microsoft) |
+| [Purple Llama](https://github.com/meta-llama/PurpleLlama) | 4,500 | ▲ +4 | Set of tools to assess and improve LLM security. [↗](https://ossaihub.com/tool/purplellama) |
+| [pentest-ai-agents](https://github.com/0xSteph/pentest-ai-agents) | 2,508 | ▲ +12 | Turn Claude Code into your offensive security research assistant. Specialized AI subagents for authorized pen… [↗](https://ossaihub.com/tool/pentest-ai-agents) |
 | [LLM Security Research](https://github.com/greshake/llm-security) | 2,155 | ▲ +1 | Foundational LLM security research repo — original indirect prompt injection attack papers, PoC exploits, and… [↗](https://ossaihub.com/tool/greshake-llm-security) |
-| [attackgen](https://github.com/mrwadams/attackgen) | 1,280 | ▲ +3 | AttackGen is a cybersecurity incident response testing tool that leverages the power of large language models… [↗](https://ossaihub.com/tool/attackgen) |
-| [DeepZero](https://github.com/416rehman/DeepZero) | 784 | ▲ +4 | Pipeline engine for repeatable binary and driver analysis: YAML-defined stages chain Ghidra decompilation and… [↗](https://ossaihub.com/tool/deepzero) |
-| [JailbreakBench (JailbreakBench)](https://github.com/jailbreakbench/jailbreakbench) | 711 | ▲ +9 | Standardized open-source benchmark for evaluating LLM jailbreak attacks — unified dataset, attack implementat… [↗](https://ossaihub.com/tool/jailbreakbench-jailbreakbench) |
+| [attackgen](https://github.com/mrwadams/attackgen) | 1,280 | ▲ +2 | AttackGen is a cybersecurity incident response testing tool that leverages the power of large language models… [↗](https://ossaihub.com/tool/attackgen) |
+| [DeepZero](https://github.com/416rehman/DeepZero) | 785 | ▲ +3 | Pipeline engine for repeatable binary and driver analysis: YAML-defined stages chain Ghidra decompilation and… [↗](https://ossaihub.com/tool/deepzero) |
+| [JailbreakBench (JailbreakBench)](https://github.com/jailbreakbench/jailbreakbench) | 712 | ▲ +7 | Standardized open-source benchmark for evaluating LLM jailbreak attacks — unified dataset, attack implementat… [↗](https://ossaihub.com/tool/jailbreakbench-jailbreakbench) |
 
 ## AI Search Engines
 
@@ -842,19 +842,19 @@ Top 9 of [9 tracked AI Search Engines tools](https://ossaihub.com/categories/ai-
 
 | Tool | Stars | 7-day | What it does |
 |---|---:|---:|---|
-| [SearXNG](https://github.com/searxng/searxng) | 40,078 | ▲ +254 | Privacy-respecting, hackable metasearch engine — aggregates results from 70+ sources with no tracking, no ads… [↗](https://ossaihub.com/tool/searxng-searxng) |
-| [STORM](https://github.com/stanford-oval/storm) | 31,990 | ▲ +48 | Stanford research system that writes long-form Wikipedia-style articles from scratch by doing iterative web s… [↗](https://ossaihub.com/tool/stanford-oval-storm) |
-| [GPT Researcher](https://github.com/assafelovic/gpt-researcher) | 31,021 | ▲ +135 | Autonomous deep research agent — generates comprehensive, cited research reports on any topic by searching th… [↗](https://ossaihub.com/tool/assafelovic-gpt-researcher) |
-| [Morphic](https://github.com/miurla/morphic) | 9,381 | ▲ +26 | AI-powered search with generative UI — Perplexity-style answer engine built with Next.js, Vercel AI SDK, and… [↗](https://ossaihub.com/tool/miurla-morphic) |
-| [MindSearch](https://github.com/internlm/mindsearch) | 6,948 | ▲ +5 | Multi-agent web search framework — decomposes complex queries into a search graph, uses multiple agents to fi… [↗](https://ossaihub.com/tool/internlm-mindsearch) |
-| [LLM Answer Engine](https://github.com/developersdigest/llm-answer-engine) | 5,041 | ▲ +0 | Full-stack Perplexity-style answer engine — Next.js + Groq + Brave Search with streaming responses, citations… [↗](https://ossaihub.com/tool/developersdigest-llm-answer-engine) |
-| [Farfalle](https://github.com/rashadphz/farfalle) | 3,541 | ▲ +1 | Open-source AI search with local or cloud LLMs — Perplexity alternative supporting Groq, Ollama, and standard… [↗](https://ossaihub.com/tool/rashadphz-farfalle) |
+| [SearXNG](https://github.com/searxng/searxng) | 40,123 | ▲ +228 | Privacy-respecting, hackable metasearch engine — aggregates results from 70+ sources with no tracking, no ads… [↗](https://ossaihub.com/tool/searxng-searxng) |
+| [STORM](https://github.com/stanford-oval/storm) | 32,001 | ▲ +43 | Stanford research system that writes long-form Wikipedia-style articles from scratch by doing iterative web s… [↗](https://ossaihub.com/tool/stanford-oval-storm) |
+| [GPT Researcher](https://github.com/assafelovic/gpt-researcher) | 31,045 | ▲ +126 | Autonomous deep research agent — generates comprehensive, cited research reports on any topic by searching th… [↗](https://ossaihub.com/tool/assafelovic-gpt-researcher) |
+| [Morphic](https://github.com/miurla/morphic) | 9,387 | ▲ +22 | AI-powered search with generative UI — Perplexity-style answer engine built with Next.js, Vercel AI SDK, and… [↗](https://ossaihub.com/tool/miurla-morphic) |
+| [MindSearch](https://github.com/internlm/mindsearch) | 6,950 | ▲ +3 | Multi-agent web search framework — decomposes complex queries into a search graph, uses multiple agents to fi… [↗](https://ossaihub.com/tool/internlm-mindsearch) |
+| [LLM Answer Engine](https://github.com/developersdigest/llm-answer-engine) | 5,042 | ▲ +1 | Full-stack Perplexity-style answer engine — Next.js + Groq + Brave Search with streaming responses, citations… [↗](https://ossaihub.com/tool/developersdigest-llm-answer-engine) |
+| [Farfalle](https://github.com/rashadphz/farfalle) | 3,541 | ▲ +2 | Open-source AI search with local or cloud LLMs — Perplexity alternative supporting Groq, Ollama, and standard… [↗](https://ossaihub.com/tool/rashadphz-farfalle) |
 | [TurboSeek](https://github.com/nutlope/turboseek) | 1,663 | ▲ +1 | AI search engine powered by Together AI and Mixtral — open-source Perplexity clone with web search, citations… [↗](https://ossaihub.com/tool/nutlope-turboseek) |
-| [dr-tulu](https://github.com/rlresearch/dr-tulu) | 730 | ▲ +0 | Official repository for DR Tulu: Reinforcement Learning with Evolving Rubrics for Deep Research [↗](https://ossaihub.com/tool/rlresearch-dr-tulu) |
+| [dr-tulu](https://github.com/rlresearch/dr-tulu) | 731 | ▲ +1 | Official repository for DR Tulu: Reinforcement Learning with Evolving Rubrics for Deep Research [↗](https://ossaihub.com/tool/rlresearch-dr-tulu) |
 
 ## Methodology
 
-Star counts and 7-day velocity come from the GitHub API in a fixed nightly measurement window (21:53 CST), so week-over-week trends compare like-for-like. Rankings are math — stars and measured momentum — with the pipeline public at [ossaihub-cron](https://github.com/chadcorp/ossaihub-cron) and the receipts at [ossaihub.com/data-health](https://ossaihub.com/data-health). Last sweep: 2026-12-01.
+Star counts and 7-day velocity come from the GitHub API in a fixed nightly measurement window (21:53 CST), so week-over-week trends compare like-for-like. Rankings are math — stars and measured momentum — with the pipeline public at [ossaihub-cron](https://github.com/chadcorp/ossaihub-cron) and the receipts at [ossaihub.com/data-health](https://ossaihub.com/data-health). Last sweep: 2026-12-03.
 
 ## Contributing
 
